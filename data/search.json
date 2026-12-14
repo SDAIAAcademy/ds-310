@@ -2,9 +2,9 @@
   "v": 1,
   "engine": "1.0.2",
   "build": {
-    "at": "2026-12-14T17:18:32Z",
+    "at": "2026-12-14T18:28:21Z",
     "version": "2027.1.0",
-    "commit": "0e4c4f8"
+    "commit": "b5a868c"
   },
   "lang": "en",
   "dir": "ltr",
