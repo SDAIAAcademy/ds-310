@@ -202,7 +202,7 @@ Lab 1.1 · 25 min
 
 Reframe two vague requests as decision questions with an estimand (AI-off): two framing cards that a peer can plan from without further questions.
 
-[D1_1_reframe_two_vague.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D1_1_reframe_two_vague.ipynb)
+[D1_1_reframe_two_vague.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_1_reframe_two_vague.ipynb)
 
 - [ ] Read the two requests and the baseline numbers (4 min)
 - [ ] Card 1: decision maker, decision and options (6 min)
@@ -314,7 +314,7 @@ Lab 1.2 · 25 min
 
 Classify eight requests as descriptive, predictive, causal or unanswerable, name the analysis each needs, and revise when the sponsor changes a constraint.
 
-[D1_2_classify_eight_requests.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D1_2_classify_eight_requests.ipynb)
+[D1_2_classify_eight_requests.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_2_classify_eight_requests.ipynb)
 
 - [ ] Read the four labels and the eight requests (3 min)
 - [ ] Classify each request (8 min)
@@ -421,7 +421,7 @@ Lab 1.3 · 25 min
 
 Interview a role-played operations manager and record constraints and acceptable evidence: an interview record with the constraints found and the questions left.
 
-[D1_3_interview_role_played.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D1_3_interview_role_played.ipynb)
+[D1_3_interview_role_played.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_3_interview_role_played.ipynb)
 
 - [ ] Read the request and the stakeholder map (3 min)
 - [ ] Write six open questions (6 min)
@@ -528,7 +528,7 @@ Lab 1.4 · 25 min
 
 Check one question against the data inventory and the deadline and cut its scope until it is answerable in ten business days.
 
-[D1_4_check_one_question.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D1_4_check_one_question.ipynb)
+[D1_4_check_one_question.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_4_check_one_question.ipynb)
 
 - [ ] Read the card and the data inventory (3 min)
 - [ ] Days until each dataset is ready (7 min)
@@ -701,7 +701,7 @@ Lab 2.1 · 25 min
 
 Map the meter-to-bill process and mark where the data can mislead: a Mermaid process map with three marked points, each with its number from the data.
 
-[D2_1_map_meter_bill.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D2_1_map_meter_bill.ipynb)
+[D2_1_map_meter_bill.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_1_map_meter_bill.ipynb)
 
 - [ ] Read the briefing pack (5 min)
 - [ ] Ask the metering engineer three questions (5 min)
@@ -816,7 +816,7 @@ Lab 2.2 · 25 min
 
 Stress-test the water-loss and customer-service metric tree for gaming, label each failure, and add two guardrails with the behaviour each prevents.
 
-[D2_2_stress_test_water.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D2_2_stress_test_water.ipynb)
+[D2_2_stress_test_water.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_2_stress_test_water.ipynb)
 
 - [ ] Read the tree and the date the targets started (3 min)
 - [ ] Repair time before and after the target (6 min)
@@ -932,7 +932,7 @@ Lab 2.3 · 25 min
 
 Write a plan for a framed question, including the result that would change the decision, and score it against the rubric.
 
-[D2_3_write_plan_framed.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D2_3_write_plan_framed.ipynb)
+[D2_3_write_plan_framed.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_3_write_plan_framed.ipynb)
 
 - [ ] Read the card, the inventory and the deadline (3 min)
 - [ ] Data and method (7 min)
@@ -1036,7 +1036,7 @@ Lab 2.4 · 25 min
 
 Swap plans with a peer and list each other's three main threats, after doing the same for two supplied plans.
 
-[D2_4_swap_plans_peer.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D2_4_swap_plans_peer.ipynb)
+[D2_4_swap_plans_peer.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_4_swap_plans_peer.ipynb)
 
 - [ ] Read the threat catalogue (3 min)
 - [ ] Plan A: its three main threats (7 min)
@@ -1197,7 +1197,7 @@ Lab 3.1 · 25 min
 
 Apply the checklist to a short notebook and score it in five areas, then compare with the reference score.
 
-[D3_1_apply_checklist_short.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D3_1_apply_checklist_short.ipynb)
+[D3_1_apply_checklist_short.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_1_apply_checklist_short.ipynb)
 
 - [ ] Rerun the short notebook (5 min)
 - [ ] Score question fit and data handling (6 min)
@@ -1301,7 +1301,7 @@ Lab 3.2 · 25 min
 
 Review a seeded-flaw notebook, a variant of its own for each participant, and rank its flaws by consequence.
 
-[D3_2_review_seeded_flaw.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D3_2_review_seeded_flaw.ipynb)
+[D3_2_review_seeded_flaw.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_2_review_seeded_flaw.ipynb)
 
 - [ ] Load your variant and rerun it (5 min)
 - [ ] Find the flaws, cell by cell (9 min)
@@ -1400,7 +1400,7 @@ Lab 3.3 · 25 min
 
 Rerun an assistant-generated analysis, find where it fails and write a verification note.
 
-[D3_3_rerun_assistant_generated.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D3_3_rerun_assistant_generated.ipynb)
+[D3_3_rerun_assistant_generated.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_3_rerun_assistant_generated.ipynb)
 
 - [ ] Read the prompt and the summary the assistant gave (3 min)
 - [ ] Rerun the notebook (5 min)
@@ -1490,7 +1490,7 @@ Lab 3.4 · 25 min
 
 Rewrite review notes so each states the problem, its consequence and a fix, rank them, and choose the review target of the capstone.
 
-[D3_4_rewrite_review_notes.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D3_4_rewrite_review_notes.ipynb)
+[D3_4_rewrite_review_notes.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_4_rewrite_review_notes.ipynb)
 
 - [ ] Read the eight weak notes (3 min)
 - [ ] Rewrite each: problem, consequence, fix (12 min)

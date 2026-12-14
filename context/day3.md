@@ -149,7 +149,7 @@ Lab 3.1 · 25 min
 
 Apply the checklist to a short notebook and score it in five areas, then compare with the reference score.
 
-[D3_1_apply_checklist_short.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D3_1_apply_checklist_short.ipynb)
+[D3_1_apply_checklist_short.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_1_apply_checklist_short.ipynb)
 
 - [ ] Rerun the short notebook (5 min)
 - [ ] Score question fit and data handling (6 min)
@@ -253,7 +253,7 @@ Lab 3.2 · 25 min
 
 Review a seeded-flaw notebook, a variant of its own for each participant, and rank its flaws by consequence.
 
-[D3_2_review_seeded_flaw.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D3_2_review_seeded_flaw.ipynb)
+[D3_2_review_seeded_flaw.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_2_review_seeded_flaw.ipynb)
 
 - [ ] Load your variant and rerun it (5 min)
 - [ ] Find the flaws, cell by cell (9 min)
@@ -352,7 +352,7 @@ Lab 3.3 · 25 min
 
 Rerun an assistant-generated analysis, find where it fails and write a verification note.
 
-[D3_3_rerun_assistant_generated.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D3_3_rerun_assistant_generated.ipynb)
+[D3_3_rerun_assistant_generated.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_3_rerun_assistant_generated.ipynb)
 
 - [ ] Read the prompt and the summary the assistant gave (3 min)
 - [ ] Rerun the notebook (5 min)
@@ -442,7 +442,7 @@ Lab 3.4 · 25 min
 
 Rewrite review notes so each states the problem, its consequence and a fix, rank them, and choose the review target of the capstone.
 
-[D3_4_rewrite_review_notes.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D3_4_rewrite_review_notes.ipynb)
+[D3_4_rewrite_review_notes.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_4_rewrite_review_notes.ipynb)
 
 - [ ] Read the eight weak notes (3 min)
 - [ ] Rewrite each: problem, consequence, fix (12 min)

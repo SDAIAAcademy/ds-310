@@ -161,7 +161,7 @@ Lab 2.1 · 25 min
 
 Map the meter-to-bill process and mark where the data can mislead: a Mermaid process map with three marked points, each with its number from the data.
 
-[D2_1_map_meter_bill.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D2_1_map_meter_bill.ipynb)
+[D2_1_map_meter_bill.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_1_map_meter_bill.ipynb)
 
 - [ ] Read the briefing pack (5 min)
 - [ ] Ask the metering engineer three questions (5 min)
@@ -276,7 +276,7 @@ Lab 2.2 · 25 min
 
 Stress-test the water-loss and customer-service metric tree for gaming, label each failure, and add two guardrails with the behaviour each prevents.
 
-[D2_2_stress_test_water.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D2_2_stress_test_water.ipynb)
+[D2_2_stress_test_water.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_2_stress_test_water.ipynb)
 
 - [ ] Read the tree and the date the targets started (3 min)
 - [ ] Repair time before and after the target (6 min)
@@ -392,7 +392,7 @@ Lab 2.3 · 25 min
 
 Write a plan for a framed question, including the result that would change the decision, and score it against the rubric.
 
-[D2_3_write_plan_framed.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D2_3_write_plan_framed.ipynb)
+[D2_3_write_plan_framed.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_3_write_plan_framed.ipynb)
 
 - [ ] Read the card, the inventory and the deadline (3 min)
 - [ ] Data and method (7 min)
@@ -496,7 +496,7 @@ Lab 2.4 · 25 min
 
 Swap plans with a peer and list each other's three main threats, after doing the same for two supplied plans.
 
-[D2_4_swap_plans_peer.ipynb](https://sdaiaacademy.github.io/ds-310/labs/D2_4_swap_plans_peer.ipynb)
+[D2_4_swap_plans_peer.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_4_swap_plans_peer.ipynb)
 
 - [ ] Read the threat catalogue (3 min)
 - [ ] Plan A: its three main threats (7 min)
