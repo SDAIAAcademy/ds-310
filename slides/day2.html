@@ -149,7 +149,7 @@
     </div>
     <div class="callout tip why"><b>Why.</b> How a number is made decides what it means: leaks found counts search effort plus leaks, so only the water balance can say whether losses fell.</div>
   </div>
-  <aside class="notes"><p>Answer: the last. It connects the process map to the metric tree of the next session, where leaks found is labelled a causal failure of a proxy.</p></aside>
+  <aside class="notes"><p>Answer: the last. It connects the process map to the next session, where leaks found is a proxy for water lost that fails in the causal way.</p></aside>
 </section>
 
 <section class="slide lab" id="lab-2-1" data-auto="lab" data-lab="2.1">
@@ -160,23 +160,16 @@
 
 <section class="slide section" id="s2" data-auto="section" data-session="2"></section>
 
-<section class="slide" id="metric-tree" data-lo="LO2">
-  <div class="kicker">The given</div>
-  <h2>Ghadeer's metric tree runs from a goal to leaves people can move</h2>
-  <div class="cols cols-2">
-    <div class="flow v">
-      <div class="step c-navy"><b>Goal</b>Little loss, good service</div>
-      <div class="arrow">↓</div>
-      <div class="step c-teal"><b>Outcomes</b>Non-revenue water · customer service</div>
-      <div class="arrow">↓</div>
-      <div class="step c-coral"><b>Leaves</b>Repair time · leaks found · estimated share · first-contact resolution · handling minutes</div>
-    </div>
-    <ul class="bullets">
-      <li>From month 13, two leaves became <b>targets</b>: repair time of 3 days or less; first-contact resolution of 85% or more</li>
-      <li>A leaf is a <b>proxy</b>: it stands for the goal while nobody pushes on it</li>
-    </ul>
-  </div>
-  <aside class="notes"><p>The tree is the given of outcome 2. Defining metrics well (grain, filters, owner) is DS-307; this session takes a tree as given and asks how it breaks under pressure.</p></aside>
+<section class="slide" id="outcome-or-proxy" data-lo="LO2">
+  <div class="kicker">The outcome and its stand-in</div>
+  <h2>The decision needs an outcome; the number at hand is often a proxy</h2>
+  <table class="t">
+    <tr><th>Decision</th><th>Outcome it needs</th><th>Proxy at hand</th><th>Outcome known</th></tr>
+    <tr><td>Call-centre contract</td><td>No further contact within 30 days</td><td>Call marked resolved</td><td>30 days later</td></tr>
+    <tr><td>Repair crews</td><td>Days from report to final fix</td><td>Days from job created to job closed</td><td>When no reopening follows</td></tr>
+    <tr><td>Leak detection</td><td>Water lost</td><td>Leaks found</td><td>Months later</td></tr>
+  </table>
+  <aside class="notes"><p>A proxy is known early and is easy to move; the outcome is what the decision is about and is known late. Ask the room for a fourth row from their own work. Building a full metric tree and defining each metric belong to DS-307's metric design; here we take one decision at a time and ask whether its number tracks its outcome.</p></aside>
 </section>
 
 <section class="slide" id="goodhart-four" data-lo="LO2">
@@ -192,6 +185,20 @@
   <aside class="notes"><p>The four categories are Manheim and Garrabrant's. Ghadeer examples: regressional, Plan A picking the worst month; causal, leaks found rising because crews search; adversarial, the two targets on the next slides. Extremal appears when a target pushes a measure far beyond its usual range.</p><p>Sources: Manheim and Garrabrant (2018), Categorizing Variants of Goodhart's Law.</p></aside>
 </section>
 
+<section class="slide" id="proxy-earns-place" data-lo="LO2">
+  <div class="kicker">The check</div>
+  <h2>A proxy earns its place by tracking the outcome in past data</h2>
+  <div class="cols cols-2">
+    <div class="stat center"><div class="big">12.1%</div><div class="lbl">contact again within 30 days after a call marked resolved, months 1 to 12</div></div>
+    <div class="stat center"><div class="big">78.2%</div><div class="lbl">contact again within 30 days after a call not marked resolved</div></div>
+  </div>
+  <ul class="bullets mt">
+    <li>Check it in data from before anyone was paid on the proxy</li>
+    <li>Tracking the outcome is necessary, not enough: the action must move both in the same way</li>
+  </ul>
+  <aside class="notes"><p>Lab 2.2, task 2. In year 1 the mark separated settled contacts from unsettled ones by 66 points: a good proxy then. The second bullet is the lesson medicine learned from surrogate end points: drugs that improved the surrogate sometimes harmed patients, because the treatment acted on the surrogate by another path. A target is such a treatment.</p><p>Sources: Fleming and DeMets (1996), Surrogate end points in clinical trials: are we being misled?</p></aside>
+</section>
+
 <section class="slide" id="repair-time-gamed" data-lo="LO2">
   <div class="kicker">The first target</div>
   <h2>Repair time halved; the customer's wait did not</h2>
@@ -199,22 +206,38 @@
     <tr><th>Repair jobs</th><th class="num">Months 1 to 12</th><th class="num">Months 13 to 24</th></tr>
     <tr class="hl"><td>Median days, job created to job closed (the target)</td><td class="num">4</td><td class="num">2</td></tr>
     <tr><td>Jobs reopened after closure</td><td class="num">5.6%</td><td class="num">25.7%</td></tr>
-    <tr><td>Mean days, customer report to job created</td><td class="num">0.25</td><td class="num">1.81</td></tr>
     <tr><td>Mean days, customer report to final fix</td><td class="num">4.85</td><td class="num">5.17</td></tr>
+    <tr><td>Correlation of the target with the customer's wait, per job</td><td class="num">0.67</td><td class="num">0.27</td></tr>
   </table>
-  <aside class="notes"><p>From Lab 2.2, task 2. Read the table bottom-up: on average, what the customer lives with got slightly worse. If someone checks the median report-to-fix time, it fell from 5 to 4 days: most fixes are a little quicker, while reopened jobs add a long tail that raises the mean. Say so; the guardrail is still the reopening rate. Two behaviours: crews close at the first visit (reopenings fourfold) and dispatchers start the clock later (job creation delayed). Both are adversarial in the four-way sense, though nobody needs to be dishonest: the target rewards it.</p></aside>
+  <aside class="notes"><p>From Lab 2.2, task 4. The last row is the proxy's link to the outcome: strong before the target, weak after. On average, what the customer lives with got slightly worse; the median report-to-fix time fell from 5 to 4 days, while reopened jobs add a long tail that raises the mean. Two behaviours: crews close at the first visit (reopenings fourfold) and dispatchers start the clock later (mean days from report to job created rose from 0.25 to 1.81). Both are adversarial in the four-way sense, though nobody needs to be dishonest: the target rewards it.</p></aside>
 </section>
 
 <section class="slide" id="fcr-gamed" data-lo="LO2">
   <div class="kicker">The second target</div>
-  <h2>More calls were marked resolved, and more customers called again</h2>
+  <h2>More calls were marked resolved, and fewer customers were settled</h2>
   <div class="cols cols-3">
-    <div class="stat center"><div class="big">73.5 → 85.9%</div><div class="lbl">contacts marked resolved</div></div>
-    <div class="stat center"><div class="big">22.7 → 26.6%</div><div class="lbl">contacts followed by another within 7 days</div></div>
-    <div class="stat center"><div class="big">7.7 → 6.6</div><div class="lbl">average handling minutes</div></div>
+    <div class="stat center"><div class="big">73.5 → 86.1%</div><div class="lbl">contacts marked resolved (the proxy)</div></div>
+    <div class="stat center"><div class="big">70.4 → 67.0%</div><div class="lbl">contacts with no further contact within 30 days (the outcome)</div></div>
+    <div class="stat center"><div class="big">12.1 → 25.6%</div><div class="lbl">contact again within 30 days after a resolved mark</div></div>
   </div>
-  <div class="callout warn mt"><b>Two changes in one month.</b> The target and a shorter call script both started in month 13 (Lab 1.3): the repeat rise has two candidate causes.</div>
-  <aside class="notes"><p>Lab 2.2, task 3, months 1 to 12 against 13 to 24. The callout is a preview of the history threat in Session 4. Remind the room of the service manager's constraint: repeats are linked by mobile number, so the true repeat rate is higher than 26.6%.</p></aside>
+  <div class="callout warn mt"><b>Two changes in month 13:</b> the target and a shorter call script (Lab 1.3).</div>
+  <aside class="notes"><p>Lab 2.2, task 3, months 1 to 12 against 13 to 24, contacts of the last 30 days left out because their outcome is not known yet. The proxy rose 12.6 points while the outcome fell 3.4: the mark now means less. The callout previews the history threat of Session 4. The service manager trusts repeats within seven days (Lab 1.3); 30 days also catches the customer who calls back when the next bill arrives. Repeats are linked by mobile number, so true repeats are higher still.</p></aside>
+</section>
+
+<section class="slide" id="outcome-arrives-late" data-lo="LO2">
+  <div class="kicker">Time</div>
+  <h2>The outcome arrives late: the card says when, and what to watch until then</h2>
+  <div class="flow">
+    <div class="step c-coral"><b>Day 0</b>Call ends: the proxy is known</div>
+    <div class="arrow">→</div>
+    <div class="step c-amber"><b>Day 30</b>Repeat or not: the outcome is known</div>
+    <div class="arrow">→</div>
+    <div class="step c-navy"><b>Week 4</b>Contract decision</div>
+  </div>
+  <ul class="bullets mt">
+    <li>Contacts of the last 30 days are <b>not yet scored</b>: unknown, not settled</li>
+  </ul>
+  <aside class="notes"><p>The four-week deadline is shorter than the outcome window for the most recent calls, so the decision uses the outcome of earlier months. Counting the unscored contacts as settled would flatter the target. Water lost needs months of balances, so a leak card names the date it will be read. Holding a group back from a change to measure its long-term effect is an experiment design, taught in DS-302's experimentation topic; this course only asks the card to say when the outcome is known.</p></aside>
 </section>
 
 <section class="slide" id="guardrails" data-lo="LO2">
@@ -223,9 +246,9 @@
   <table class="t">
     <tr><th>Guardrail</th><th>Guards</th><th>Behaviour it exposes</th><th class="num">Before → after</th></tr>
     <tr><td>Jobs reopened after closure</td><td>Repair time</td><td>Closing before the leak is fixed</td><td class="num">5.6 → 25.7%</td></tr>
-    <tr><td>Contacts followed by another within 7 days</td><td>First-contact resolution</td><td>Marking a call resolved when the customer must call again</td><td class="num">22.7 → 26.6%</td></tr>
+    <tr><td>Contacts followed by another within 30 days</td><td>First-contact resolution</td><td>Marking a call resolved when the customer must call again</td><td class="num">29.6 → 33.0%</td></tr>
   </table>
-  <aside class="notes"><p>These are the two guardrails of the Lab 2.2 solution. Each comes with its behaviour: the evidence of outcome 2 asks for exactly that pairing. Ask how a crew could game the reopening guardrail (log the second visit as a new job). Answer it with a rule: a new job at the same address within 30 days counts as a reopening.</p></aside>
+  <aside class="notes"><p>The second guardrail is the outcome itself, reported monthly: when the outcome can be counted often enough, it is the best guardrail. Ask how a crew could game the reopening guardrail (log the second visit as a new job). Answer it with a rule: a new job at the same address within 30 days counts as a reopening.</p></aside>
 </section>
 
 <section class="slide" id="good-guardrail" data-lo="LO2">
@@ -236,43 +259,39 @@
     <div class="card c-cyan"><h4>Different owner</h4><p class="small mb0">Someone other than the people under the target produces it: the customer's next call</p></div>
     <div class="card c-purple"><h4>Closer to the goal</h4><p class="small mb0">It measures what the customer or the network lives with: report to final fix</p></div>
   </div>
-  <div class="callout note mt"><b>Pointer.</b> Writing the definition of each metric (grain, filters, owner) is DS-307, Day 1.</div>
-  <aside class="notes"><p>Three tests for any proposed guardrail. Repeat contacts pass all three; "agent self-assessed quality" fails the second. The pointer keeps the boundary with DS-307: this course does not teach metric definition.</p></aside>
+  <aside class="notes"><p>Three tests for any proposed guardrail. Repeat contacts pass all three; "agent self-assessed quality" fails the second. Writing the definition of each metric (grain, filters, owner) is DS-307's metric definition; this course does not teach it.</p></aside>
 </section>
 
-<section class="slide" id="tree-annotated" data-lo="LO2">
+<section class="slide" id="card-names-proxy" data-lo="LO2">
   <div class="kicker">The deliverable</div>
-  <h2>The annotated tree shows each failure and its guardrail on one page</h2>
-  <pre class="code s" data-file="out/metric_tree_annotated.mmd"><code class="language-text">flowchart TD
-  nrw --> repair_time["Median days, job created to closed
-     ⚠ adversarial: closed at first visit, jobs created later"]
-  nrw --> leaks_found["Leaks found per month
-     ⚠ causal: searching harder raises the count"]
-  service --> fcr["First-contact resolution
-     ⚠ adversarial: marked resolved for the bonus"]
-  GR1{{"Guardrail: jobs reopened, %"}} -.- repair_time
-  GR2{{"Guardrail: repeat within 7 days, %"}} -.- fcr</code></pre>
-  <aside class="notes"><p>Shortened from the file Lab 2.2 writes. The outcome's evidence is "an annotated tree with two guardrails and the behaviour each prevents": this is its shape. In the capstone, the permits case has its own tree: decisions per reviewer per week is the obvious target to stress.</p></aside>
+  <h2>The revised card measures the outcome and names the proxy with its check</h2>
+  <pre class="code s" data-file="out/card_2_2.md"><code class="language-text">Variable: contacts with no further contact within 30 days
+Rule: keep the target only if that share is 70% or more
+Proxy: first-contact resolution (marked resolved)
+Check: repeats 12.1% after a resolved mark, 78.2% without (year 1)
+Limit: under the bonus, the mark predicts much less (25.6%)
+Guardrail: repeats within 30 days, reported monthly</code></pre>
+  <aside class="notes"><p>Shortened from the file Lab 2.2 writes. The outcome's evidence is "a framing card that names the outcome, the proxy, the check that links them and one guardrail": this is its shape. In the capstone, decisions per reviewer per week is the obvious proxy to test against the applicant's wait.</p></aside>
 </section>
 
 <section class="slide" id="check-proxies" data-lo="LO2">
   <div class="kicker">Checkpoint</div>
-  <h2>Which guardrail fits this target?</h2>
+  <h2>Which evidence lets a proxy stand in for the outcome?</h2>
   <div class="quiz" data-type="single" data-lo="LO2">
-    <p class="lead">Ghadeer sets readers a new target: 98% of meters read on the scheduled day. Which guardrail best exposes gaming of it?</p>
+    <p class="lead">Ghadeer wants to pay leak crews on "leaks repaired within 48 hours", because water lost is known only from the yearly balance. Which evidence best supports using the proxy?</p>
     <div class="opts">
-      <div class="opt" data-why="Measures effort, not quality: more visits can rise while reads are faked">Number of reader visits per day</div>
-      <div class="opt" data-ok>Size of the correction at the next actual read, by reader</div>
-      <div class="opt" data-why="Moves with the target, not against it: it rises when reads are faked">Share of meters read on the scheduled day, by district</div>
-      <div class="opt" data-why="Comes from the people under the target, so it is gamed in the same move">Readers' own notes on access problems</div>
+      <div class="opt" data-why="Shows the proxy moves, not that water lost moves with it">Repairs within 48 hours rose by a third last year</div>
+      <div class="opt" data-ok>In past years, with nobody paid for speed, districts that repaired faster lost less water</div>
+      <div class="opt" data-why="Comes from the people who would be paid on the proxy">Crew supervisors agree that speed matters most</div>
+      <div class="opt" data-why="Convenience says nothing about the link to the outcome">The measure is easy to compute weekly from the job system</div>
     </div>
-    <div class="callout tip why"><b>Why.</b> A guessed read must be corrected later; large corrections by one reader expose it, and the next read is made by the meter, not by the reader's report.</div>
+    <div class="callout tip why"><b>Why.</b> A proxy earns its place by tracking the outcome in data from before anyone was paid on it.</div>
   </div>
-  <aside class="notes"><p>Answer: correction size at the next actual read. Apply the three tests of the design slide: opposite direction, a different producer, closer to the goal (an accurate bill).</p></aside>
+  <aside class="notes"><p>Answer: the second. Then ask what could still break: once paid, crews may rush repairs that leak again, so the card adds reopenings as the guardrail and names the date the water balance is read.</p></aside>
 </section>
 
 <section class="slide lab" id="lab-2-2" data-auto="lab" data-lab="2.2">
-  <aside class="notes"><p>The tricky step is task 3: the repeat flag needs the next contact of the same account, so sort by account and day before shifting. If someone gets a repeat rate near 50%, they compared with the previous contact of any account. Early finishers do the estimated-reads stretch.</p></aside>
+  <aside class="notes"><p>The tricky step is task 2: the 30-day outcome needs the next contact of the same account, so sort by account and day before shifting, and leave out contacts of the last 30 days. If someone gets a repeat rate near 50%, they compared with the previous contact of any account. Early finishers do the estimated-bills stretch.</p></aside>
 </section>
 
 <!-- Session 3 -->
@@ -299,18 +318,15 @@
 </section>
 
 <section class="slide" id="fixed-before" data-lo="LO4">
-  <div class="kicker">Why before</div>
+  <div class="kicker">Recall · DS-205 pre-registration</div>
   <h2>Choices made after seeing the data bend the answer, even without fishing</h2>
-  <div class="cols cols-2">
-    <ul class="bullets">
-      <li>Which months, which districts, raw or rescaled, mean or median: each choice is a fork</li>
-      <li>Made after looking, each fork drifts toward the result someone hoped for</li>
-      <li>Gelman and Loken: a multiple-comparisons problem arises even with <b>one analysis and no conscious fishing</b></li>
-    </ul>
-    <div class="card tint c-navy"><h4>In Lab 2.3</h4><p class="small mb0">You do not compute the effect of detection. You write the method, the threshold and the exclusions first.</p></div>
-  </div>
-  <div class="callout note mt"><b>Recap.</b> DS-205 pre-registers an experiment; here the same discipline covers any analysis.</div>
-  <aside class="notes"><p>Ask: in Plan A, which fork would you be tempted to take after seeing the numbers? Months 10 to 12 as the "before", because they make the fall look large. That is exactly what Gelman and Loken describe.</p><p>Sources: Gelman and Loken (2013), The garden of forking paths.</p></aside>
+  <ul class="bullets">
+    <li>Which months, which districts, raw or rescaled, mean or median: each choice is a fork</li>
+    <li>Made after looking, each fork drifts toward the result someone hoped for</li>
+    <li>Gelman and Loken: a multiple-comparisons problem arises even with <b>one analysis and no conscious fishing</b></li>
+  </ul>
+  <div class="callout note mt"><b>Recall.</b> DS-205 pre-registers an experiment, where randomisation supplies the comparison. An observational plan fixes the same choices in advance and must also choose its comparison.</div>
+  <aside class="notes"><p>In Lab 2.3 nobody computes the effect of detection: the method, the threshold and the exclusions are written first. Ask: in Plan A, which fork would you be tempted to take after seeing the numbers? Months 10 to 12 as the "before", because they make the fall look large. That is exactly what Gelman and Loken describe.</p><p>Sources: Gelman and Loken (2013), The garden of forking paths.</p></aside>
 </section>
 
 <section class="slide" id="plan-data-grain" data-lo="LO4">
@@ -407,13 +423,13 @@
   <h2>Ten questions that could make the answer wrong</h2>
   <table class="t small">
     <tr><th>Threat</th><th>The question</th><th>Threat</th><th>The question</th></tr>
-    <tr><td>Selection</td><td>Chosen in a way linked to the outcome?</td><td>Construct</td><td>Does the metric still mean what it meant?</td></tr>
+    <tr><td>Selection</td><td>Chosen, or kept, in a way linked to the outcome?</td><td>Construct</td><td>Does the metric still mean what it meant?</td></tr>
     <tr><td>Regression to the mean</td><td>Picked because it was extreme?</td><td>Missing or merged</td><td>Are events lost or merged?</td></tr>
     <tr><td>History</td><td>Did something else change at once?</td><td>Spillover</td><td>Does one unit affect the others?</td></tr>
     <tr><td>Measurement change</td><td>Did the way of measuring change?</td><td>Forking paths</td><td>Choices made after seeing the data?</td></tr>
     <tr><td>Seasonality</td><td>Do the periods differ by season?</td><td>Small sample</td><td>Too few units to see the signal?</td></tr>
   </table>
-  <aside class="notes"><p>The catalogue is in data/threats.json. It is a working list, not a taxonomy to memorise. The left column are classic threats to internal validity; the right column mixes construct, measurement and analysis threats.</p></aside>
+  <aside class="notes"><p>The catalogue is in data/threats.json. It is a working list, not a taxonomy to memorise. The left column are classic threats to internal validity; the right column mixes construct, measurement and analysis threats. Selection includes survivorship: units that left before the data were drawn because of the outcome. Day 3 gives it a session of its own, on a received mains analysis.</p></aside>
 </section>
 
 <section class="slide" id="regression-to-mean" data-lo="LO4">
@@ -512,7 +528,7 @@
   <h2>Three things to keep</h2>
   <div class="cols cols-3">
     <div class="card c-teal"><h4>Know how it is made</h4><p class="small mb0">Estimates, billing cycles and meter swaps move non-revenue water without a drop saved.</p></div>
-    <div class="card c-coral"><h4>Targets bend proxies</h4><p class="small mb0">Pair every target with a guardrail that worsens when it is gamed.</p></div>
+    <div class="card c-coral"><h4>Check the proxy</h4><p class="small mb0">Frame the outcome; keep a proxy only while past data show it tracks the outcome, and guard it.</p></div>
     <div class="card c-purple"><h4>Plan, then look</h4><p class="small mb0">Method, exclusions, detectable change and the deciding result are fixed before the outcome.</p></div>
   </div>
   <aside class="notes"><p>Ask each table for the one threat they would not have seen without the engineer's interview. Usually the bulk-meter drift.</p></aside>
@@ -521,6 +537,6 @@
 <section class="slide dark" id="next" data-label="Next">
   <div class="kicker">Next</div>
   <h2>Day 3: Review others' work</h2>
-  <p class="lead">Tomorrow you review three analyses by the junior analyst and one by the assistant Sareea. Bring your threat list from Lab 2.4: it is the start of a review checklist.</p>
+  <p class="lead">Tomorrow you review analyses received from colleagues, including one that lost the units that failed. Bring your threat list from Lab 2.4: it is the start of a review checklist.</p>
   <aside class="notes"><p>Remind participants that tomorrow's Lab 3.2 gives each participant a variant of their own: they need a participant number from the trainer (1 to 40).</p></aside>
 </section>

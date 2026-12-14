@@ -1,0 +1,30 @@
+# Changes
+
+## 2027.2.0 (2026-12-14)
+
+- Prerequisites: AE-201 Machine Learning Foundations and Model Evaluation replaces DS-204; DS-205 stays.
+- Changed: day 2, session 2 is now "Proxies and the outcome that matters". A proxy earns its place by tracking the
+  outcome in past data, the link breaks under a target, the outcome arrives late, and the card names the proxy, its
+  check and a guardrail: `outcome-or-proxy`, `proxy-earns-place`, `outcome-arrives-late`, `card-names-proxy`, a new
+  `check-proxies`; `repair-time-gamed`, `fcr-gamed` and `guardrails` use the 30-day outcome. The metric-tree slides
+  were removed (metric trees are DS-307's).
+- Changed: Lab 2.2 is now "Does the proxy track the outcome?" (`D2_2_proxy_and_outcome.ipynb`), on the contact and
+  repair records, with the draft card `labs/data/card_2_2.json` and the reference `labs/data/reference/proxy.json`.
+- Changed: day 2, session 3 is titled "Analysis plans for observational questions"; `fixed-before` is the one recall
+  of DS-205 pre-registration.
+- Changed: day 2, session 4 names survivorship under selection and points to day 3.
+- Replaced: day 3, session 3 is now "Survivorship and selection traps": `received-claim`,
+  `who-is-missing`, `rebuild-cohort`, `ranking-reverses`, `selection-family`, `questions-to-ask`, `selection-note`,
+  `check-selection`. Lab 3.3 is now "The mains that left the register" (`D3_3_selection_traps.ipynb`), with the mains
+  register, the replacement log and four received claims in `labs/data/review/`. The session on assistant-generated
+  analysis, its lab and its data were removed (that topic is DS-206's).
+- Changed: Lab 3.4's notes N3, N6 and N7 are about the mains analysis; N7 is critical, so three notes come first.
+- Outcomes: LO2 and LO5 re-worded for the proxy check and the selection trap.
+- Removed: the names of the capstone's sponsor and section head; both are roles now. The capstone's analysis is a
+  colleague's.
+- Day 1: on-slide text shortened (detail moved to the notes); the recall cites AE-201 and DS-308 by topic.
+- Practice questions: 16 exam-style questions added (`q-framing-05`, `q-types-04`, `q-interview-04`, `q-feasible-04`,
+  `q-datamade-04`, `q-proxy-06`, `q-proxy-07`, `q-plan-04`, `q-threats-04`, `q-checklist-04`, `q-flaws-04`,
+  `q-select-01` to `q-select-03`, `q-notes-04`, `q-notes-05`); `q-assistant-01` to `q-assistant-03` removed;
+  `q-proxy-04` moved to the water balance; `q-notes-02` re-worded.
+- Sources: Fleming and DeMets (1996), Hernán, Hernández-Díaz and Robins (2004), Mangel and Samaniego (1984).

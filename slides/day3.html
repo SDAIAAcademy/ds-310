@@ -1,5 +1,5 @@
 <section class="slide title" id="title" data-auto="title">
-  <aside class="notes"><p>Day 3 turns the participant into a reviewer. Three analyses: a short notebook, a seeded-flaw notebook with a variant per participant, and an assistant's analysis. The day ends with review notes people act on and the capstone kickoff. Hand out participant numbers 1 to 40 now: Lab 3.2 needs them.</p></aside>
+  <aside class="notes"><p>Day 3 turns the participant into a reviewer. Three analyses: a short notebook, a seeded-flaw notebook with a variant per participant, and a mains analysis that reads only the pipes still in service. The day ends with review notes people act on and the capstone kickoff. Hand out participant numbers 1 to 40 now: Lab 3.2 needs them.</p></aside>
 </section>
 
 <section class="slide" id="agenda" data-auto="agenda">
@@ -252,106 +252,106 @@ D2    635</code></pre>
 
 <section class="slide section" id="s3" data-auto="section" data-session="3"></section>
 
-<section class="slide" id="assistant-failures" data-lo="LO5">
-  <div class="kicker">What to expect</div>
-  <h2>An assistant's analysis looks finished; check five things before believing it</h2>
-  <div class="cols cols-2">
-    <ul class="bullets">
-      <li><b>It may not run</b>: a column or a function that does not exist</li>
-      <li><b>Its numbers may not come from its code</b>: a summary written beside the output</li>
-      <li><b>Outside numbers</b> with no source: benchmarks, norms</li>
-    </ul>
-    <ul class="bullets">
-      <li><b>The direction</b> of a change reversed in the words</li>
-      <li><b>The method</b> answers an easier question than the one asked</li>
-    </ul>
-  </div>
-  <div class="callout note mt"><b>Recap.</b> Recomputing and running a request twice are DS-206; here you review someone else's assistant-generated work.</div>
-  <aside class="notes"><p>The perishable part of this session: which assistants are used and their typical failures change each edition. The five checks are durable. Lab 3.3 meets four of them at once.</p></aside>
-</section>
-
-<section class="slide" id="sareea-summary" data-lo="LO5">
-  <div class="kicker">The case</div>
-  <h2>Sareea's summary reversed the direction of the change</h2>
+<section class="slide" id="received-claim" data-lo="LO5">
+  <div class="kicker">The received analysis</div>
+  <h2>Network planning says cast iron bursts least, so renew PVC first</h2>
   <table class="t">
-    <tr><th>Al-Nakheel, billed m3 per account per month</th><th class="num">Before</th><th class="num">After</th><th class="num">Change</th></tr>
-    <tr><td>Sareea's summary</td><td class="num">21.4</td><td class="num">19.6</td><td class="num">-8.2%</td></tr>
-    <tr class="hl"><td>Recomputed from reads.csv</td><td class="num">25.8</td><td class="num">28.7</td><td class="num">+11.5%</td></tr>
+    <tr><th>Mains in the asset register</th><th class="num">Bursts per 100 km a year, 2022 to 2026</th></tr>
+    <tr><td>Cast iron, laid 1968 to 1989</td><td class="num">6.7</td></tr>
+    <tr><td>Ductile iron, laid 1990 to 2004</td><td class="num">7.8</td></tr>
+    <tr><td>PVC, laid 2005 to 2016</td><td class="num">10.4</td></tr>
   </table>
-  <div class="callout warn mt"><b>And.</b> The notebook stops at cell s2 (no column "consumption"), and the "industry benchmark of 15%" has no source.</div>
-  <aside class="notes"><p>Lab 3.3 run. None of the summary's numbers can be found in the data, and the notebook as delivered could never have produced them. Ask: how many of you would have forwarded the summary had it arrived with a chart?</p></aside>
+  <div class="callout note mt"><b>It reruns exactly.</b> The question is which rows went in.</div>
+  <aside class="notes"><p>Lab 3.3, task 2. The analysis is short, clean and reproducible: the Session 1 checklist finds little. Ask the room whether they would forward it to the capital committee. Then ask what an asset register is: a list of the assets in service today.</p></aside>
 </section>
 
-<section class="slide" id="four-checks" data-lo="LO5">
-  <div class="kicker">Four checks</div>
-  <h2>All four checks fail, each with its evidence</h2>
-  <table class="t small">
-    <tr><th>Check</th><th>Result</th><th>Evidence</th></tr>
-    <tr><td>Reruns as delivered</td><td>fail</td><td>KeyError: "consumption" is not a column</td></tr>
-    <tr><td>Every number traced to output</td><td>fail</td><td>21.4, 19.6 and -8.2% appear nowhere</td></tr>
-    <tr><td>Outside numbers sourced</td><td>fail</td><td>The 15% benchmark has no source</td></tr>
-    <tr><td>Method fits the question</td><td>fail</td><td>Bills measure what the meters register, not what people use</td></tr>
+<section class="slide" id="who-is-missing" data-lo="LO5">
+  <div class="kicker">Who left</div>
+  <h2>The register lists survivors: mains replaced after two bursts left it</h2>
+  <div class="flow">
+    <div class="step c-navy"><b>600 mains</b>in the ground, start of 2022</div>
+    <div class="arrow">→</div>
+    <div class="step c-coral"><b>165 replaced</b>after a second burst, moved to a log</div>
+    <div class="arrow">→</div>
+    <div class="step c-teal"><b>435 in the register</b>what the analysis read</div>
+  </div>
+  <p class="lead mt">The rule that removed mains is the outcome being measured, so the mains that burst most are the ones missing.</p>
+  <aside class="notes"><p>This is survivorship: units leave the data because of the outcome, before anyone draws the data. Wald's advice to armour aircraft where the returning planes showed no hits is the classic case: the planes hit elsewhere did not return.</p><p>Sources: Mangel and Samaniego (1984), Abraham Wald's work on aircraft survivability.</p></aside>
+</section>
+
+<section class="slide" id="rebuild-cohort" data-lo="LO5">
+  <div class="kicker">The fix</div>
+  <h2>Rebuild the cohort, and count each main only while it was in service</h2>
+  <pre class="code s" data-file="labs/D3_3_selection_traps.ipynb"><code class="language-python">reg = register.assign(km_years=register.length_km * 5)
+rep = replaced.assign(km_years=replaced.length_km
+                      * (replaced.replaced_year - 2021))
+full = pd.concat([reg, rep])
+g = full.groupby("material")
+rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
+  <aside class="notes"><p>Lab 3.3, task 3. Two details matter. A replaced main counts only for its years in service, so the denominator is km-years, not length times five. And the cohort is defined at the start of the window: mains laid after 2022 would need their own start year. Check that every main appears once.</p></aside>
+</section>
+
+<section class="slide" id="ranking-reverses" data-lo="LO5">
+  <div class="kicker">The result</div>
+  <h2>Counted with the mains that left, cast iron bursts most</h2>
+  <table class="t">
+    <tr><th>Bursts per 100 km a year</th><th class="num">Register only</th><th class="num">Whole cohort</th><th class="num">Share replaced</th></tr>
+    <tr class="hl"><td>Cast iron</td><td class="num">6.7</td><td class="num">24.8</td><td class="num">32.0%</td></tr>
+    <tr><td>Ductile iron</td><td class="num">7.8</td><td class="num">16.0</td><td class="num">19.4%</td></tr>
+    <tr><td>PVC</td><td class="num">10.4</td><td class="num">21.8</td><td class="num">29.2%</td></tr>
   </table>
-  <aside class="notes"><p>The last check is the one participants miss: even the corrected computation answers "did bills change", not "did consumption change". That is Day 2's measurement change, met again in an assistant's output.</p></aside>
+  <aside class="notes"><p>The group that lost most to the outcome looks best among its survivors. Cast iron and PVC have overlapping intervals (the lab's stretch), so the settled finding is that cast iron is not the soundest, not that it is certainly the worst. Pipe age would be the next question.</p></aside>
 </section>
 
-<section class="slide" id="duty-to-verify" data-lo="LO5">
-  <div class="kicker">The national guideline</div>
-  <h2>Verifying assistant output before use is a duty, not a courtesy</h2>
-  <div class="cols cols-2">
-    <ul class="bullets">
-      <li>Identify content generated with generative AI</li>
-      <li>Check it for factual accuracy, especially in official reports</li>
-      <li>Verify generated code before using or running it</li>
-    </ul>
-    <div class="card tint c-navy"><h4>Source</h4><p class="small mb0">SDAIA's Generative AI Guidelines for Government, in its sections on reliability and on users' responsibilities.</p></div>
+<section class="slide" id="selection-family" data-lo="LO5">
+  <div class="kicker">The family</div>
+  <h2>Three ways the outcome chooses the rows you receive</h2>
+  <div class="cols cols-3">
+    <div class="card c-coral"><h4>Survivorship</h4><p class="small mb0">Units removed by the outcome before the data were drawn: mains replaced after bursts</p></div>
+    <div class="card c-amber"><h4>Self-selection</h4><p class="small mb0">Units chose the group compared: households that joined a water-saving programme</p></div>
+    <div class="card c-purple"><h4>Selection on the outcome</h4><p class="small mb0">Only units with one result were measured: a survey of closed complaints only</p></div>
   </div>
-  <aside class="notes"><p>Paraphrased, not quoted: the guideline asks users to identify generated content, proofread it for accuracy, verify outputs particularly for official reports, and verify generated code before executing it. The verification note of the lab is how a reviewer shows that duty was met.</p><p>Sources: SDAIA, Generative AI Guidelines for Government.</p></aside>
+  <aside class="notes"><p>All three are the same structure: whether a unit is in the data depends on the outcome, or on something that drives it. The survey of closed complaints never hears from the customers whose complaints are still open or who gave up. Session 4 of Day 2 listed selection among the ten threats; here it is met in received work.</p><p>Sources: Hernán, Hernández-Díaz and Robins (2004), A structural approach to selection bias.</p></aside>
 </section>
 
-<section class="slide" id="verification-note" data-lo="LO5">
-  <div class="kicker">The deliverable</div>
-  <h2>A verification note says what may be used, what may not, and what next</h2>
-  <div class="cols cols-2">
-    <div class="card c-coral"><h4>Status</h4><p class="small mb0">Not verified: do not use the summary</p></div>
-    <div class="card c-teal"><h4>May be used</h4><p class="small mb0">Billed m3 per account in Al-Nakheel rose from 25.8 to 28.7 (+11.5%) after the smart meters</p></div>
-    <div class="card c-amber"><h4>May not be used</h4><p class="small mb0">The 8.2% fall, the 15% benchmark, the roll-out advice</p></div>
-    <div class="card c-navy"><h4>Next</h4><p class="small mb0">Measure use another way (night flow at the district meter), against districts without smart meters</p></div>
-  </div>
-  <aside class="notes"><p>The note ends with a label: assistant-generated, by whom, verified by whom, and with what result. A verified analysis keeps its label too: the reader deserves to know how it was made.</p></aside>
+<section class="slide" id="questions-to-ask" data-lo="LO5">
+  <div class="kicker">The reviewer's questions</div>
+  <h2>Ask four questions of any received analysis before its numbers</h2>
+  <ol class="bullets">
+    <li>Which units were in the population at the start?</li>
+    <li>Which left before the data were drawn, and when?</li>
+    <li>Is leaving linked to the outcome?</li>
+    <li>Do records of the leavers exist: a log, an archive, closed accounts?</li>
+  </ol>
+  <div class="callout warn mt"><b>No records?</b> Say so in the note, bound the result, or withdraw the claim.</div>
+  <aside class="notes"><p>The fourth question decides the fix. Ghadeer kept a replacement log, so the cohort could be rebuilt. When nothing was kept, the reviewer can still say which way the bias runs and ask for the claim to be limited to the survivors.</p></aside>
 </section>
 
-<section class="slide" id="hosted-models" data-lo="LO5">
-  <div class="kicker">In the lab</div>
-  <h2>A hosted model may analyse synthetic data; Ghadeer's real extracts stay inside</h2>
-  <div class="cols cols-2">
-    <ul class="bullets">
-      <li>The stretch sends the same prompt to a free hosted open-weight model, and you verify its answer the same way</li>
-      <li>Without a key, the lab returns Sareea's recorded answer and says so</li>
-    </ul>
-    <div class="callout warn"><b>Classification.</b> Billing and contact extracts are Restricted: they do not go to a public assistant. The course data is synthetic, which is why it may.</div>
-  </div>
-  <aside class="notes"><p>Free model names change every few weeks: the lab reads ASSISTANT_MODEL and falls back to a stand-in. The classification rule is from Day 1; repeat it here because this is where people break it.</p></aside>
+<section class="slide" id="selection-note" data-lo="LO5">
+  <div class="kicker">The note</div>
+  <h2>The review note names the missing units, the reversal and the fix</h2>
+  <div class="card c-teal"><h4>Note M1 · critical</h4><p class="small mb0">Cell m2 reads the register only, so the mains replaced after two bursts are missing. Cast iron looks soundest at 6.7 bursts per 100 km a year; with the replaced mains it is 24.8, the highest, and the renewal order reverses. <i>Fix:</i> rebuild the cohort from the register and the replacement log, divide bursts by km-years, and rank the materials again with an interval for each.</p></div>
+  <aside class="notes"><p>The note follows the three parts of Session 4: problem with its location, consequence for the decision with numbers, an action as the fix. Lab 3.4 ranks it among the critical notes.</p></aside>
 </section>
 
-<section class="slide" id="check-assistant" data-lo="LO5">
+<section class="slide" id="check-selection" data-lo="LO5">
   <div class="kicker">Checkpoint</div>
-  <h2>What do you do with this summary?</h2>
+  <h2>What do you ask first?</h2>
   <div class="quiz" data-type="single" data-lo="LO5">
-    <p class="lead">An assistant's notebook runs, and its summary's three numbers all appear in the output. The summary concludes that smart meters "cut leakage in Al-Nakheel by nine points".</p>
+    <p class="lead">A received analysis: of the smart meters installed three years ago and still in service, 98% read correctly, so the meters are reliable.</p>
     <div class="opts">
-      <div class="opt" data-ok>Withhold it: the numbers are right but the method measures billing, not leakage</div>
-      <div class="opt" data-why="Treats traced numbers as a verified conclusion: tracing checks the arithmetic, not what it measures">Accept it: every number traces to the output</div>
-      <div class="opt" data-why="Assumes the problem is presentation: a clearer chart of the wrong measure still misleads">Accept it once a chart is added</div>
-      <div class="opt" data-why="Blames the tool rather than the analysis: the same flaw would sink a human-written version">Reject it because an assistant wrote it</div>
+      <div class="opt" data-ok>How many meters from that batch were removed as faulty, and are they counted?</div>
+      <div class="opt" data-why="Tests noise in the rows received, not whether the right rows were received">Is 98% far enough above the supplier's figure to be significant?</div>
+      <div class="opt" data-why="A second analyst reading the same rows repeats the same selection">Did a second analyst check the reads?</div>
+      <div class="opt" data-why="Presentation cannot restore the meters that left">Would a chart by district make the result clearer?</div>
     </div>
-    <div class="callout tip why"><b>Why.</b> Passing three checks is not passing four: non-revenue water fell because the new meters bill more, so the claim about leakage is a measurement change.</div>
+    <div class="callout tip why"><b>Why.</b> "Still in service" keeps only the meters that survived; faulty ones left because of the outcome.</div>
   </div>
-  <aside class="notes"><p>Answer: withhold it. The last option matters: assistant-generated is a reason to verify, not to reject. The checks apply to any analysis.</p></aside>
+  <aside class="notes"><p>Answer: the first. The phrase to listen for in any received claim is "still", "remaining", "after a year": each marks a population filtered by time.</p></aside>
 </section>
 
 <section class="slide lab" id="lab-3-3" data-auto="lab" data-lab="3.3">
-  <aside class="notes"><p>Participants often fix the column and stop: push them to the fourth check. If a participant has a working key, the stretch shows a live model's answer; compare two participants' answers to the same prompt to show variability.</p></aside>
+  <aside class="notes"><p>The common slip is in task 3: counting a replaced main for all five years, which hides part of the effect. Ask what a main replaced in 2023 contributed in 2024 (nothing). Early finishers do the interval stretch and find that cast iron and PVC overlap.</p></aside>
 </section>
 
 <!-- Session 4 -->
@@ -387,10 +387,11 @@ D2    635</code></pre>
     <tr><th>Rank</th><th>Note</th><th>Consequence</th></tr>
     <tr class="hl"><td>1</td><td>Success measured as leaks found</td><td>Reverses the decision</td></tr>
     <tr class="hl"><td>2</td><td>Before-after with no comparison</td><td>Adds about 1.8 points, past the rule</td></tr>
-    <tr><td>3 to 6</td><td>The unsourced 15%; estimates as actual reads; the join; no interval</td><td>A wrong or unverifiable number</td></tr>
+    <tr class="hl"><td>3</td><td>Mains register read without the replaced mains</td><td>Reverses the renewal order</td></tr>
+    <tr><td>4 to 6</td><td>The unsourced norm of 15; the join; no interval</td><td>A wrong or unverifiable number</td></tr>
     <tr><td>7, 8</td><td>Chart axis; the spelling in the export</td><td>Cosmetic, or a cause handled elsewhere</td></tr>
   </table>
-  <aside class="notes"><p>The order of the Lab 3.4 solution, which the check accepts when the two critical notes come first and the two cosmetic ones last. The middle four can be argued; ask two participants to defend different orders.</p></aside>
+  <aside class="notes"><p>The order of the Lab 3.4 solution, which the check accepts when the three critical notes come first and the two cosmetic ones last. The middle four can be argued; ask two participants to defend different orders.</p></aside>
 </section>
 
 <section class="slide" id="verdict-first" data-lo="LO5 LO6">
@@ -405,8 +406,8 @@ D2    635</code></pre>
   <h2>A review can conclude that the request needed another kind of analysis</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li>Sareea's request asked a causal question and got a description of bills</li>
-      <li>The right answer is a causal analysis against districts without smart meters, on a measure of use</li>
+      <li>The logger request needs a causal analysis against the other districts, not a count of leaks found</li>
+      <li>The mains request needs a description of the whole cohort, not a model: a rate per km-year answers it</li>
       <li>Sometimes the right recommendation is <b>no analysis yet</b>: the data cannot reach the question by the date</li>
     </ul>
     <div class="card tint c-navy"><h4>In the capstone defence</h4><p class="small mb0">You recommend the kind of analysis, and defend it when the sponsor changes a constraint.</p></div>
@@ -419,27 +420,27 @@ D2    635</code></pre>
   <h2>Hima Municipality's permits backlog doubled: frame it, plan it, review an analysis of it</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li><b>Sponsor:</b> Fahda Al-Bishr, director of permits: "Should we hire six more plan reviewers?"</li>
-      <li><b>Data:</b> 3,600 synthetic applications, an inventory, and an assistant-drafted analysis to review</li>
+      <li><b>Sponsor:</b> the director of permits: "Should we hire six more plan reviewers?"</li>
+      <li><b>Data:</b> 3,600 synthetic applications, an inventory, and a colleague's analysis to review</li>
       <li><b>Hand in:</b> a framing card, a two-page plan, ranked review notes, in a public repository</li>
     </ul>
     <div class="stack dense">
       <div class="stat center"><div class="big">8 + 10</div><div class="lbl">minutes: the talk, during which the sponsor changes a constraint, then the defence</div></div>
     </div>
   </div>
-  <aside class="notes"><p>The brief is labs/capstone/BRIEF.md. Point out the trap the head of plan review hints at: incomplete online applications, returned to applicants. The practice constraint change is in the repository; the one used in the defence is unseen. Individual work; AI-full is allowed, and an assistant-drafted analysis is itself an object of review.</p></aside>
+  <aside class="notes"><p>The brief is labs/capstone/BRIEF.md. Point out the trap the head of plan review hints at: incomplete online applications, returned to applicants. The practice constraint change is in the repository; the one used in the defence is unseen. Individual work; AI-full is allowed, with the AI-use section of the README filled in. The colleague's analysis averages decided applications only: ask Session 3's questions of it.</p></aside>
 </section>
 
 <section class="slide" id="check-notes" data-lo="LO5">
   <div class="kicker">Checkpoint</div>
   <h2>Which note will the author act on?</h2>
   <div class="quiz" data-type="single" data-lo="LO5">
-    <p class="lead">Four notes on the same flaw in Sareea's analysis, which treats estimated bills as actual reads.</p>
+    <p class="lead">Four notes on the same flaw in the mains analysis, which reads only the mains still in service.</p>
     <div class="opts">
-      <div class="opt" data-why="Names the topic only: the author cannot tell where or why it matters">"What about estimated reads?"</div>
-      <div class="opt" data-why="Has a fix but no consequence: the author cannot judge whether it is worth doing first">"Use actual reads only."</div>
-      <div class="opt" data-why="States a consequence with no location or fix, and about the author rather than the analysis">"You have overstated the change."</div>
-      <div class="opt" data-ok>"Cell s2 averages estimated bills as reads, so the change mixes billing timing with metering; recompute on actual reads and report the estimated share."</div>
+      <div class="opt" data-why="Names the topic only: the author cannot tell where or why it matters">"What about the mains that were replaced?"</div>
+      <div class="opt" data-why="Has a fix but no consequence: the author cannot judge whether it is worth doing first">"Add the replacement log."</div>
+      <div class="opt" data-why="States a consequence with no location or fix, and about the author rather than the analysis">"You have made cast iron look too good."</div>
+      <div class="opt" data-ok>"Cell m2 reads the register only, so replaced mains are missing and the renewal order reverses; rebuild the cohort with the replacement log."</div>
     </div>
     <div class="callout tip why"><b>Why.</b> Only the last says where, what it does to the result, and what to do, in words about the analysis.</div>
   </div>
@@ -456,7 +457,7 @@ D2    635</code></pre>
   <div class="cols cols-3">
     <div class="card c-teal"><h4>Rerun, then read</h4><p class="small mb0">Run the analysis, reconcile every sentence with its output, then score five areas.</p></div>
     <div class="card c-coral"><h4>Rank by consequence</h4><p class="small mb0">A flaw that flips the decision goes first, whatever order you found it in.</p></div>
-    <div class="card c-purple"><h4>Verify, label, then use</h4><p class="small mb0">Assistant output passes four checks and carries its label before anyone acts on it.</p></div>
+    <div class="card c-purple"><h4>Ask who left</h4><p class="small mb0">Before the numbers, ask which units left the data and whether the outcome made them leave.</p></div>
   </div>
   <aside class="notes"><p>Close the teaching days by returning to the opening question of Day 1: an analysis nobody used. Now participants can frame it so it is usable, plan it so it is sound, and review it so it is trusted.</p></aside>
 </section>

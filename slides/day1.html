@@ -13,7 +13,6 @@
     <ul class="bullets">
       <li><b>2,400 accounts</b>, 24 months of bills, district bulk meters, leak repairs and a contact-centre log</li>
       <li>Managers ask about <b>water loss</b>, estimated bills, repeat complaints, loggers and smart meters</li>
-      <li>Every number has a story of how it was made: <b>meters, billing cycles, repair jobs</b></li>
       <li>All data is synthetic, from a fixed seed</li>
     </ul>
     <div class="stack dense">
@@ -22,7 +21,7 @@
       <div class="card c-purple"><h4>You</h4><p class="small mb0">Senior analyst who frames, plans and reviews</p></div>
     </div>
   </div>
-  <aside class="notes"><p>Introduce the people once; they return every day. The billing manager runs billing, the data protection officer rules on data use, a junior analyst wrote the notebooks you review on Day 3, and Sareea is the assistant that wrote one of them.</p></aside>
+  <aside class="notes"><p>Every number has a story of how it was made: meters, billing cycles, repair jobs. Introduce the people once; they return every day. The billing manager runs billing, the data protection officer rules on data use, a junior analyst wrote the notebooks you review on Day 3, and the network planning section sends the mains analysis.</p></aside>
 </section>
 
 <section class="slide" id="setup-check">
@@ -32,15 +31,14 @@
     <ul class="bullets">
       <li><b>Colab:</b> open <code>00_setup_check</code> from the course page; it clones the repository</li>
       <li><b>Laptop:</b> from <code>labs/</code>, run <code>uv sync</code>, then <code>uv run jupyter lab</code></li>
-      <li>Nothing downloads a model; everything runs on a laptop processor</li>
-      <li>A free hosted model key is optional: without it, tutor and assistant cells use a stand-in and say so</li>
+      <li>A free hosted model key is optional: without it, tutor cells use a stand-in and say so</li>
     </ul>
     <pre class="code" data-file="00_setup_check"><code class="language-text">missing libraries: none
 reads.csv: 57,600 bills, 2,400 accounts, 6 districts
 hosted model: none; labs use stand-ins
 setup complete</code></pre>
   </div>
-  <aside class="notes"><p>Ask everyone to run the setup check now. Common failures: an old Python (the labs need 3.11 or later), a corporate proxy blocking the clone in Colab (use a personal account), and on Windows a path that is too long (clone into a short folder).</p></aside>
+  <aside class="notes"><p>Nothing downloads a model; everything runs on a laptop processor. Ask everyone to run the setup check now. Common failures: an old Python (the labs need 3.11 or later), a corporate proxy blocking the clone in Colab (use a personal account), and on Windows a path that is too long (clone into a short folder).</p></aside>
 </section>
 
 <!-- Session 1 -->
@@ -80,8 +78,8 @@ setup complete</code></pre>
     <div class="card c-cyan"><h4>The decision</h4><p class="small mb0">A question that ends in a choice: "Should ...?", "Which ...?"</p></div>
     <div class="card c-coral"><h4>Options</h4><p class="small mb0">At least two, and "do nothing" among them: every option is judged against it</p></div>
   </div>
-  <div class="callout note mt"><b>Recap.</b> DS-308 Day 1 frames a decision for a memo; DS-204 Day 1 frames a prediction for a decision. Here the frame goes further: an estimand and a rule.</div>
-  <aside class="notes"><p>Participants who took DS-308 or DS-204 know the first three boxes; keep this to a minute. The new part is what follows: the estimand fixes exactly what number answers the decision, and the rule fixes what that number must be.</p></aside>
+  <div class="callout note mt"><b>Recap.</b> DS-308 frames a decision for a briefing; AE-201 frames a prediction as a decision. Here the frame adds an estimand and a rule.</div>
+  <aside class="notes"><p>Participants who took AE-201 or DS-308 know the first three boxes; keep this to a minute. The new part is what follows: the estimand fixes exactly what number answers the decision, and the rule fixes what that number must be.</p></aside>
 </section>
 
 <section class="slide" id="estimand-parts" data-lo="LO1">
@@ -126,8 +124,8 @@ setup complete</code></pre>
     <div class="card c-coral"><h4>Not a rule</h4><p class="small mb0">"Buy loggers if detection works well."<br/>"Act if many bills are estimated."</p></div>
     <div class="card c-teal"><h4>A rule</h4><p class="small mb0">"Buy for a district if detection cut non-revenue water by at least 3 points and the district is above 25%."<br/>"Book second visits if more than 10% of Al-Hamra bills are estimated."</p></div>
   </div>
-  <div class="callout tip mt"><b>Why write it now.</b> A threshold set after the result is seen bends to the result. Al-Hamra's share is 16.4% (Lab 1.1): the rule was set before anyone looked.</div>
-  <aside class="notes"><p>Ask where the thresholds come from: cost (what a district's loggers cost against the water they save), capacity, or policy. If nobody can say, the rule is a placeholder and the card says so. The 16.4% is the Lab 1.1 run over two years.</p></aside>
+  <div class="callout tip mt"><b>Why now.</b> A threshold set after the result bends to the result.</div>
+  <aside class="notes"><p>Al-Hamra's estimated share is 16.4% (Lab 1.1): the 10% rule was set before anyone looked. Ask where the thresholds come from: cost (what a district's loggers cost against the water they save), capacity, or policy. If nobody can say, the rule is a placeholder and the card says so. The 16.4% is the Lab 1.1 run over two years.</p></aside>
 </section>
 
 <section class="slide" id="affected-and-personal-data" data-lo="LO1">
@@ -137,11 +135,10 @@ setup complete</code></pre>
     <ul class="bullets">
       <li><b>Affected:</b> customers facing interruptions, readers, crews, the budget that funds something else</li>
       <li><b>Personal data:</b> a district total answers R4; names, mobiles and national IDs do not help</li>
-      <li>Decide it on the card, before the data request is written</li>
     </ul>
-    <div class="card tint c-navy"><h4>The rule behind it</h4><p class="small mb0">The Personal Data Protection Law limits collected personal data to the minimum the purpose needs; its implementing regulation asks for a map linking each item to a purpose.</p></div>
+    <div class="card tint c-navy"><h4>The rule behind it</h4><p class="small mb0">The Personal Data Protection Law limits personal data to the minimum the purpose needs.</p></div>
   </div>
-  <aside class="notes"><p>This is a design step, not a compliance afterthought. Paraphrase only: Article 11 of the PDPL limits content to the minimum necessary for the purpose, and Article 19 of the implementing regulation repeats data minimisation with data maps. Do not read clauses aloud from memory.</p><p>Sources: Personal Data Protection Law; Implementing Regulation of the PDPL.</p></aside>
+  <aside class="notes"><p>Decide it on the card, before the data request is written. The implementing regulation of the law asks for a map linking each item of personal data to a purpose. This is a design step, not a compliance afterthought. Paraphrase only: Article 11 of the PDPL limits content to the minimum necessary for the purpose, and Article 19 of the implementing regulation repeats data minimisation with data maps. Do not read clauses aloud from memory.</p><p>Sources: Personal Data Protection Law; Implementing Regulation of the PDPL.</p></aside>
 </section>
 
 <section class="slide" id="peer-test" data-lo="LO1">
@@ -248,9 +245,8 @@ setup complete</code></pre>
   </div>
   <ul class="bullets mt">
     <li>Say what data would make it answerable, and what decision it would serve</li>
-    <li>Do not produce a chart that pretends to answer the original</li>
   </ul>
-  <aside class="notes"><p>The reframed version is the Lab 1.2 stretch. It is answerable from the contact log, and it serves a decision (which two reasons to fix). The original could only be answered by a survey or interviews, and still has no decision.</p></aside>
+  <aside class="notes"><p>Do not produce a chart that pretends to answer the original. The reframed version is the Lab 1.2 stretch. It is answerable from the contact log, and it serves a decision (which two reasons to fix). The original could only be answered by a survey or interviews, and still has no decision.</p></aside>
 </section>
 
 <section class="slide" id="constraint-changes" data-lo="LO6">
@@ -276,10 +272,9 @@ setup complete</code></pre>
     <ul class="bullets">
       <li>The model is a cycle of <b>six phases</b>: useful as a checklist of stages</li>
       <li>It assumes a model will be built: no place for "description is enough" or "no analysis"</li>
-      <li>It says little about stakeholders, estimands or when to stop</li>
     </ul>
   </div>
-  <aside class="notes"><p>Use CRISP-DM as a map of where framing sits, not as a method of framing. The phase list is in IBM's CRISP-DM guide. Its limit for this course: it presumes a modelling project, while half of Ghadeer's requests need a description or nothing.</p><p>Sources: IBM SPSS Modeler, CRISP-DM Help Overview.</p></aside>
+  <aside class="notes"><p>It also says little about stakeholders, estimands or when to stop. Use CRISP-DM as a map of where framing sits, not as a method of framing. The phase list is in IBM's CRISP-DM guide. Its limit for this course: it presumes a modelling project, while half of Ghadeer's requests need a description or nothing.</p><p>Sources: IBM SPSS Modeler, CRISP-DM Help Overview.</p></aside>
 </section>
 
 <section class="slide" id="check-question-type" data-lo="LO6">
@@ -314,8 +309,7 @@ setup complete</code></pre>
     <div class="card c-cyan"><h4>Use</h4><p class="small mb0">Team leaders; the outsourced call-centre supplier</p></div>
     <div class="card c-coral"><h4>Affected</h4><p class="small mb0">Customers who call again; agents whose bonus rides on a target; older customers with estimated bills</p></div>
   </div>
-  <div class="callout warn mt"><b>What goes wrong.</b> Only the decider is interviewed, and the affected groups appear for the first time in a complaint.</div>
-  <aside class="notes"><p>This is the map participants draw before the Lab 1.3 interview, for request R3. The affected column is where the ethics of the analysis live: the agents' bonuses and the older customers in Al-Hamra both shape what a fair answer looks like.</p></aside>
+  <aside class="notes"><p>What goes wrong: only the decider is interviewed, and the affected groups appear for the first time in a complaint. This is the map participants draw before the Lab 1.3 interview, for request R3. The affected column is where the ethics of the analysis live: the agents' bonuses and the older customers in Al-Hamra both shape what a fair answer looks like.</p></aside>
 </section>
 
 <section class="slide" id="open-questions" data-lo="LO3">
@@ -334,9 +328,9 @@ setup complete</code></pre>
   <div class="kicker">What to ask</div>
   <h2>Six topics cover most of what a stakeholder knows and you do not</h2>
   <ol class="bullets">
-    <li><b>The decision and its date</b>: what will you do differently, and by when?</li>
+    <li><b>The decision and its date</b>: what changes, and by when?</li>
     <li><b>How the number is counted</b>: how do you know it is a repeat, a leak, an estimate?</li>
-    <li><b>Acceptable evidence</b>: what would convince you, and what would you not trust?</li>
+    <li><b>Acceptable evidence</b>: what would convince you?</li>
     <li><b>Incentives</b>: which targets do people work under?</li>
     <li><b>What changed</b>: what moved in the last year?</li>
     <li><b>Rules on data</b>: what may be used, by whom, where?</li>
@@ -365,7 +359,7 @@ setup complete</code></pre>
     <div class="card c-teal"><h4>Heard</h4><p class="small mb0">"We shortened the call script in month 13. Handling time fell a lot."</p></div>
     <div class="card c-amber"><h4>Assumed</h4><p class="small mb0">That repeat contacts rose after month 13. Not yet checked in the data.</p></div>
   </div>
-  <div class="callout tip mt"><b>Why it matters.</b> An assumption written as a fact becomes a finding by Day 3, and nobody remembers it was a guess.</div>
+  <div class="callout tip mt"><b>Why it matters.</b> An assumption written as a fact becomes a finding by Day 3.</div>
   <aside class="notes"><p>The record has two columns on purpose. Ask the room what the shorter script might do to repeats: shorter calls may resolve fewer problems. That is an assumption to test, not a fact. Day 2 tests it.</p></aside>
 </section>
 
@@ -375,12 +369,11 @@ setup complete</code></pre>
   <div class="cols cols-2">
     <ul class="bullets">
       <li>The service manager trusts <b>repeat contacts within seven days</b></li>
-      <li>She does not trust the <b>satisfaction survey</b>: few people answer it</li>
-      <li>An analysis built on the survey would be ignored, however good</li>
+      <li>The manager does not trust the <b>satisfaction survey</b>: few people answer it</li>
     </ul>
     <div class="card tint c-navy"><h4>On the framing card</h4><p class="small mb0">The variable of the estimand is the evidence the decision maker accepts; if it is not, say why in the card.</p></div>
   </div>
-  <aside class="notes"><p>Link back to Session 1: the estimand's variable. Acceptable evidence is not the same as good evidence: if the accepted measure is flawed (repeats linked by mobile), the card says so and proposes how to bound the flaw.</p></aside>
+  <aside class="notes"><p>An analysis built on the survey would be ignored, however good. Link back to Session 1: the estimand's variable. Acceptable evidence is not the same as good evidence: if the accepted measure is flawed (repeats linked by mobile), the card says so and proposes how to bound the flaw.</p></aside>
 </section>
 
 <section class="slide" id="role-play-rules" data-lo="LO3">
@@ -427,7 +420,7 @@ setup complete</code></pre>
     <div class="arrow">→</div>
     <div class="step c-coral"><b>Decision</b>the board meets in 10 business days</div>
   </div>
-  <div class="callout warn mt"><b>What goes wrong.</b> The data request goes out after the plan is written, and the answer arrives after the decision.</div>
+  <div class="callout warn mt"><b>What goes wrong:</b> the data request goes out after the plan.</div>
   <aside class="notes"><p>The numbers are the Lab 1.4 inventory: ten business days to the board, four needed for the analysis, so every dataset must be ready by business day six. Count backwards from the decision, never forwards from the data.</p></aside>
 </section>
 
@@ -452,11 +445,9 @@ setup complete</code></pre>
     <div class="stat center"><div class="big">10 + 5</div><div class="lbl">business days: assess the request, then share once approved</div></div>
     <ul class="bullets">
       <li>The NDMO Data Sharing Policy gives the sharing entity up to 10 business days to assess and 5 to share after approval</li>
-      <li>It can extend the time for an extraordinary effort</li>
-      <li>The request must also respect data minimisation</li>
     </ul>
   </div>
-  <aside class="notes"><p>Paraphrased from the Data Sharing Policy, the clause on the data sharing timeframe. The upper bound is the planning number: you cannot count on a faster answer. The perishable part: these limits can change, so check them against the current policy before each run.</p><p>Sources: NDMO Data Sharing Policy.</p></aside>
+  <aside class="notes"><p>The policy lets the entity extend the time for an extraordinary effort, and the request must also respect data minimisation. Paraphrased from the Data Sharing Policy, the clause on the data sharing timeframe. The upper bound is the planning number: you cannot count on a faster answer. The perishable part: these limits can change, so check them against the current policy before each run.</p><p>Sources: NDMO Data Sharing Policy.</p></aside>
 </section>
 
 <section class="slide" id="classification-levels" data-lo="LO1 LO4">
@@ -468,8 +459,8 @@ setup complete</code></pre>
     <div class="card c-cyan"><h4>Restricted</h4><p class="small mb0">Billing, repairs, contacts: inside Ghadeer's environment</p></div>
     <div class="card c-teal"><h4>Public</h4><p class="small mb0">Open temperature data: no request</p></div>
   </div>
-  <div class="callout note mt"><b>Hosted assistants.</b> A Restricted extract does not go to a public assistant; Day 3 reviews an assistant's work on synthetic data only.</div>
-  <aside class="notes"><p>The four levels are those of the NDMO Data Classification Policy. The times are Ghadeer's own (synthetic). The callout prepares Day 3: the assistant analysis there runs on synthetic data, which is why it may go to a hosted model in this course.</p><p>Sources: NDMO Data Classification Policy.</p></aside>
+  <div class="callout note mt"><b>Hosted assistants.</b> A Restricted extract does not go to a public assistant.</div>
+  <aside class="notes"><p>The four levels are those of the NDMO Data Classification Policy. The times are Ghadeer's own (synthetic). The callout applies to the tutor cells too: they send only your own draft, and the course data is synthetic.</p><p>Sources: NDMO Data Classification Policy.</p></aside>
 </section>
 
 <section class="slide" id="minimise-request" data-lo="LO1">
@@ -479,7 +470,7 @@ setup complete</code></pre>
     <div class="card c-coral"><h4>Tempting</h4><p class="small mb0">"Billing reads are ready in two days: take them, we might link bursts to customers later."</p></div>
     <div class="card c-teal"><h4>Minimised</h4><p class="small mb0">"The burst question needs repairs and temperature. Billing brings names, mobiles and national IDs it does not need."</p></div>
   </div>
-  <div class="callout tip mt"><b>On the card.</b> Every dataset kept has a reason tied to the question; every personal field dropped has one too.</div>
+  <div class="callout tip mt"><b>On the card:</b> a reason for every dataset kept.</div>
   <aside class="notes"><p>"We might need it later" is the phrase to listen for. Under the PDPL the purpose sets the minimum; a later purpose is a later request. Ask: what would linking bursts to customers decide? Usually nothing on this question.</p></aside>
 </section>
 
@@ -491,8 +482,7 @@ setup complete</code></pre>
     <div class="arrow">↓</div>
     <div class="step c-teal"><b>Scoped (descriptive)</b>Have bursts in Al-Rawdah become more frequent over 24 months, and do they follow summer temperatures, enough to justify a renewal study?</div>
   </div>
-  <p class="small muted mt-s">Lab 1.4 run: 4.7 repairs a month in year 1, 4.9 in year 2; 4.8 in summer and 4.8 otherwise.</p>
-  <aside class="notes"><p>The scoped question is smaller and honest about its type. The numbers from the run already hint at the answer: no clear rise, no summer pattern. That is a useful result for the board: it says the renewal decision needs the pipe and road-works data, so request them today.</p></aside>
+  <aside class="notes"><p>Lab 1.4 run: 4.7 repairs a month in year 1, 4.9 in year 2; 4.8 in summer and 4.8 otherwise. The scoped question is smaller and honest about its type. The numbers from the run already hint at the answer: no clear rise, no summer pattern. That is a useful result for the board: it says the renewal decision needs the pipe and road-works data, so request them today.</p></aside>
 </section>
 
 <section class="slide" id="phase-two" data-lo="LO4">
@@ -531,7 +521,7 @@ setup complete</code></pre>
   <div class="kicker">Day 1 · wrap-up</div>
   <h2>Three things to keep</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>Decision first</h4><p class="small mb0">A framing card names a choice, an estimand with five parts and the number at which the choice changes.</p></div>
+    <div class="card c-teal"><h4>Decision first</h4><p class="small mb0">A card names a choice, a five-part estimand and the number that changes it.</p></div>
     <div class="card c-coral"><h4>Type before method</h4><p class="small mb0">Descriptive, predictive, causal or unanswerable; and "no analysis" is a valid recommendation.</p></div>
     <div class="card c-purple"><h4>Feasible by the date</h4><p class="small mb0">Count back from the decision; minimise personal data; say what the cut leaves out.</p></div>
   </div>
