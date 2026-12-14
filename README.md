@@ -61,18 +61,18 @@ Every lab is a notebook in `labs/`. Open it in Google Colab from the course page
 
 | | Session | Lab | File |
 |---|---|---|---|
-| 1.1 | Day 1 · Session 1 | Two framing cards (AI-off) | [`D1_1_reframe_two_vague.ipynb`](labs/D1_1_reframe_two_vague.ipynb) |
-| 1.2 | Day 1 · Session 2 | Eight requests classified | [`D1_2_classify_eight_requests.ipynb`](labs/D1_2_classify_eight_requests.ipynb) |
-| 1.3 | Day 1 · Session 3 | Interview the operations manager | [`D1_3_interview_role_played.ipynb`](labs/D1_3_interview_role_played.ipynb) |
-| 1.4 | Day 1 · Session 4 | Check and cut one question | [`D1_4_check_one_question.ipynb`](labs/D1_4_check_one_question.ipynb) |
-| 2.1 | Day 2 · Session 1 | The meter-to-bill map | [`D2_1_map_meter_bill.ipynb`](labs/D2_1_map_meter_bill.ipynb) |
-| 2.2 | Day 2 · Session 2 | Stress-test the metric tree | [`D2_2_stress_test_water.ipynb`](labs/D2_2_stress_test_water.ipynb) |
-| 2.3 | Day 2 · Session 3 | A plan for a framed question | [`D2_3_write_plan_framed.ipynb`](labs/D2_3_write_plan_framed.ipynb) |
-| 2.4 | Day 2 · Session 4 | Three threats each | [`D2_4_swap_plans_peer.ipynb`](labs/D2_4_swap_plans_peer.ipynb) |
-| 3.1 | Day 3 · Session 1 | Score a short notebook | [`D3_1_apply_checklist_short.ipynb`](labs/D3_1_apply_checklist_short.ipynb) |
-| 3.2 | Day 3 · Session 2 | Rank the flaws of your variant | [`D3_2_review_seeded_flaw.ipynb`](labs/D3_2_review_seeded_flaw.ipynb) |
-| 3.3 | Day 3 · Session 3 | Verify the assistant's analysis | [`D3_3_rerun_assistant_generated.ipynb`](labs/D3_3_rerun_assistant_generated.ipynb) |
-| 3.4 | Day 3 · Session 4 | Notes that get acted on | [`D3_4_rewrite_review_notes.ipynb`](labs/D3_4_rewrite_review_notes.ipynb) |
+| 1.1 | Day 1 · Session 1 | Two framing cards (AI-off) | [`D1_1_reframe_two_vague.ipynb`](labs/D1_1_reframe_two_vague.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_1_reframe_two_vague.ipynb) |
+| 1.2 | Day 1 · Session 2 | Eight requests classified | [`D1_2_classify_eight_requests.ipynb`](labs/D1_2_classify_eight_requests.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_2_classify_eight_requests.ipynb) |
+| 1.3 | Day 1 · Session 3 | Interview the operations manager | [`D1_3_interview_role_played.ipynb`](labs/D1_3_interview_role_played.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_3_interview_role_played.ipynb) |
+| 1.4 | Day 1 · Session 4 | Check and cut one question | [`D1_4_check_one_question.ipynb`](labs/D1_4_check_one_question.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_4_check_one_question.ipynb) |
+| 2.1 | Day 2 · Session 1 | The meter-to-bill map | [`D2_1_map_meter_bill.ipynb`](labs/D2_1_map_meter_bill.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_1_map_meter_bill.ipynb) |
+| 2.2 | Day 2 · Session 2 | Stress-test the metric tree | [`D2_2_stress_test_water.ipynb`](labs/D2_2_stress_test_water.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_2_stress_test_water.ipynb) |
+| 2.3 | Day 2 · Session 3 | A plan for a framed question | [`D2_3_write_plan_framed.ipynb`](labs/D2_3_write_plan_framed.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_3_write_plan_framed.ipynb) |
+| 2.4 | Day 2 · Session 4 | Three threats each | [`D2_4_swap_plans_peer.ipynb`](labs/D2_4_swap_plans_peer.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_4_swap_plans_peer.ipynb) |
+| 3.1 | Day 3 · Session 1 | Score a short notebook | [`D3_1_apply_checklist_short.ipynb`](labs/D3_1_apply_checklist_short.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_1_apply_checklist_short.ipynb) |
+| 3.2 | Day 3 · Session 2 | Rank the flaws of your variant | [`D3_2_review_seeded_flaw.ipynb`](labs/D3_2_review_seeded_flaw.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_2_review_seeded_flaw.ipynb) |
+| 3.3 | Day 3 · Session 3 | Verify the assistant's analysis | [`D3_3_rerun_assistant_generated.ipynb`](labs/D3_3_rerun_assistant_generated.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_3_rerun_assistant_generated.ipynb) |
+| 3.4 | Day 3 · Session 4 | Notes that get acted on | [`D3_4_rewrite_review_notes.ipynb`](labs/D3_4_rewrite_review_notes.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_4_rewrite_review_notes.ipynb) |
 <!-- /academy:labs -->
 
 ## Capstone
