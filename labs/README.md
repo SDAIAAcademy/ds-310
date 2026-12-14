@@ -30,8 +30,8 @@ Run `00_setup_check.ipynb` once before Day 1.
 
 ## Models and stand-ins
 
-The AI-tutor cells ask a question about your work; the stretch of Lab 3.3 asks an assistant for an analysis. Both use a
-free hosted open-weight model through OpenRouter when `OPENROUTER_API_KEY` is set.
+The AI-tutor cells ask a question about your work. They use a free hosted open-weight model through OpenRouter when
+`OPENROUTER_API_KEY` is set.
 
 | Setting (`.env`) | Default | Notes |
 |---|---|---|
@@ -41,9 +41,8 @@ free hosted open-weight model through OpenRouter when `OPENROUTER_API_KEY` is se
 | `GHADEER_QUICK` | `0` | `1` shortens the slower cells |
 | `GHADEER_PARTICIPANT` | `0` | your participant number for Lab 3.2, if you prefer not to edit `MY_NUMBER` |
 
-Without a key, or when a free model does not answer, every lab still runs: the tutor cells print a stand-in question,
-and Lab 3.3 returns the recorded answer of Sareea, the case's assistant, and says so. Free model ids change every few
-weeks: if the default disappears, pick another free model.
+Without a key, or when a free model does not answer, every lab still runs: the tutor cells print a stand-in question
+and say so. Free model ids change every few weeks: if the default disappears, pick another free model.
 
 The role-played interviews of Lab 1.3 use recorded answers from `data/roles.json`; in class the trainer plays the
 roles.
@@ -58,12 +57,12 @@ roles.
 | Day 1 | Session 3 · Interviewing a stakeholder | [`D1_3_interview_role_played.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_3_interview_role_played.ipynb) |
 | Day 1 | Session 4 · Feasibility and scope | [`D1_4_check_one_question.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_4_check_one_question.ipynb) |
 | Day 2 | Session 1 · How the data are made | [`D2_1_map_meter_bill.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_1_map_meter_bill.ipynb) |
-| Day 2 | Session 2 · Metrics and proxies | [`D2_2_stress_test_water.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_2_stress_test_water.ipynb) |
-| Day 2 | Session 3 · Analysis plans | [`D2_3_write_plan_framed.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_3_write_plan_framed.ipynb) |
+| Day 2 | Session 2 · Proxies and the outcome that matters | [`D2_2_proxy_and_outcome.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_2_proxy_and_outcome.ipynb) |
+| Day 2 | Session 3 · Analysis plans for observational questions | [`D2_3_write_plan_framed.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_3_write_plan_framed.ipynb) |
 | Day 2 | Session 4 · Threats to validity | [`D2_4_swap_plans_peer.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_4_swap_plans_peer.ipynb) |
 | Day 3 | Session 1 · A review checklist | [`D3_1_apply_checklist_short.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_1_apply_checklist_short.ipynb) |
 | Day 3 | Session 2 · Finding the flaws that matter | [`D3_2_review_seeded_flaw.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_2_review_seeded_flaw.ipynb) |
-| Day 3 | Session 3 · Reviewing assistant-generated analysis | [`D3_3_rerun_assistant_generated.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_3_rerun_assistant_generated.ipynb) |
+| Day 3 | Session 3 · Survivorship and selection traps | [`D3_3_selection_traps.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_3_selection_traps.ipynb) |
 | Day 3 | Session 4 · Review notes people act on | [`D3_4_rewrite_review_notes.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_4_rewrite_review_notes.ipynb) |
 | Capstone | Hima Municipality permits backlog | [`capstone/README.md`](capstone/README.md) |
 

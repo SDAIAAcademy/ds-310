@@ -1,0 +1,35 @@
+{
+ "register_rows": 435,
+ "replaced_rows": 165,
+ "survivor_rate": {
+  "cast_iron": 6.7,
+  "ductile_iron": 7.8,
+  "pvc": 10.4
+ },
+ "cohort_rate": {
+  "cast_iron": 24.8,
+  "ductile_iron": 16.0,
+  "pvc": 21.8
+ },
+ "replaced_share_pct": {
+  "cast_iron": 32.0,
+  "ductile_iron": 19.4,
+  "pvc": 29.2
+ },
+ "cohort_bursts": {
+  "cast_iron": 201,
+  "ductile_iron": 116,
+  "pvc": 235
+ },
+ "cohort_km_years": {
+  "cast_iron": 809.8,
+  "ductile_iron": 723.5,
+  "pvc": 1080.4
+ },
+ "claims_key": {
+  "S1": "selection on the outcome",
+  "S2": "self-selection",
+  "S3": "survivorship",
+  "S4": "no selection problem"
+ }
+}

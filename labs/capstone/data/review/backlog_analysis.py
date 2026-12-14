@@ -1,4 +1,4 @@
-# Backlog analysis drafted with an assistant by a colleague (as handed over)
+# Backlog analysis by a colleague (as handed over)
 # cell b1
 permits = pd.read_csv("permits.csv")
 # cell b2

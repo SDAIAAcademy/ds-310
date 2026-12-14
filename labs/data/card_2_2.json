@@ -1,0 +1,23 @@
+{
+ "decision": "Should Ghadeer keep the first-contact target in the outsourced call-centre contract it renews in four weeks?",
+ "decision_maker": "Customer service operations manager, with the director for the call-centre contract",
+ "options": [
+  "Keep the target as it is",
+  "Keep it with a guardrail on repeat contacts",
+  "Drop the target from the contract"
+ ],
+ "estimand": {
+  "population": "Contacts in the six districts, months 1 to 24",
+  "variable": "First-contact resolution: the share of contacts the agent marks resolved",
+  "contrast": "Months 13 to 24, with the target, against months 1 to 12",
+  "intercurrent": "The shorter call script of month 13",
+  "summary": "Difference in percentage points"
+ },
+ "decision_rule": "Keep the target if first-contact resolution stays at 85% or more",
+ "affected": [
+  "customers who must call again",
+  "agents whose bonus depends on the target",
+  "the call-centre supplier"
+ ],
+ "personal_data_needed": false
+}

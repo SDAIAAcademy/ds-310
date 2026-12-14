@@ -12,16 +12,16 @@
   "fix": "Use months 1 to 9 against 15 to 24, bills rescaled to 30 days, against the other districts without Al-Nakheel"
  },
  {
-  "id": "N6",
-  "problem": "Sareea's summary cites an industry benchmark of 15% with no source",
-  "consequence": "A number nobody can verify becomes the reason to roll out meters; the decision would rest on it",
-  "fix": "Remove the benchmark, or replace it with a sourced figure and its reference"
+  "id": "N7",
+  "problem": "Cell m2 of the mains analysis reads the register only, so the mains replaced after two bursts are missing",
+  "consequence": "Cast iron looks the soundest material; with the replaced mains counted it bursts most, and the renewal order reverses",
+  "fix": "Rebuild the cohort from the register and the replacement log, and divide bursts by km-years in service"
  },
  {
-  "id": "N7",
-  "problem": "Sareea's analysis treats estimated bills in Al-Nakheel as actual reads",
-  "consequence": "Estimates repeat past reads, so the before-after mixes billing timing with metering and the 11.5% rise is overstated or understated",
-  "fix": "Recompute on actual reads only and report the share of estimates beside the result"
+  "id": "N6",
+  "problem": "The mains analysis calls 15 bursts per 100 km a year the usual norm, with no source",
+  "consequence": "A number nobody can verify is used to call cast iron sound, and the renewal decision would rest on it",
+  "fix": "Remove the norm, or replace it with a sourced figure and its reference"
  },
  {
   "id": "N1",
@@ -31,9 +31,9 @@
  },
  {
   "id": "N3",
-  "problem": "Sareea's summary states the fall as a fact with no interval or check of noise",
-  "consequence": "The reader cannot tell a real change from month-to-month swing, so the claim looks more certain than it is",
-  "fix": "Report an interval, as the corrected analysis does (1.4 to 3.3 points), and say what it means for the rule"
+  "problem": "The mains analysis states the gap between materials as a fact, with no interval and no count of bursts",
+  "consequence": "The reader cannot tell a real gap from chance in a few hundred bursts, so the claim looks more certain than it is",
+  "fix": "Report the bursts and km-years behind each rate and an interval for each, and say what they mean for the order"
  },
  {
   "id": "N2",

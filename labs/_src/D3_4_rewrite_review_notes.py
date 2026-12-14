@@ -8,14 +8,14 @@
 #
 # Day 3 · Session 4 (Review notes people act on) · 25 min.
 #
-# A colleague left eight review notes on the junior analyst's leak-detection analysis (variant 0 of Lab 3.2) and on Sareea's
-# smart-meter summary (Lab 3.3). Each is too short to act on. You rewrite each as a problem, its consequence and a fix,
+# A colleague left eight review notes on the junior analyst's leak-detection analysis (variant 0 of Lab 3.2) and on the
+# network planning section's mains analysis (Lab 3.3). Each is too short to act on. You rewrite each as a problem, its consequence and a fix,
 # rank them by consequence, ask the tutor to question two of them, and open the capstone brief.
 #
 # **AI policy: AI-tutor.** The tutor asks questions about your notes; it does not rewrite them.
 #
-# **Reference state.** `data/weak_notes.json`, `capstone/BRIEF.md`. The notes are about the variant-0 analysis and Sareea's
-# summary, both supplied; nothing from another lab is needed.
+# **Reference state.** `data/weak_notes.json`, `capstone/BRIEF.md`. The notes are about the variant-0 analysis and the
+# mains analysis, both supplied; nothing from another lab is needed.
 #
 # **Tasks**
 # - [ ] 1 · Read the eight weak notes (3')
@@ -57,7 +57,7 @@ for n in weak:
 # ✏️ **Exercise** · For every note: the **problem** (where, what exactly), the **consequence** (what it does to the number or
 # the decision), and the **fix** (an action the author can take). `U.note_problems(note)` lists what a reader would
 # still miss. The numbers you need are from Labs 3.2 and 3.3: the clean effect is 2.3 points (do not buy); the
-# before-after alone gives 4.1 (buy); Sareea's -8.2% is +11.5% when recomputed.
+# before-after alone gives 4.1 (buy); cast iron's 6.7 bursts per 100 km a year on the register is 24.8 on the whole cohort.
 
 # %%
 def rewrite() -> list[dict]:
@@ -69,18 +69,18 @@ def rewrite() -> list[dict]:
         {"id": "N4", "problem": "Cell c3 compares Al-Wurud's months 10 to 12 with 13 to 15, with no comparison districts",
          "consequence": "The bulk-meter drift and regression to the mean add about 1.8 points, enough to cross the 3-point rule and reverse the decision",
          "fix": "Use months 1 to 9 against 15 to 24, bills rescaled to 30 days, against the other districts without Al-Nakheel"},
-        {"id": "N6", "problem": "Sareea's summary cites an industry benchmark of 15% with no source",
-         "consequence": "A number nobody can verify becomes the reason to roll out meters; the decision would rest on it",
-         "fix": "Remove the benchmark, or replace it with a sourced figure and its reference"},
-        {"id": "N7", "problem": "Sareea's analysis treats estimated bills in Al-Nakheel as actual reads",
-         "consequence": "Estimates repeat past reads, so the before-after mixes billing timing with metering and the 11.5% rise is overstated or understated",
-         "fix": "Recompute on actual reads only and report the share of estimates beside the result"},
+        {"id": "N7", "problem": "Cell m2 of the mains analysis reads the register only, so the mains replaced after two bursts are missing",
+         "consequence": "Cast iron looks the soundest material; with the replaced mains counted it bursts most, and the renewal order reverses",
+         "fix": "Rebuild the cohort from the register and the replacement log, and divide bursts by km-years in service"},
+        {"id": "N6", "problem": "The mains analysis calls 15 bursts per 100 km a year the usual norm, with no source",
+         "consequence": "A number nobody can verify is used to call cast iron sound, and the renewal decision would rest on it",
+         "fix": "Remove the norm, or replace it with a sourced figure and its reference"},
         {"id": "N1", "problem": "Cell c2 joins repairs on the district name, and rows spelt 'Al Wurud' are dropped",
          "consequence": "About a third of Al-Wurud's repairs vanish from the leaks-found count, so any count-based claim is wrong",
          "fix": "Normalise the spelling or join on a district code, and assert the row count before and after the join"},
-        {"id": "N3", "problem": "Sareea's summary states the fall as a fact with no interval or check of noise",
-         "consequence": "The reader cannot tell a real change from month-to-month swing, so the claim looks more certain than it is",
-         "fix": "Report an interval, as the corrected analysis does (1.4 to 3.3 points), and say what it means for the rule"},
+        {"id": "N3", "problem": "The mains analysis states the gap between materials as a fact, with no interval and no count of bursts",
+         "consequence": "The reader cannot tell a real gap from chance in a few hundred bursts, so the claim looks more certain than it is",
+         "fix": "Report the bursts and km-years behind each rate and an interval for each, and say what they mean for the order"},
         {"id": "N2", "problem": "The chart in cell c6 starts its axis at 20%, which makes a small fall look steep",
          "consequence": "The picture overstates the change for readers who look at the chart rather than the number in the text",
          "fix": "Start the axis at zero, or mark the axis break clearly and print the change on the chart"},
@@ -123,7 +123,8 @@ except NotImplementedError:
 sev = U.reference("note_severity")
 levels = [U.SEVERITY_ORDER[sev[k]] for k in order]
 print([f"{k} ({sev[k]})" for k in order])
-U.check(set(order[:2]) == {k for k, v in sev.items() if v == "critical"}, "the two decision-changing notes come first")
+crit = {k for k, v in sev.items() if v == "critical"}
+U.check(set(order[:len(crit)]) == crit, f"the {len(crit)} decision-changing notes come first")
 U.check(set(order[-2:]) == {k for k, v in sev.items() if v == "minor"}, "the two cosmetic notes come last")
 U.check(levels == sorted(levels), "no note sits above a more consequential one")
 
@@ -137,7 +138,7 @@ by_id = {n["id"]: n for n in notes}
 for k in order[:2]:
     n = by_id[k]
     print(k, U.tutor(f"{n['problem']}. {n['consequence']}. Fix: {n['fix']}", "would the author know exactly what to change?"), "\n")
-md = ["# Review notes: leak detection (variant 0) and Sareea's smart-meter summary", "",
+md = ["# Review notes: leak detection (variant 0) and the mains analysis", "",
       "Ranked by consequence for the decision.", ""]
 for i, k in enumerate(order, 1):
     n = by_id[k]

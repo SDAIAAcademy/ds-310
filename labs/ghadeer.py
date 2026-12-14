@@ -229,18 +229,6 @@ def mermaid_flow(steps: list[str], marks: dict[int, str] | None = None) -> str:
     return "\n".join(lines) + "\n"
 
 
-def mermaid_tree(tree: dict, notes: dict[str, str] | None = None, guardrails: list[dict] | None = None) -> str:
-    notes, guardrails = notes or {}, guardrails or []
-    lines = ["flowchart TD", '  G["' + tree["goal"] + '"]']
-    for n in tree["nodes"]:
-        lab = n["name"] + (f"<br/>⚠ {notes[n['id']]}" if n["id"] in notes else "")
-        lines.append(f'  {n["id"]}["{lab}"]')
-        lines.append(f'  {n["parent"] or "G"} --> {n["id"]}')
-    for i, g in enumerate(guardrails, 1):
-        lines.append(f'  GR{i}{{{{"Guardrail: {g["metric"]}"}}}} -.- {g["guards"]}')
-    return "\n".join(lines) + "\n"
-
-
 # ------------------------------------------------------------------ plans
 PLAN_SECTIONS = ["question", "data", "method", "detectable_change", "threats", "would_change", "timeline"]
 
@@ -318,7 +306,7 @@ def note_problems(note: dict) -> list[str]:
     return out
 
 
-# ------------------------------------------------------------------ the hosted model: tutor and assistant
+# ------------------------------------------------------------------ the hosted model: the tutor
 OPENROUTER = "https://openrouter.ai/api/v1/chat/completions"
 # Free models change every few weeks: choose one at openrouter.ai/models?max_price=0 and set ASSISTANT_MODEL.
 MODEL = os.getenv("ASSISTANT_MODEL", "google/gemma-4-31b-it:free")  # an open-weight model, free tier
@@ -357,15 +345,6 @@ def tutor(draft: str, focus: str) -> str:
         qs.append(f"The draft has {words(draft)} words: which sentence could go?")
     qs.append(f"You asked about this: {focus.rstrip('?.')}. What would a sceptical manager ask first?")
     return "[stand-in tutor (no model answered): rule checks, not a model's reading]\n- " + "\n- ".join(qs)
-
-
-def assistant(prompt: str) -> tuple[str, str]:
-    """Ask a free hosted model for an analysis. Without a key or an answer: the recorded answer of Sareea, the
-    assistant whose work Lab 3.3 reviews. Returns (source, text)."""
-    reply = _call([{"role": "user", "content": prompt}], timeout=90)
-    if reply:
-        return MODEL, reply
-    return "recorded answer (no model answered)", text("review/sareea/notebook.py") + "\n" + text("review/sareea/summary.md")
 
 
 # ------------------------------------------------------------------ Lab 3.2: the junior analyst's leak-detection analysis, with seeded flaws

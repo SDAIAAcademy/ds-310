@@ -7,10 +7,10 @@ here is synthetic.
 
 | File | What it holds |
 |---|---|
-| `BRIEF.md` | The request of Fahda Al-Bishr, director of permits, and what you hand in |
+| `BRIEF.md` | The request of the director of permits, and what you hand in |
 | `data/permits.csv` | 3,600 applications of one year: week, kind, channel (counter or online), whether complete on submission, returns for missing documents, submitted and decided day, status |
 | `data/inventory.json` | The data that exist, who holds them, their classification and how long they take to obtain |
-| `data/review/backlog_analysis.py` | An analysis drafted with an assistant by a colleague: the practice version to review |
+| `data/review/backlog_analysis.py` | An analysis by a colleague: the practice version to review |
 | `data/practice_constraint_change.md` | A practice change of constraint (the defence uses another, unseen) |
 
 ## What you do

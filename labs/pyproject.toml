@@ -1,6 +1,6 @@
 [project]
 name = "ds-310-labs"
-version = "2027.1.0"
+version = "2027.2.0"
 description = "Lab notebooks for the SDAIA Academy course Problem Framing and Analytical Review (DS-310)"
 requires-python = ">=3.11"
 dependencies = [

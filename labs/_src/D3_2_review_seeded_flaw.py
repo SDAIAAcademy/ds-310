@@ -162,4 +162,4 @@ for fix in ([ranking[0]], list(flags)):
 #    <details><summary>Answer</summary>Each participant's flaws differ and the key stays unseen: the same design makes the
 #    capstone review notes authentic.</details>
 #
-# **Carry forward.** `out/review_variant_<n>.md`. Lab 3.3 starts from `data/review/sareea/`.
+# **Carry forward.** `out/review_variant_<n>.md`. Lab 3.3 starts from `data/review/mains_analysis.md`.

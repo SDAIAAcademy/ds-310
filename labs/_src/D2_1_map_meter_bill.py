@@ -201,7 +201,7 @@ U.check(len(marks) >= 3 and all(any(ch.isdigit() for ch in m) for m in marks.val
 # ## ✱ Stretch · The repair work order
 #
 # Add a fourth mark: since the three-day target, how is "job closed" recorded, and what does that do to repair time?
-# Ask the metering engineer, then read `briefing/leak_repair.md` again. Lab 2.2 measures it.
+# Ask the metering engineer, then read `briefing/leak_repair.md` again. Lab 2.2 measures what it does to the customer's wait.
 
 # %%
 print(U.interview("metering_engineer", "When is a repair job closed, and what happens if the leak returns?"))
@@ -219,4 +219,4 @@ print(U.interview("metering_engineer", "When is a repair job closed, and what ha
 #    <details><summary>Answer</summary>They average past reads and miss the seasonal rise; the next actual read catches
 #    up, so the error moves between months.</details>
 #
-# **Carry forward.** `out/meter_to_bill.mmd`. Lab 2.2 starts from `data/metric_tree.json`.
+# **Carry forward.** `out/meter_to_bill.mmd`. Lab 2.2 starts from the supplied card `data/card_2_2.json`.

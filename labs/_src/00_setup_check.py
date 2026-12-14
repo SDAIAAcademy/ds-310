@@ -7,8 +7,8 @@
 # # Setup check
 #
 # Run this before Day 1. It finds the labs folder, imports every library the labs use, reads one data file of the case
-# study, and says whether a free hosted model answers. Every lab runs without a model: the tutor and assistant cells
-# then use a stand-in that says so.
+# study, and says whether a free hosted model answers. Every lab runs without a model: the tutor cells then use a
+# stand-in that says so.
 
 # %%
 import os, sys, subprocess
