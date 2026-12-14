@@ -490,7 +490,7 @@
       "options": [
         "Wait for the road-works permits, since the director wants to know whether road works cause bursts",
         "Use repairs and temperatures only, because the Secret network map cannot be approved in time",
-        "Use repairs, temperatures and the network map now; request road works today for a later phase",
+        "Use repairs, temperatures and the network map once approved; request road works today for a later phase",
         "Request every dataset, billing records included, and decide what to use once they arrive"
       ],
       "correct": [
@@ -1176,7 +1176,7 @@
     {
       "id": "q-checklist-04",
       "type": "single",
-      "prompt": "Two reviewers scored the same notebook alone, from 0 to 2 in each area of the checklist:\nQuestion fit: reviewer 1 gave 2; reviewer 2 gave 2.\nData handling: reviewer 1 gave 1; reviewer 2 gave 2.\nMethod: reviewer 1 gave 0; reviewer 2 gave 0.\nInference: reviewer 1 gave 1; reviewer 2 gave 1.\nCommunication: reviewer 1 gave 2; reviewer 2 gave 0.\nWhat should the reviewers discuss?",
+      "prompt": "Two reviewers scored the same notebook alone, from 0 to 2 in each area of the checklist:\nQuestion fit: reviewer 1 gave 2; reviewer 2 gave 2.\nData handling: reviewer 1 gave 1; reviewer 2 gave 2.\nMethod: reviewer 1 gave 0; reviewer 2 gave 0.\nInference: reviewer 1 gave 1; reviewer 2 gave 1.\nCommunication: reviewer 1 gave 2; reviewer 2 gave 0.\nThe checklist treats a gap of one point in an area as agreement. What should the reviewers discuss?",
       "options": [
         "Data handling and communication, where their scores differ at all",
         "All five areas, to agree one total between 5 and 6 out of 10",
