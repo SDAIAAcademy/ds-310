@@ -5,7 +5,7 @@
   {
    "id": "billing_reads",
    "name": "Billing reads",
-   "holder": "Ghadeer",
+   "holder": "The utility",
    "owner": "Billing manager",
    "classification": "Restricted",
    "history_months": 24,
@@ -21,7 +21,7 @@
   {
    "id": "bulk_supply",
    "name": "District bulk-meter input",
-   "holder": "Ghadeer",
+   "holder": "The utility",
    "owner": "Metering and leak-repair engineer",
    "classification": "Restricted",
    "history_months": 24,
@@ -32,7 +32,7 @@
   {
    "id": "repair_orders",
    "name": "Leak-repair work orders",
-   "holder": "Ghadeer",
+   "holder": "The utility",
    "owner": "Metering and leak-repair engineer",
    "classification": "Restricted",
    "history_months": 24,
@@ -43,7 +43,7 @@
   {
    "id": "contacts",
    "name": "Contact-centre log",
-   "holder": "Ghadeer",
+   "holder": "The utility",
    "owner": "Customer service operations manager",
    "classification": "Restricted",
    "history_months": 24,
@@ -57,7 +57,7 @@
   {
    "id": "pipe_network",
    "name": "Pipe network (age, material, location)",
-   "holder": "Ghadeer",
+   "holder": "The utility",
    "owner": "Network asset team",
    "classification": "Secret",
    "history_months": 0,
@@ -67,8 +67,8 @@
   },
   {
    "id": "smart_interval",
-   "name": "Smart-meter hourly reads, Al-Nakheel",
-   "holder": "Ghadeer",
+   "name": "Smart-meter hourly reads, District D3",
+   "holder": "The utility",
    "owner": "Metering and leak-repair engineer",
    "classification": "Restricted",
    "history_months": 12,
@@ -81,8 +81,8 @@
   {
    "id": "roadworks",
    "name": "Road-works permits",
-   "holder": "Regional Roads Office (another government entity)",
-   "owner": "Regional Roads Office",
+   "holder": "Regional roads office (another government entity)",
+   "owner": "Regional roads office",
    "classification": "Restricted",
    "history_months": 36,
    "external": true,

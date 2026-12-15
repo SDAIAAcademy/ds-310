@@ -1,0 +1,20 @@
+flowchart LR
+  S1["1. Water passes the customer meter"]
+  S2["2. Reader visits on a route (27 to 35 days)"]
+  S1 --> S2
+  S3["3. Read taken, or estimate from the last three reads"]
+  S2 --> S3
+  S4["4. Bill issued for the period ending this month"]
+  S3 --> S4
+  S5["5. Bills summed by district and month"]
+  S4 --> S5
+  S6["6. Bulk meter gives district input for the calendar month"]
+  S5 --> S6
+  S7["7. Non-revenue water = input minus billed"]
+  S6 --> S7
+  M3(["⚠ Estimates: 16.4% of District D4 bills, average of past reads, miss the summer rise"]) -.- S3
+  style M3 fill:#fde2e1,stroke:#c0392b
+  M2(["⚠ Cycle 27 to 35 days: monthly NRW sd 4.29 points raw, 0.85 rescaled"]) -.- S2
+  style M2 fill:#fde2e1,stroke:#c0392b
+  M1(["⚠ Smart meters in District D3: billed per account +12.1% against -1.6% elsewhere"]) -.- S1
+  style M1 fill:#fde2e1,stroke:#c0392b

@@ -6,13 +6,13 @@
     "code": "DS-310",
     "title": "Problem Framing and Analytical Review",
     "lang": "en",
-    "version": "2027.1.0"
+    "version": "2027.2.0"
   },
   "questions": [
     {
       "id": "check-framing-q1",
       "type": "single",
-      "prompt": "The billing manager's card reads: \"Measure how accurate Al-Hamra's bills were in 2026, using all billing data, and report the results to management.\" What should be added first?",
+      "prompt": "The billing manager's card reads: \"Measure how accurate District D4's bills were in 2026, using all billing data, and report the results to management.\" What should be added first?",
       "options": [
         "A longer period, so the estimate is more precise",
         "The decision it informs and the number at which that decision changes",
@@ -42,7 +42,7 @@
     {
       "id": "check-question-type-q1",
       "type": "single",
-      "prompt": "In month 13 Ghadeer moved meter reading in all six districts to a new contractor. The billing manager asks: \"Did the new contractor cut the number of estimated bills?\" The decision is whether to renew the contract.",
+      "prompt": "In month 13 the utility moved meter reading in all six districts to a new contractor. The billing manager asks: \"Did the new contractor cut the number of estimated bills?\" The decision is whether to renew the contract.",
       "options": [
         "A description of estimated bills by month",
         "An experiment that randomises districts",
@@ -134,9 +134,9 @@
       "type": "single",
       "prompt": "Four drafts for the metering engineer's logger request. Which one could a peer plan from without asking anything?",
       "options": [
-        "\"Should Ghadeer buy loggers for Al-Rawdah next year? Buy if detection cut non-revenue water by 3 points or more in Al-Wurud against the other districts.\"",
-        "\"Analyse how many leaks the loggers found in Al-Wurud.\"",
-        "\"Should Ghadeer buy loggers if detection works?\"",
+        "\"Should the utility buy loggers for District D1 next year? Buy if detection cut non-revenue water by 3 points or more in District D2 against the other districts.\"",
+        "\"Analyse how many leaks the loggers found in District D2.\"",
+        "\"Should the utility buy loggers if detection works?\"",
         "\"Build a model of leak risk by district.\""
       ],
       "correct": [
@@ -161,9 +161,9 @@
     {
       "id": "check-data-made-q1",
       "type": "single",
-      "prompt": "From month 13, Al-Wurud's crews search for leaks with acoustic loggers. Recorded leaks in Al-Wurud triple. A manager says \"the network there is getting worse\".",
+      "prompt": "From month 13, District D2's crews search for leaks with acoustic loggers. Recorded leaks in District D2 triple. A manager says \"the network there is getting worse\".",
       "options": [
-        "The network in Al-Wurud is deteriorating",
+        "The network in District D2 is deteriorating",
         "The loggers have already cut water loss threefold",
         "The repair records are unreliable and should be ignored",
         "The crews are searching; whether less water is lost must be read from non-revenue water"
@@ -191,22 +191,22 @@
     {
       "id": "check-proxies-q1",
       "type": "single",
-      "prompt": "Ghadeer sets readers a new target: 98% of meters read on the scheduled day. Which guardrail best exposes gaming of it?",
+      "prompt": "The utility wants to pay leak crews on \"leaks repaired within 48 hours\", because water lost is known only from the yearly balance. Which evidence best supports using the proxy?",
       "options": [
-        "Number of reader visits per day",
-        "Size of the correction at the next actual read, by reader",
-        "Share of meters read on the scheduled day, by district",
-        "Readers' own notes on access problems"
+        "Repairs within 48 hours rose by a third last year",
+        "In past years, with nobody paid for speed, districts that repaired faster lost less water",
+        "Crew supervisors agree that speed matters most",
+        "The measure is easy to compute weekly from the job system"
       ],
       "correct": [
         1
       ],
-      "explanation": "A guessed read must be corrected later; large corrections by one reader expose it, and the next read is made by the meter, not by the reader's report.",
+      "explanation": "A proxy earns its place by tracking the outcome in data from before anyone was paid on it.",
       "misconceptions": [
-        "Measures effort, not quality: more visits can rise while reads are faked",
+        "Shows the proxy moves, not that water lost moves with it",
         "",
-        "Moves with the target, not against it: it rises when reads are faked",
-        "Comes from the people under the target, so it is gamed in the same move"
+        "Comes from the people who would be paid on the proxy",
+        "Convenience says nothing about the link to the outcome"
       ],
       "lo": [
         "LO2"
@@ -221,7 +221,7 @@
     {
       "id": "check-plans-q1",
       "type": "single",
-      "prompt": "An analyst computes non-revenue water for all six districts, sees which districts moved like Al-Wurud before month 13, and then writes into the plan that those two are the comparison.",
+      "prompt": "An analyst computes non-revenue water for all six districts, sees which districts moved like District D2 before month 13, and then writes into the plan that those two are the comparison.",
       "options": [
         "Two comparison districts are too few",
         "Pre-period data should never be looked at",
@@ -251,11 +251,11 @@
     {
       "id": "check-threats-q1",
       "type": "single",
-      "prompt": "A plan compares Al-Nakheel's non-revenue water, bills rescaled to 30 days, in year 1 (27.7%) and year 2 (19.0%), after the smart meters, and concludes that the meters cut leakage.",
+      "prompt": "A plan compares District D3's non-revenue water, bills rescaled to 30 days, in year 1 (27.7%) and year 2 (19.0%), after the smart meters, and concludes that the meters cut leakage.",
       "options": [
         "Measurement change: the new meters bill water the old ones missed",
         "Small sample: twelve months each side are too few",
-        "Regression to the mean: Al-Nakheel was picked for a bad month",
+        "Regression to the mean: District D3 was picked for a bad month",
         "Seasonality: summer months differ"
       ],
       "correct": [
@@ -265,7 +265,7 @@
       "misconceptions": [
         "",
         "Assumes the fall is noise: nine points is far beyond the monthly swing of rescaled bills",
-        "Applies the threat to the wrong choice: Al-Nakheel was not picked for an extreme month",
+        "Applies the threat to the wrong choice: District D3 was not picked for an extreme month",
         "Real but secondary: seasons repeat in both years, so they do not explain a step at month 13"
       ],
       "lo": [
@@ -283,15 +283,15 @@
       "type": "single",
       "prompt": "Three plans for the logger decision. Which one answers the bulk-meter drift and the month-13 changes?",
       "options": [
-        "Al-Wurud months 10 to 12 against 13 to 15",
-        "Al-Wurud year 1 against year 2",
-        "Leaks found in Al-Wurud, year 1 against year 2",
-        "Al-Wurud against the other districts, months 1 to 9 against 15 to 24, without Al-Nakheel"
+        "District D2 months 10 to 12 against 13 to 15",
+        "District D2 year 1 against year 2",
+        "Leaks found in District D2, year 1 against year 2",
+        "District D2 against the other districts, months 1 to 9 against 15 to 24, without District D3"
       ],
       "correct": [
         3
       ],
-      "explanation": "The comparison cancels shared history, the excluded months remove the drift, and leaving out Al-Nakheel removes its meter change.",
+      "explanation": "The comparison cancels shared history, the excluded months remove the drift, and leaving out District D3 removes its meter change.",
       "misconceptions": [
         "Uses the drift months as the baseline: the recalibration then looks like a saving",
         "Answers seasonality but not history: everything that changed in month 13 still lands on detection",
@@ -310,7 +310,7 @@
     {
       "id": "check-checklist-q1",
       "type": "single",
-      "prompt": "An analysis of estimated bills prints \"estimated share: 16.4%\" for Al-Hamra. The summary below says \"about one bill in four is estimated in Al-Hamra\".",
+      "prompt": "An analysis of estimated bills prints \"estimated share: 16.4%\" for District D4. The summary below says \"about one bill in four is estimated in District D4\".",
       "options": [
         "Data handling",
         "Communication: the words misstate the output",
@@ -368,31 +368,31 @@
       "timer": 30
     },
     {
-      "id": "check-assistant-q1",
+      "id": "check-selection-q1",
       "type": "single",
-      "prompt": "An assistant's notebook runs, and its summary's three numbers all appear in the output. The summary concludes that smart meters \"cut leakage in Al-Nakheel by nine points\".",
+      "prompt": "A received analysis: of the smart meters installed three years ago and still in service, 98% read correctly, so the meters are reliable.",
       "options": [
-        "Withhold it: the numbers are right but the method measures billing, not leakage",
-        "Accept it: every number traces to the output",
-        "Accept it once a chart is added",
-        "Reject it because an assistant wrote it"
+        "How many meters from that batch were removed as faulty, and are they counted?",
+        "Is 98% far enough above the supplier's figure to be significant?",
+        "Did a second analyst check the reads?",
+        "Would a chart by district make the result clearer?"
       ],
       "correct": [
         0
       ],
-      "explanation": "Passing three checks is not passing four: non-revenue water fell because the new meters bill more, so the claim about leakage is a measurement change.",
+      "explanation": "\"Still in service\" keeps only the meters that survived; faulty ones left because of the outcome.",
       "misconceptions": [
         "",
-        "Treats traced numbers as a verified conclusion: tracing checks the arithmetic, not what it measures",
-        "Assumes the problem is presentation: a clearer chart of the wrong measure still misleads",
-        "Blames the tool rather than the analysis: the same flaw would sink a human-written version"
+        "Tests noise in the rows received, not whether the right rows were received",
+        "A second analyst reading the same rows repeats the same selection",
+        "Presentation cannot restore the meters that left"
       ],
       "lo": [
         "LO5"
       ],
       "day": 3,
       "session": 3,
-      "slide": "check-assistant",
+      "slide": "check-selection",
       "pool": "checkpoint",
       "weight": 1,
       "timer": 30
@@ -400,12 +400,12 @@
     {
       "id": "check-notes-q1",
       "type": "single",
-      "prompt": "Four notes on the same flaw in Sareea's analysis, which treats estimated bills as actual reads.",
+      "prompt": "Four notes on the same flaw in the mains analysis, which reads only the mains still in service.",
       "options": [
-        "\"What about estimated reads?\"",
-        "\"Use actual reads only.\"",
-        "\"You have overstated the change.\"",
-        "\"Cell s2 averages estimated bills as reads, so the change mixes billing timing with metering; recompute on actual reads and report the estimated share.\""
+        "\"What about the mains that were replaced?\"",
+        "\"Add the replacement log.\"",
+        "\"You have made cast iron look too good.\"",
+        "\"Cell m2 reads the register only, so replaced mains are missing and the renewal order reverses; rebuild the cohort with the replacement log.\""
       ],
       "correct": [
         3
@@ -494,9 +494,9 @@
       "type": "single",
       "prompt": "Four framing cards answer the billing manager's request about estimated bills. Which one can a colleague plan from without asking anything further?",
       "options": [
-        "Population: Al-Hamra accounts, last 12 months. Metric: share of bills estimated. Rule: book second visits above 10%",
-        "Population: all Ghadeer accounts. Metric: estimated bills. Rule: act if estimates seem too many",
-        "Population: Al-Hamra accounts, last 12 months. Metric: share of bills estimated. Rule: decide after seeing the result",
+        "Population: District D4 accounts, last 12 months. Metric: share of bills estimated. Rule: book second visits above 10%",
+        "Population: all the utility's accounts. Metric: estimated bills. Rule: act if estimates seem too many",
+        "Population: District D4 accounts, last 12 months. Metric: share of bills estimated. Rule: decide after seeing the result",
         "Population: accounts that complained. Metric: complaints about estimated bills. Rule: book visits if complaints rise"
       ],
       "correct": [
@@ -547,6 +547,37 @@
       "session": 1,
       "slide": "leaks-found-trap",
       "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 30
+    },
+    {
+      "id": "q-framing-05",
+      "type": "single",
+      "prompt": "The billing manager must decide whether to book a second reading visit for accounts that would otherwise get an estimated bill. A second visit costs SAR 18 per account. Some estimated bills lead to a complaint, and each complaint costs SAR 45 to handle. The card must let a peer plan the analysis without further questions. Which decision rule should the framing card state?",
+      "options": [
+        "Book second visits if more than 40% of estimated bills lead to a complaint",
+        "Book second visits if estimated bills in the district are high this year",
+        "Book second visits if complaints fall once a trial of second visits has run",
+        "Book second visits if each visit costs less than SAR 45 per account"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "A visit pays for itself when the complaints it avoids cost more than the visit: 18 / 45 = 0.40. So the rule is a complaint rate above 40%, written before anyone looks at the data.",
+      "misconceptions": [
+        "",
+        "Names no number, so nobody can tell when the choice changes",
+        "Waits for a result and still names no threshold",
+        "Compares one visit with one complaint, as if every estimated bill led to a complaint"
+      ],
+      "lo": [
+        "LO1"
+      ],
+      "day": 1,
+      "session": 1,
+      "slide": "decision-rule",
+      "level": "apply",
       "pool": "practice",
       "weight": 1,
       "timer": 30
@@ -645,6 +676,37 @@
       "timer": 30
     },
     {
+      "id": "q-types-04",
+      "type": "single",
+      "prompt": "The billing manager asks: \"Which of our 2,400 accounts are likely to fall behind on payment next quarter?\" What kind of analysis does this request need?",
+      "options": [
+        "A description of last quarter's late payments, by district and type of account",
+        "A predictive model that scores each account's chance of paying late",
+        "An experiment that sends payment reminders to a random half of the accounts",
+        "A causal analysis of why accounts fell behind on payment last year"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "The request is about the future, account by account. A forecast for each unit is a prediction, so it needs a predictive model.",
+      "misconceptions": [
+        "Describes the past instead of forecasting each account",
+        "",
+        "Tests a change that nobody asked about",
+        "Explains the past instead of forecasting each account"
+      ],
+      "lo": [
+        "LO6"
+      ],
+      "day": 1,
+      "session": 2,
+      "slide": "four-labels",
+      "level": "understand",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 30
+    },
+    {
       "id": "q-interview-01",
       "type": "single",
       "prompt": "You interview the customer service manager about the repeat-contact figure in her monthly report. Which question is most likely to show how the number is produced?",
@@ -738,6 +800,38 @@
       "timer": 30
     },
     {
+      "id": "q-interview-04",
+      "type": "multi",
+      "prompt": "In an interview you learn that calls marked resolved rose from 72% to 88% in one year. The decision is whether to keep the first-contact target in the call-centre contract. You do not yet know how agents set the mark or what depends on it. Which questions should you ask the customer service manager? (Choose TWO.)",
+      "options": [
+        "How does an agent decide to mark a call resolved, and who checks the mark?",
+        "Don't you think agents now mark calls resolved too easily to reach the target?",
+        "Which targets or bonuses depend on the share of calls marked resolved?",
+        "Is the rise from 72% to 88% mainly due to the new call script?"
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Open questions about how the number is made and what depends on it find constraints. A leading question invites agreement, and a yes-or-no question about one cause closes the topic before the manager names other causes.",
+      "misconceptions": [
+        "",
+        "Leading: the manager can only agree or disagree with your guess",
+        "",
+        "Closed: offers one cause and invites a yes or a no"
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": 1,
+      "session": 3,
+      "slide": "open-questions",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 30
+    },
+    {
       "id": "q-feasible-01",
       "type": "single",
       "prompt": "A plan needs road-works records held by another government entity. Under the national data-sharing timeframe the request is assessed within 10 business days and shared within 5 of approval. The decision is in 12 business days. What follows?",
@@ -825,6 +919,37 @@
       "day": 1,
       "session": 4,
       "slide": "cut-scope",
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 30
+    },
+    {
+      "id": "q-feasible-04",
+      "type": "single",
+      "prompt": "The director of network operations must decide in 13 business days whether to fund a mains-renewal study. The director also wants to know whether road works cause bursts. Your analysis of bursts by month needs 4 business days after the data arrive. Repair records are classified Restricted and are ready tomorrow inside the company. The pipe-network map is classified Secret and needs a security approval of 8 business days. Road-works permits are held by another government entity: a sharing request may take 10 business days to assess and 5 more to share. Daily temperatures are public and free to download. What should you plan?",
+      "options": [
+        "Wait for the road-works permits, since the director wants to know whether road works cause bursts",
+        "Use repairs and temperatures only, because the Secret network map cannot be approved in time",
+        "Use repairs, temperatures and the network map once approved; request road works today for a later phase",
+        "Request every dataset, billing records included, and decide what to use once they arrive"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "Count back from the decision: 13 - 4 = 9 business days for data. The network map arrives in 8, so it fits; road works may take 10 + 5 = 15, so they do not. Ask for them now so the causal question can be answered in a second phase.",
+      "misconceptions": [
+        "Lets a wish override the date: 15 days of sharing exceed the 9 available",
+        "Treats Secret as unusable, though the 8-day approval fits in the 9 days",
+        "",
+        "Asks for data the purpose does not need, and waits on the slowest source"
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": 1,
+      "session": 4,
+      "slide": "three-clocks",
       "level": "evaluate",
       "pool": "practice",
       "weight": 1,
@@ -988,7 +1113,7 @@
     {
       "id": "q-proxy-03",
       "type": "single",
-      "prompt": "Ghadeer wants a guardrail for its first-contact resolution target. Which measure is the best guardrail?",
+      "prompt": "A water utility wants a guardrail for its first-contact resolution target. Which measure is the best guardrail?",
       "options": [
         "Average handle time per call, in minutes, by agent",
         "The number of calls answered per agent per day",
@@ -1019,7 +1144,7 @@
     {
       "id": "q-proxy-04",
       "type": "single",
-      "prompt": "In the water-loss tree, non-revenue water splits into real losses and apparent losses. Which of these is an apparent loss?",
+      "prompt": "In the water balance, non-revenue water splits into real losses and apparent losses. Which of these is an apparent loss?",
       "options": [
         "A burst main",
         "A leak on a service pipe",
@@ -1031,18 +1156,49 @@
       ],
       "explanation": "Apparent losses are water used but not billed, such as meter error or unauthorised use; the others are water that leaves the network.",
       "misconceptions": [
-        "Water physically lost is a real loss",
-        "Water physically lost is a real loss",
+        "A burst main lets water leave the network before any meter: a real loss",
+        "A service-pipe leak loses water before the customer's meter records it: a real loss",
         "",
-        "Water physically lost is a real loss"
+        "An overflowing tank spills water the utility produced and nobody used: a real loss"
       ],
       "lo": [
-        "LO2"
+        "LO3"
       ],
       "day": 2,
-      "session": 2,
-      "slide": "metric-tree",
+      "session": 1,
+      "slide": "water-balance",
       "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 30
+    },
+    {
+      "id": "q-datamade-04",
+      "type": "single",
+      "prompt": "A manager says that non-revenue water in one district fell sharply in month 5. Both calendar months have 30 days. The records, in cubic metres (m3), are:\nMonth 4: system input 90,000 m3; billed 70,200 m3 over a 27-day reading period.\nMonth 5: system input 90,000 m3; billed 81,900 m3 over a 35-day reading period.\nWhat do the bills show once rescaled to 30 days?",
+      "options": [
+        "Non-revenue water fell from 22% to 9%, just as the raw bills show",
+        "Both months are near 16%, so the fall is ordinary month-to-month noise",
+        "The two months cannot be compared, because their reading periods differ",
+        "Non-revenue water rose from about 13% to 22%; the fall comes from a longer bill"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Month 4: 70,200 x 30 / 27 = 78,000 m3, so (90,000 - 78,000) / 90,000 = 13.3%. Month 5: 81,900 x 30 / 35 = 70,200 m3, so 22.0%. The raw figures, 22.0% and 9.0%, reverse because a 35-day bill holds more water than a 30-day month.",
+      "misconceptions": [
+        "Takes the raw bills at face value",
+        "Averages the raw figures instead of correcting them",
+        "Gives up when rescaling makes the months comparable",
+        ""
+      ],
+      "lo": [
+        "LO3"
+      ],
+      "day": 2,
+      "session": 1,
+      "slide": "billing-cycles",
+      "level": "analyze",
       "pool": "practice",
       "weight": 1,
       "timer": 30
@@ -1073,6 +1229,68 @@
       "day": 2,
       "session": 2,
       "slide": "fcr-gamed",
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 30
+    },
+    {
+      "id": "q-proxy-06",
+      "type": "single",
+      "prompt": "From year 2, meter readers have a target: 98% of reads marked complete on the scheduled day. A bill is corrected later when the next actual read shows the earlier one was wrong. The records are:\nYear 1: reads marked complete 91%; bills corrected after a complete read 1.5%; after an incomplete read 29.0%.\nYear 2: reads marked complete 98%; bills corrected after a complete read 5.0%; after an incomplete read 30.0%.\nWhat do the records show about the proxy?",
+      "options": [
+        "The target worked: reads marked complete rose from 91% to 98%",
+        "The proxy never tracked the outcome, so it should not have been chosen",
+        "A complete mark now hides more bad reads: corrections after it rose from 1.5% to 5.0%",
+        "The outcome improved, because corrections after complete reads stayed below 10% in both years"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "In year 1 the mark tracked the outcome: 1.5% against 29.0% corrected. Under the target, corrections after a complete mark more than tripled, and all corrections rose from about 4.0% (0.91 x 1.5 + 0.09 x 29.0) to 5.5% (0.98 x 5.0 + 0.02 x 30.0).",
+      "misconceptions": [
+        "Reads the proxy as the outcome",
+        "Ignores the year-1 gap of 27.5 points between marked and unmarked reads",
+        "",
+        "Reads a level as a change, and misses that the rate tripled"
+      ],
+      "lo": [
+        "LO2"
+      ],
+      "day": 2,
+      "session": 2,
+      "slide": "proxy-earns-place",
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 30
+    },
+    {
+      "id": "q-proxy-07",
+      "type": "single",
+      "prompt": "On 30 June an analyst reports the share of contacts with no further contact within 30 days. June shows 81%, against 70% in June last year. The analyst used every contact up to 29 June. The decision is whether to keep the first-contact target, and the analyst concludes that service has improved. What is the main problem with this comparison?",
+      "options": [
+        "June contacts have not yet had 30 days to repeat, so they look settled",
+        "One year of change is too short, so three years of data are needed first",
+        "The rise could be chance, so the analyst should add a 95% interval",
+        "Customers who call from a new phone are counted as new customers"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "A contact on 20 June can show a repeat only up to 29 June. Contacts too recent to be scored count as settled, so this June is flattered, while last June had its full 30 days. Score only contacts at least 30 days old.",
+      "misconceptions": [
+        "",
+        "Asks for more history when the problem is the most recent month",
+        "Treats a bias as noise: an interval does not remove it",
+        "A real limit, but it affects both years alike and does not explain the rise"
+      ],
+      "lo": [
+        "LO2"
+      ],
+      "day": 2,
+      "session": 2,
+      "slide": "outcome-arrives-late",
       "level": "analyze",
       "pool": "practice",
       "weight": 1,
@@ -1172,6 +1390,37 @@
       "timer": 30
     },
     {
+      "id": "q-plan-04",
+      "type": "single",
+      "prompt": "A plan compares 12 months before and 12 months after a change. The decision rule is a fall of 3 points in non-revenue water. The monthly standard deviation is 4.5 points with raw bills and 1.0 point with bills rescaled to 30 days. The plan uses the 2.8 rule: detectable change = 2.8 x standard deviation x square root of (1/12 + 1/12). What should the plan say?",
+      "options": [
+        "Use raw bills: they are the official figures, and 24 months is plenty of data",
+        "Use rescaled bills: they can detect about 1.1 points, well below the 3-point rule",
+        "Use either kind: with 12 months on each side, any 3-point fall will show",
+        "Drop the analysis: monthly swings of 4.5 points will hide any 3-point fall"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "The square root of (1/12 + 1/12) is 0.41. Raw bills: 2.8 x 4.5 x 0.41 = 5.1 points, more than the 3 the rule needs. Rescaled: 2.8 x 1.0 x 0.41 = 1.1 points. Rescaling lets the plan see the change that matters.",
+      "misconceptions": [
+        "Trusts the amount of data without checking the noise",
+        "",
+        "Assumes enough months guarantee that any change shows",
+        "Gives up without trying the rescaled bills"
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": 2,
+      "session": 3,
+      "slide": "detectable-change",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 30
+    },
+    {
       "id": "q-threats-01",
       "type": "single",
       "prompt": "Leak detection started in the district with the worst non-revenue water of the last quarter. The next quarter it fell by 3 points. Which threat must the plan answer first?",
@@ -1260,6 +1509,37 @@
       "session": 4,
       "slide": "rank-threats",
       "level": "evaluate",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 30
+    },
+    {
+      "id": "q-threats-04",
+      "type": "single",
+      "prompt": "A report claims that a pressure programme cut non-revenue water by 4.5 points in District C. The records are:\nSelection: the programme went to the district with the highest value in month 12.\nDistrict C: average of months 1 to 11, 28.8%; month 12, 34.0%; month 13, 29.5%.\nAll six districts: average change from month 12 to month 13, +0.2 points.\nWhich threat most limits the report's claim?",
+      "options": [
+        "Regression to the mean: picked for an extreme month, it would fall back toward 28.8%",
+        "History: something else that changed in month 13 moved every district at once",
+        "Small sample: one district and one month after are too few to show anything",
+        "Measurement change: the bulk meter may have been recalibrated in month 13"
+      ],
+      "correct": [
+        0
+      ],
+      "explanation": "Month 12 was 34.0 - 28.8 = 5.2 points above the district's usual level. Month 13, at 29.5%, is back near it, so most of the 4.5-point fall would have happened anyway. Shared history is small: all districts moved only +0.2 points.",
+      "misconceptions": [
+        "",
+        "The +0.2 points for all districts shows little shared change",
+        "A real weakness, but the records point to a specific bias",
+        "Nothing in the records suggests a change in how water was measured"
+      ],
+      "lo": [
+        "LO4"
+      ],
+      "day": 2,
+      "session": 4,
+      "slide": "regression-to-mean",
+      "level": "analyze",
       "pool": "practice",
       "weight": 1,
       "timer": 30
@@ -1358,6 +1638,37 @@
       "timer": 30
     },
     {
+      "id": "q-checklist-04",
+      "type": "single",
+      "prompt": "Two reviewers scored the same notebook alone, from 0 to 2 in each area of the checklist:\nQuestion fit: reviewer 1 gave 2; reviewer 2 gave 2.\nData handling: reviewer 1 gave 1; reviewer 2 gave 2.\nMethod: reviewer 1 gave 0; reviewer 2 gave 0.\nInference: reviewer 1 gave 1; reviewer 2 gave 1.\nCommunication: reviewer 1 gave 2; reviewer 2 gave 0.\nThe checklist treats a gap of one point in an area as agreement. What should the reviewers discuss?",
+      "options": [
+        "Data handling and communication, where their scores differ at all",
+        "All five areas, to agree one total between 5 and 6 out of 10",
+        "Nothing, because their totals of 6 and 5 differ by only one point",
+        "Communication only, where their two scores are two points apart"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Calibration discusses only gaps of two points: communication, 2 against 0. A one-point gap is within the agreement the checklist expects. Totals of 6 and 5 can hide opposite scores, so totals are not the test.",
+      "misconceptions": [
+        "Spends time on a one-point gap the checklist accepts",
+        "Averages scores instead of finding the cause of a gap",
+        "Compares totals, which hide a two-point gap in one area",
+        ""
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": 3,
+      "session": 1,
+      "slide": "reviewer-agreement",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 30
+    },
+    {
       "id": "q-flaws-01",
       "type": "single",
       "prompt": "The rule is to buy loggers if the effect is at least 3 points. With no flaw, the analysis gives 2.1 points. With only flaw F3, it gives 3.6. What is the consequence of F3?",
@@ -1451,94 +1762,32 @@
       "timer": 30
     },
     {
-      "id": "q-assistant-01",
+      "id": "q-flaws-04",
       "type": "single",
-      "prompt": "An assistant's notebook runs. Its summary says use fell by 12%; the output above it shows a fall of 7%. Which check fails?",
+      "prompt": "A reviewer isolates two flaws in a leak-detection analysis that recommends buying loggers for two more districts. The clean analysis gives a fall of 2.4 points. With only the estimated-bills flaw, it gives 3.9 points. With only the billing-period flaw, it gives 2.5 points. The decision rule is to buy loggers at 3 points or more. Which flaw should the first note be about?",
       "options": [
-        "Reruns as delivered",
-        "Every number traced to output",
-        "Outside numbers sourced",
-        "Method fits the question asked"
+        "The billing-period flaw, because volumes not adjusted for the cycle affect every month",
+        "The estimated-bills flaw, because it moves the answer 1.5 points, across the 3-point rule",
+        "Either flaw, because both belong to the same area of the checklist, data handling",
+        "Neither flaw, because a 2.4-point answer is already too close to the rule to decide"
       ],
       "correct": [
         1
       ],
-      "explanation": "The 12% appears nowhere in the output: a number in the summary must be found in what the code printed.",
+      "explanation": "Consequence is what a flaw does to the answer: 3.9 - 2.4 = 1.5 points, which flips the decision from do not buy to buy. The billing-period flaw moves it 0.1 points and flips nothing, so its note comes later.",
       "misconceptions": [
-        "The notebook ran, so this check passes",
+        "Ranks by how widespread a flaw is, not by what it does to the decision",
         "",
-        "Both numbers come from the data, not from outside",
-        "The mismatch is between the words and the output, not the method"
+        "Ranks by area of the checklist instead of by consequence",
+        "Lets closeness to the rule replace the measured consequence"
       ],
       "lo": [
         "LO5"
       ],
       "day": 3,
-      "session": 3,
-      "slide": "four-checks",
-      "level": "apply",
-      "pool": "practice",
-      "weight": 1,
-      "timer": 30
-    },
-    {
-      "id": "q-assistant-02",
-      "type": "single",
-      "prompt": "An analyst wants a public hosted assistant to analyse Ghadeer's real billing extract, classified Restricted. What should the analyst do?",
-      "options": [
-        "Paste the extract, since the assistant does not keep data",
-        "Paste it after removing names only",
-        "Paste a sample of 200 rows instead",
-        "Keep it inside; use synthetic data with the assistant"
-      ],
-      "correct": [
-        3
-      ],
-      "explanation": "Restricted data does not go to a public assistant; synthetic data with the same columns lets the analyst use the tool without the risk.",
-      "misconceptions": [
-        "Trusts a claim about the service in place of the classification rule",
-        "Thinks removing one field changes the classification of the whole extract",
-        "Thinks a sample is not the same data",
-        ""
-      ],
-      "lo": [
-        "LO5"
-      ],
-      "day": 3,
-      "session": 3,
-      "slide": "hosted-models",
+      "session": 2,
+      "slide": "consequence-defined",
       "level": "evaluate",
-      "pool": "practice",
-      "weight": 1,
-      "timer": 30
-    },
-    {
-      "id": "q-assistant-03",
-      "type": "single",
-      "prompt": "An analyst uses an assistant's code and summary in a report for a government sponsor. What do SDAIA's Generative AI Guidelines for Government ask of the analyst?",
-      "options": [
-        "Identify the generated content and verify it, code included",
-        "Nothing more, if the entity has approved the assistant for use",
-        "Rewrite every generated sentence by hand",
-        "Avoid generated code in official work"
-      ],
-      "correct": [
-        0
-      ],
-      "explanation": "The guidelines ask users to identify AI-generated content and check it for accuracy, and to verify generated code before using it.",
-      "misconceptions": [
-        "",
-        "Thinks approval of a tool removes the duty to check its output",
-        "Confuses verification with rewriting",
-        "Turns a duty to verify into a ban"
-      ],
-      "lo": [
-        "LO5"
-      ],
-      "day": 3,
-      "session": 3,
-      "slide": "duty-to-verify",
-      "level": "understand",
       "pool": "practice",
       "weight": 1,
       "timer": 30
@@ -1577,7 +1826,7 @@
     {
       "id": "q-notes-02",
       "type": "single",
-      "prompt": "A review shows that an assistant answered \"did the smart meters change consumption?\" with a before-after of billed volume. The meters are already installed everywhere they will be. Which kind of analysis should the review recommend?",
+      "prompt": "A review shows that a colleague answered \"did the smart meters change consumption?\" with a before-after of billed volume. The meters are already installed everywhere they will be. Which kind of analysis should the review recommend?",
       "options": [
         "A description of billed volume by district, before and after",
         "A causal analysis of use, against districts without smart meters",
@@ -1632,6 +1881,162 @@
       "session": 4,
       "slide": "recommend-kind",
       "level": "evaluate",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 30
+    },
+    {
+      "id": "q-notes-04",
+      "type": "single",
+      "prompt": "A reviewer has these findings on an analysis for the director of repairs:\nRecommendation reviewed: hire two crews, at SAR 600,000 a year.\nDecision rule agreed before: hire if workload per crew rose 10% or more.\nAnalysis: workload per crew rose 20%, counting reopened jobs twice.\nRecomputed with each job counted once: workload rose 4%.\nOther notes: the chart axis starts at 50; one district name is misspelt.\nWhich sentence should open the review?",
+      "options": [
+        "The analysis counts reopened jobs twice, which inflates the workload figure considerably",
+        "Several issues were found, including the chart axis and a misspelt district name",
+        "The recommendation does not hold: workload rose 4%, below the 10% rule, so do not hire",
+        "The analysis is careful overall, but its workload figure should be checked once more"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "A review opens with its verdict on the decision. Recounted, workload rose 4%, below the 10% rule, so the case for SAR 600,000 a year fails. The double counting is the reason and comes next; the axis and the spelling come last.",
+      "misconceptions": [
+        "Gives the reason before the verdict the director needs",
+        "Opens with cosmetic notes",
+        "",
+        "Hedges instead of stating the verdict"
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": 3,
+      "session": 4,
+      "slide": "verdict-first",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 30
+    },
+    {
+      "id": "q-notes-05",
+      "type": "single",
+      "prompt": "The director must decide whether to roll out pressure management to five more districts, at SAR 3.5 million. A pilot started 14 months ago in one district; the other five had no change. A received analysis compares bursts in the pilot district only: 52 in the year before and 38 in the year after, a fall of 27%. The board meets in 15 business days and wants an answer it can trust. Repair records for all six districts are ready today, and no district can start the pilot before the board meets. What kind of analysis should the review recommend?",
+      "options": [
+        "A description: bursts fell 27% in the pilot district, which already answers the question",
+        "An experiment: assign pressure management at random to two of the five districts first",
+        "A causal analysis: the pilot district's change against the other five, over the same months",
+        "A predictive model: bursts per main next summer in each district, ranked for renewal"
+      ],
+      "correct": [
+        2
+      ],
+      "explanation": "The question is causal: did the pilot cut bursts? The change was made in one district and nothing new can be assigned before the board meets, so compare its change with the other five districts over the same months. The 27% fall, (52 - 38) / 52, mixes the pilot with anything else that changed.",
+      "misconceptions": [
+        "Reads a before-after in one district as the effect",
+        "Ignores the deadline: no new assignment can run before the board meets",
+        "",
+        "Answers a different question"
+      ],
+      "lo": [
+        "LO6"
+      ],
+      "day": 3,
+      "session": 4,
+      "slide": "recommend-kind",
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 30
+    },
+    {
+      "id": "q-select-01",
+      "type": "single",
+      "prompt": "The metering engineer must choose a supplier for 4,000 new meters, a purchase of SAR 1.2 million, within two weeks. The procurement section sends an analysis of meters installed five years ago. It counts only the meters still in service today, and the engineer asks you to review it. Supplier P has 2,100 meters in service, and 3.0% of them had read errors last year. Supplier Q has 1,900 meters in service, and 4.0% of them had read errors. The installation log shows 3,000 Supplier P meters and 2,000 Supplier Q meters installed. The rest were removed as faulty and replaced. Which conclusion is best supported?",
+      "options": [
+        "Supplier P, because its meters in service had fewer read errors last year, 3.0% against 4.0%",
+        "Supplier Q, because 30% of Supplier P's meters were removed as faulty, against 5% of Q's",
+        "Neither supplier, because a one-point gap in read errors is too small to choose on",
+        "Supplier P, because it has more meters in service, so its record is larger and more reliable"
+      ],
+      "correct": [
+        1
+      ],
+      "explanation": "The analysis reads survivors. Supplier P lost 3,000 - 2,100 = 900 meters as faulty (30%); Supplier Q lost 2,000 - 1,900 = 100 (5%). The meters most likely to fail left P's data, so its 3.0% flatters it.",
+      "misconceptions": [
+        "Reads the survivors as if they were all the meters installed",
+        "",
+        "Looks at noise in the survivors and misses who left",
+        "Takes the size of the surviving group as a sign of quality"
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": 3,
+      "session": 3,
+      "slide": "ranking-reverses",
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 30
+    },
+    {
+      "id": "q-select-02",
+      "type": "multi",
+      "prompt": "A received analysis says that service is good: customers surveyed after their complaint was closed rated it 4.5 out of 5. Last quarter there were 1,200 complaints: 780 were closed and surveyed, and 420 are still open. The customer service manager will use the result to set next year's staffing. Which requests address the selection problem? (Choose TWO.)",
+      "options": [
+        "State that the 4.5 covers only the closed complaints, 65% of the quarter",
+        "Report the 4.5 with a 95% interval computed from the 780 answers",
+        "Track or survey the 420 open complaints before calling service good",
+        "Send a reminder to raise the response rate among closed complaints"
+      ],
+      "correct": [
+        0,
+        2
+      ],
+      "explanation": "Only closed complaints were measured: 780 / 1,200 = 65%. The open ones are likely the worst cases, so limit the claim to closed complaints and measure the open ones. An interval or more answers from the same group cannot add customers who were never asked.",
+      "misconceptions": [
+        "",
+        "Measures noise in the selected group, not who is missing",
+        "",
+        "Gets more answers from the same selected group"
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": 3,
+      "session": 3,
+      "slide": "questions-to-ask",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 30
+    },
+    {
+      "id": "q-select-03",
+      "type": "single",
+      "prompt": "An analysis of the pumps still running after ten years finds that they rarely fail. Which problem does this analysis have?",
+      "options": [
+        "Self-selection: each pumping station chose which pumps it would install",
+        "Regression to the mean: pumps picked after one bad year improve",
+        "Measurement change: the way failures are recorded changed over ten years",
+        "Survivorship: pumps that failed were removed before the data were drawn"
+      ],
+      "correct": [
+        3
+      ],
+      "explanation": "Only pumps that survived ten years are in the data; the ones that failed were replaced and left. Their absence makes the survivors look reliable.",
+      "misconceptions": [
+        "Units did not choose their group here",
+        "Nothing was picked for an extreme value",
+        "Nothing suggests the recording changed",
+        ""
+      ],
+      "lo": [
+        "LO5"
+      ],
+      "day": 3,
+      "session": 3,
+      "slide": "selection-family",
+      "level": "understand",
       "pool": "practice",
       "weight": 1,
       "timer": 30

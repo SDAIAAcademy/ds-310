@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.1.0"
+version: "2027.2.0"
 deck: "capstone"
 day: 4
 language: "en"
@@ -40,17 +40,17 @@ Data Science Track · 3 teaching days + capstone day · 8 min talk and demo · 1
 - One framing card each: decision, estimand (population, variable, comparison, summary), metric, decision rule, what would change it
 - Marked on whether a peer could plan from it without further questions
 
-#### [capstone#the-brief] Hima Municipality: the permits backlog doubled after applications moved online
+#### [capstone#the-brief] A municipality's permits backlog doubled after applications moved online
 
 *The case*
 
-**Fahda Al-Bishr, director of permits:** Should we hire six more plan reviewers? Tell me what to do.
+**Director of permits:** Should we hire six more plan reviewers? Tell me what to do.
 
-**Daifallah Al-Juaid, head of plan review:** Many online applications arrive without the documents we need, and files go back to applicants, sometimes twice.
+**Head of plan review:** Many online applications arrive without the documents we need, and files go back to applicants, sometimes twice.
 
 - `permits.csv`: 3,600 synthetic applications of one year
 - `inventory.json`: what data exist, who holds them, how long they take
-- `review/backlog_analysis.py`: an analysis drafted with an assistant, to review
+- `review/backlog_analysis.py`: a colleague's analysis, to review
 
 #### [capstone#hand-in] Three files and a README, in a public repository
 
@@ -110,7 +110,7 @@ Data Science Track · 3 teaching days + capstone day · 8 min talk and demo · 1
 
 *Practise it now*
 
-**Fahda Al-Bishr:** The council has frozen hiring for this year. Whatever you recommend must work with the reviewers we have.
+**Director of permits:** The council has frozen hiring for this year. Whatever you recommend must work with the reviewers we have.
 
 - Does the decision still exist? Which options are left?
 - Does the kind of analysis change: from a causal question about staff to a description of where time is lost?

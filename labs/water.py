@@ -1,9 +1,9 @@
 """Helpers shared by every lab of Problem Framing and Analytical Review (DS-310).
 
-The case: Ghadeer Water Company, a fictional water utility with six districts. All data is synthetic
+The case: a fictional water utility with six districts (the case organisation). All data is synthetic
 (prepare_data.py, seed 310).
 
-    import ghadeer as U
+    import water as U
     reads = U.csv("reads")                 # a DataFrame from data/reads.csv
     U.check(cond, "what is true")          # prints a tick, or stops with what is not true yet
     U.interview("service_manager", "question?")    # the scripted stand-in for a role-played stakeholder
@@ -26,8 +26,8 @@ import pandas as pd
 LABS = Path(__file__).resolve().parent
 DATA = LABS / "data"
 OUT = LABS / "out"
-QUICK = os.getenv("GHADEER_QUICK", "0") == "1"
-DISTRICTS = {"D1": "Al-Rawdah", "D2": "Al-Wurud", "D3": "Al-Nakheel", "D4": "Al-Hamra", "D5": "Al-Salam", "D6": "Al-Shifa"}
+QUICK = os.getenv("WATER_QUICK", "0") == "1"
+DISTRICTS = {"D1": "District D1", "D2": "District D2", "D3": "District D3", "D4": "District D4", "D5": "District D5", "D6": "District D6"}
 TARGET_MONTH = 13
 
 
@@ -50,7 +50,7 @@ _load_env()
 
 # ------------------------------------------------------------------ files
 def pick(full, quick):
-    """The small value in quick mode (GHADEER_QUICK=1), the full one otherwise."""
+    """The small value in quick mode (WATER_QUICK=1), the full one otherwise."""
     return quick if QUICK else full
 
 
@@ -229,18 +229,6 @@ def mermaid_flow(steps: list[str], marks: dict[int, str] | None = None) -> str:
     return "\n".join(lines) + "\n"
 
 
-def mermaid_tree(tree: dict, notes: dict[str, str] | None = None, guardrails: list[dict] | None = None) -> str:
-    notes, guardrails = notes or {}, guardrails or []
-    lines = ["flowchart TD", '  G["' + tree["goal"] + '"]']
-    for n in tree["nodes"]:
-        lab = n["name"] + (f"<br/>⚠ {notes[n['id']]}" if n["id"] in notes else "")
-        lines.append(f'  {n["id"]}["{lab}"]')
-        lines.append(f'  {n["parent"] or "G"} --> {n["id"]}')
-    for i, g in enumerate(guardrails, 1):
-        lines.append(f'  GR{i}{{{{"Guardrail: {g["metric"]}"}}}} -.- {g["guards"]}')
-    return "\n".join(lines) + "\n"
-
-
 # ------------------------------------------------------------------ plans
 PLAN_SECTIONS = ["question", "data", "method", "detectable_change", "threats", "would_change", "timeline"]
 
@@ -318,7 +306,7 @@ def note_problems(note: dict) -> list[str]:
     return out
 
 
-# ------------------------------------------------------------------ the hosted model: tutor and assistant
+# ------------------------------------------------------------------ the hosted model: the tutor
 OPENROUTER = "https://openrouter.ai/api/v1/chat/completions"
 # Free models change every few weeks: choose one at openrouter.ai/models?max_price=0 and set ASSISTANT_MODEL.
 MODEL = os.getenv("ASSISTANT_MODEL", "google/gemma-4-31b-it:free")  # an open-weight model, free tier
@@ -359,15 +347,6 @@ def tutor(draft: str, focus: str) -> str:
     return "[stand-in tutor (no model answered): rule checks, not a model's reading]\n- " + "\n- ".join(qs)
 
 
-def assistant(prompt: str) -> tuple[str, str]:
-    """Ask a free hosted model for an analysis. Without a key or an answer: the recorded answer of Sareea, the
-    assistant whose work Lab 3.3 reviews. Returns (source, text)."""
-    reply = _call([{"role": "user", "content": prompt}], timeout=90)
-    if reply:
-        return MODEL, reply
-    return "recorded answer (no model answered)", text("review/sareea/notebook.py") + "\n" + text("review/sareea/summary.md")
-
-
 # ------------------------------------------------------------------ Lab 3.2: the junior analyst's leak-detection analysis, with seeded flaws
 FLAW_CATALOGUE = {
     "F1": "Success is measured by an activity instead of the outcome the decision needs",
@@ -403,11 +382,11 @@ def seeded_analysis(variant: int, fix: list[str] | None = None) -> str:
            "nrw['pct'] = 100 * (nrw.system_input_m3 - nrw.billed) / nrw.system_input_m3"]
     c2 = ["rep = U.csv('repairs')"]
     if "F2" not in f:
-        c2.append("rep['district_name'] = rep.district_name.str.replace('Al Wurud', 'Al-Wurud')")
+        c2.append("rep['district_name'] = rep.district_name.str.replace('District-D2', 'District D2')")
     c2 += ["ids = pd.DataFrame({'district': list(U.DISTRICTS), 'district_name': list(U.DISTRICTS.values())})",
            "rep = rep.merge(ids, on='district_name')",
            "found = rep[rep.district == 'D2'].groupby(rep.month >= 13).size()",
-           "print('leaks recorded in Al-Wurud, year 1 and year 2:', found.tolist())"]
+           "print('leaks recorded in District D2, year 1 and year 2:', found.tolist())"]
     if "F3" in f:
         c3 = ["d2 = nrw[nrw.district == 'D2']",
               "before = d2[d2.month.between(10, 12)].pct.mean()",
@@ -415,7 +394,7 @@ def seeded_analysis(variant: int, fix: list[str] | None = None) -> str:
               "effect = before - after",
               "n_before, n_after, sd = 3, 3, d2[d2.month <= 9].pct.std()"]
     else:
-        c3 = ["comp = nrw[~nrw.district.isin(['D2', 'D3'])]  # Al-Nakheel left out: smart meters from month 13",
+        c3 = ["comp = nrw[~nrw.district.isin(['D2', 'D3'])]  # District D3 left out: smart meters from month 13",
               "d2 = nrw[nrw.district == 'D2']",
               "pre, post = range(1, 10), range(15, 25)",
               "change_d2 = d2[d2.month.isin(post)].pct.mean() - d2[d2.month.isin(pre)].pct.mean()",
@@ -439,7 +418,7 @@ def seeded_analysis(variant: int, fix: list[str] | None = None) -> str:
     c6 = ["import matplotlib",
           "matplotlib.use('Agg')",
           "import matplotlib.pyplot as plt",
-          "ax = d2.plot(x='month', y='pct', legend=False, title='Al-Wurud non-revenue water, %')",
+          "ax = d2.plot(x='month', y='pct', legend=False, title='District D2 non-revenue water, %')",
           "ax.set_ylim(" + ("20, 40" if "F6" in f else "0, 45") + ")",
           "plt.close('all')"]
     c7 = ["print('Recommendation:', decision)"]

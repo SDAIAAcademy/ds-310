@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.1.0"
+version: "2027.2.0"
 deck: "day3"
 day: 3
 language: "en"
@@ -29,7 +29,7 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 
 - **Session 1 · A review checklist**: Rerun first, then check five areas from question to conclusion
 - **Session 2 · Finding the flaws that matter**: Rank flaws by what they do to the decision, not by how easy they were to find
-- **Session 3 · Reviewing assistant-generated analysis**: An assistant's analysis looks finished; rerun it and verify every number before anyone uses it
+- **Session 3 · Survivorship and selection traps**: An analysis can be right about the rows it received and wrong about the population; ask who left before the data were drawn
 - **Session 4 · Review notes people act on**: Each note states the problem, its consequence and a fix; the note that matters most comes first
 
 #### [day3#review-day2] Which plan is protected against yesterday's main threats?
@@ -38,10 +38,10 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 
 **Question:** Three plans for the logger decision. Which one answers the bulk-meter drift and the month-13 changes?
 
-- A. Al-Wurud months 10 to 12 against 13 to 15
-- B. Al-Wurud year 1 against year 2
-- C. Leaks found in Al-Wurud, year 1 against year 2
-- D. Al-Wurud against the other districts, months 1 to 9 against 15 to 24, without Al-Nakheel
+- A. District D2 months 10 to 12 against 13 to 15
+- B. District D2 year 1 against year 2
+- C. Leaks found in District D2, year 1 against year 2
+- D. District D2 against the other districts, months 1 to 9 against 15 to 24, without District D3
 
 ### Session 1: A review checklist
 
@@ -75,6 +75,8 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 | **Inference** | Claims match evidence, uncertainty stated | Some overreach | Claims what the data cannot show |
 | **Communication** | The reader acts correctly | Misleading in part | Misleads |
 
+> **Evidence for each score.** Score each area against its anchors, and write one sentence of evidence for it. A score without evidence is an opinion.
+
 #### [day3#short-notebook] The sentence was not written from the output
 
 *The rerun catches it*
@@ -90,8 +92,8 @@ D1    668
 D2    635
 ```
 
-- **Cell 3 prints.** "Al-Hamra (D4) has the most contacts, so it is where service is worst. Move two agents to the Al-Hamra queue."
-- **The output says.** Al-Salam (D5) has the most contacts, 707 against 705: and a count of contacts is not a measure of service anyway.
+- **Cell 3 prints.** "District D4 has the most contacts, so it is where service is worst. Move two agents to the District D4 queue."
+- **The output says.** District D5 has the most contacts, 707 against 705: and a count of contacts is not a measure of service anyway.
 
 #### [day3#service-measure] A measure of service ranks the districts differently
 
@@ -99,12 +101,12 @@ D2    635
 
 | Item | Value |
 | --- | --- |
-| Al-Rawdah | 28.0% |
-| Al-Shifa | 27.2% |
-| Al-Salam | 26.6% |
-| Al-Hamra | 26.4% |
-| Al-Wurud | 26.0% |
-| Al-Nakheel | 25.3% |
+| District D1 | 28.0% |
+| District D6 | 27.2% |
+| District D5 | 26.6% |
+| District D4 | 26.4% |
+| District D2 | 26.0% |
+| District D3 | 25.3% |
 
 - Contacts followed by another within 7 days, months 13 to 24
 - The districts sit within three points of each other: no district stands out
@@ -117,10 +119,12 @@ D2    635
 | Area | Score | Why |
 | --- | --- | --- |
 | Question fit | 1 | Answers "most contacts", not "worst service" |
-| Data handling | 1 | Raw counts; Al-Hamra's access problems drive billing calls |
+| Data handling | 1 | Raw counts; District D4's access problems drive billing calls |
 | Method | 0 | A count of contacts does not measure service |
 | Inference | 0 | Volume read as quality; staff moved on it |
-| Communication | 0 | Names Al-Hamra; the output shows Al-Salam first |
+| Communication | 0 | Names District D4; the output shows District D5 first |
+
+> **Read the low scores together.** The analysis answered another question, so its method and its claim fail with it.
 
 #### [day3#reviewer-agreement] A checklist is useful when two reviewers land within a point
 
@@ -136,7 +140,7 @@ D2    635
 
 *Checkpoint*
 
-**Question:** An analysis of estimated bills prints "estimated share: 16.4%" for Al-Hamra. The summary below says "about one bill in four is estimated in Al-Hamra".
+**Question:** An analysis of estimated bills prints "estimated share: 16.4%" for District D4. The summary below says "about one bill in four is estimated in District D4".
 
 - A. Data handling
 - B. Communication: the words misstate the output
@@ -182,6 +186,8 @@ Apply the checklist to a short notebook and score it in five areas, then compare
 | F6 | A chart axis that does not start at zero | Communication |
 | F7 | Estimated bills dropped from billed volume | Data handling |
 
+> **Quiet flaws.** Three of the seven are in data handling. They are hard to see: the code runs and the numbers look normal.
+
 #### [day3#consequence-defined] The consequence of a flaw is what it does to the answer, measured
 
 *Consequence*
@@ -196,6 +202,8 @@ U.consequence(MY_NUMBER, "F3")
 # clean 2.34 → flawed 4.12 points; decision: do not buy → buy
 ```
 
+> **One flaw at a time.** With several flaws present, one flaw can hide what another does to the answer.
+
 #### [day3#variant-zero] Two of four flaws reverse the recommendation; two change nothing
 
 *Variant 0*
@@ -203,15 +211,17 @@ U.consequence(MY_NUMBER, "F3")
 | Flaw alone | Effect, points | Decision |
 | --- | --- | --- |
 | F1 · success measured as leaks found (rose 3.4 times) | none | buy |
-| F3 · months 10 to 12 against 13 to 15, Al-Wurud only | 4.12 | buy |
-| F2 · join drops rows spelt "Al Wurud" | 2.34 | do not buy |
+| F3 · months 10 to 12 against 13 to 15, District D2 only | 4.12 | buy |
+| F2 · join drops rows spelt "District-D2" | 2.34 | do not buy |
 | F6 · chart axis from 20% | 2.34 | do not buy |
+
+> **The order.** Rank flaws by what each does to the decision, not by the order you found them or the work to fix them.
 
 #### [day3#clean-answer] Without the flaws, detection cut non-revenue water by 2.3 points: do not buy
 
 *The answer*
 
-**2.3** points, 95% interval 1.4 to 3.3, against the other districts without Al-Nakheel
+**2.3** points, 95% interval 1.4 to 3.3, against the other districts without District D3
 
 - The plan of Lab 2.3 fixed the rule before: below 3 points, do not buy
 - The junior analyst's notebook said buy, on leaks found rising 3.4 times
@@ -262,104 +272,119 @@ Review a seeded-flaw notebook, a variant of its own for each participant, and ra
 - [ ] Check your flags (2 min)
 - [ ] ✱ Stretch: Fix the top flaw and rerun the analysis
 
-### Session 3: Reviewing assistant-generated analysis
+### Session 3: Survivorship and selection traps
 
-#### [day3#s3] Reviewing assistant-generated analysis
+#### [day3#s3] Survivorship and selection traps
 
 *Session 3*
 
-- Name the failures typical of assistant-generated analyses
-- Rerun an assistant's notebook and reconcile its summary with its output
-- Write a verification note that meets the duty to verify
+- Ask of any received analysis which units were in the population and which left before the data were drawn
+- Rebuild the full cohort from the records of the units that left, and recompute the result
+- Name survivorship, self-selection and selection on the outcome in received claims
 
-#### [day3#assistant-failures] An assistant's analysis looks finished; check five things before believing it
+#### [day3#received-claim] Network planning says cast iron bursts least, so renew PVC first
 
-*What to expect*
+*The received analysis*
 
-- **It may not run**: a column or a function that does not exist
-- **Its numbers may not come from its code**: a summary written beside the output
-- **Outside numbers** with no source: benchmarks, norms
+| Mains in the asset register | Bursts per 100 km a year, 2022 to 2026 |
+| --- | --- |
+| Cast iron, laid 1968 to 1989 | 6.7 |
+| Ductile iron, laid 1990 to 2004 | 7.8 |
+| PVC, laid 2005 to 2016 | 10.4 |
 
-- **The direction** of a change reversed in the words
-- **The method** answers an easier question than the one asked
+> **It reruns exactly.** The question is which rows went in.
 
-> **Recap.** Recomputing and running a request twice are DS-206; here you review someone else's assistant-generated work.
+#### [day3#who-is-missing] The register lists survivors: mains replaced after two bursts left it
 
-#### [day3#sareea-summary] Sareea's summary reversed the direction of the change
+*Who left*
 
-*The case*
+1. **600 mains** in the ground, start of 2022
+2. **165 replaced** after a second burst, moved to a log
+3. **435 in the register** what the analysis read
 
-| Al-Nakheel, billed m3 per account per month | Before | After | Change |
+The rule that removed mains is the outcome being measured, so the mains that burst most are the ones missing.
+
+#### [day3#rebuild-cohort] Rebuild the cohort, and count each main only while it was in service
+
+*The fix*
+
+```python
+# file: labs/D3_3_selection_traps.ipynb
+reg = register.assign(km_years=register.length_km * 5)
+rep = replaced.assign(km_years=replaced.length_km
+                      * (replaced.replaced_year - 2021))
+full = pd.concat([reg, rep])
+g = full.groupby("material")
+rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()
+```
+
+> **The cohort.** Every main in service at the start of 2022 counts once. A replaced main counts only for its years in service.
+
+#### [day3#ranking-reverses] Counted with the mains that left, cast iron bursts most
+
+*The result*
+
+| Bursts per 100 km a year | Register only | Whole cohort | Share replaced |
 | --- | --- | --- | --- |
-| Sareea's summary | 21.4 | 19.6 | -8.2% |
-| Recomputed from reads.csv | 25.8 | 28.7 | +11.5% |
+| Cast iron | 6.7 | 24.8 | 32.0% |
+| Ductile iron | 7.8 | 16.0 | 19.4% |
+| PVC | 10.4 | 21.8 | 29.2% |
 
-> **And.** The notebook stops at cell s2 (no column "consumption"), and the "industry benchmark of 15%" has no source.
+> **The reversal.** Cast iron moves from the lowest burst rate to the highest. The register alone would have sent the renewal budget to PVC first.
 
-#### [day3#four-checks] All four checks fail, each with its evidence
+#### [day3#selection-family] Three ways the outcome chooses the rows you receive
 
-*Four checks*
+*The family*
 
-| Check | Result | Evidence |
-| --- | --- | --- |
-| Reruns as delivered | fail | KeyError: "consumption" is not a column |
-| Every number traced to output | fail | 21.4, 19.6 and -8.2% appear nowhere |
-| Outside numbers sourced | fail | The 15% benchmark has no source |
-| Method fits the question | fail | Bills measure what the meters register, not what people use |
+- **Survivorship.** Units removed by the outcome before the data were drawn: mains replaced after bursts
+- **Self-selection.** Units chose the group compared: households that joined a water-saving programme
+- **Selection on the outcome.** Only units with one result were measured: a survey of closed complaints only
 
-#### [day3#duty-to-verify] Verifying assistant output before use is a duty, not a courtesy
+> **One structure.** In all three, whether a row is in the data depends on the outcome, or on something that drives it.
 
-*The national guideline*
+#### [day3#questions-to-ask] Ask four questions of any received analysis before its numbers
 
-- Identify content generated with generative AI
-- Check it for factual accuracy, especially in official reports
-- Verify generated code before using or running it
+*The reviewer's questions*
 
-- **Source.** SDAIA's Generative AI Guidelines for Government, in its sections on reliability and on users' responsibilities.
+1. Which units were in the population at the start?
+2. Which left before the data were drawn, and when?
+3. Is leaving linked to the outcome?
+4. Do records of the leavers exist: a log, an archive, closed accounts?
 
-#### [day3#verification-note] A verification note says what may be used, what may not, and what next
+> **No records?** Say so in the note, bound the result, or withdraw the claim.
 
-*The deliverable*
+#### [day3#selection-note] The review note names the missing units, the reversal and the fix
 
-- **Status.** Not verified: do not use the summary
-- **May be used.** Billed m3 per account in Al-Nakheel rose from 25.8 to 28.7 (+11.5%) after the smart meters
-- **May not be used.** The 8.2% fall, the 15% benchmark, the roll-out advice
-- **Next.** Measure use another way (night flow at the district meter), against districts without smart meters
+*The note*
 
-#### [day3#hosted-models] A hosted model may analyse synthetic data; Ghadeer's real extracts stay inside
+- **Note M1 · critical.** Cell m2 reads the register only, so the mains replaced after two bursts are missing. Cast iron looks soundest at 6.7 bursts per 100 km a year; with the replaced mains it is 24.8, the highest, and the renewal order reverses. *Fix:* rebuild the cohort from the register and the replacement log, divide bursts by km-years, and rank the materials again with an interval for each.
 
-*In the lab*
-
-- The stretch sends the same prompt to a free hosted open-weight model, and you verify its answer the same way
-- Without a key, the lab returns Sareea's recorded answer and says so
-
-> **Classification.** Billing and contact extracts are Restricted: they do not go to a public assistant. The course data is synthetic, which is why it may.
-
-#### [day3#check-assistant] What do you do with this summary?
+#### [day3#check-selection] What do you ask first?
 
 *Checkpoint*
 
-**Question:** An assistant's notebook runs, and its summary's three numbers all appear in the output. The summary concludes that smart meters "cut leakage in Al-Nakheel by nine points".
+**Question:** A received analysis: of the smart meters installed three years ago and still in service, 98% read correctly, so the meters are reliable.
 
-- A. Withhold it: the numbers are right but the method measures billing, not leakage
-- B. Accept it: every number traces to the output
-- C. Accept it once a chart is added
-- D. Reject it because an assistant wrote it
+- A. How many meters from that batch were removed as faulty, and are they counted?
+- B. Is 98% far enough above the supplier's figure to be significant?
+- C. Did a second analyst check the reads?
+- D. Would a chart by district make the result clearer?
 
-#### [day3#lab-3-3] Verify the assistant's analysis
+#### [day3#lab-3-3] The mains that left the register
 
 Lab 3.3 · 25 min
 
-Rerun an assistant-generated analysis, find where it fails and write a verification note.
+Rerun a mains analysis that reads only the pipes still in service, rebuild the cohort with the replacement log, show the renewal order reverse, and write the review note.
 
-[D3_3_rerun_assistant_generated.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_3_rerun_assistant_generated.ipynb)
+[D3_3_selection_traps.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_3_selection_traps.ipynb)
 
-- [ ] Read the prompt and the summary the assistant gave (3 min)
-- [ ] Rerun the notebook (5 min)
-- [ ] Where it fails: four checks (9 min)
-- [ ] Write the verification note (6 min)
-- [ ] Label the assistant's part (2 min)
-- [ ] ✱ Stretch: Ask a free hosted model for the same analysis and verify its answer
+- [ ] Read the received analysis and its claim (3 min)
+- [ ] Rerun it on the register (4 min)
+- [ ] Rebuild the cohort with the replacement log (8 min)
+- [ ] Recompute the rates and compare the order (4 min)
+- [ ] Name the selection in four received claims (3 min)
+- [ ] Write the review note (3 min)
+- [ ] ✱ Stretch: An interval for each rate: does the new order survive the noise?
 
 ### Session 4: Review notes people act on
 
@@ -376,7 +401,7 @@ Rerun an assistant-generated analysis, find where it fails and write a verificat
 *One note, twice*
 
 - **Weak.** "The join looks off."
-- **Acted on.** **Problem:** cell c2 joins repairs on the district name; rows spelt "Al Wurud" are dropped. **Consequence:** about a third of Al-Wurud's repairs vanish from the count. **Fix:** join on a district code and assert the row count.
+- **Acted on.** **Problem:** cell c2 joins repairs on the district name; rows spelt "District-D2" are dropped. **Consequence:** about a third of District D2's repairs vanish from the count. **Fix:** join on a district code and assert the row count.
 
 #### [day3#note-parts] Three parts, each a full sentence
 
@@ -396,8 +421,11 @@ Rerun an assistant-generated analysis, find where it fails and write a verificat
 | --- | --- | --- |
 | 1 | Success measured as leaks found | Reverses the decision |
 | 2 | Before-after with no comparison | Adds about 1.8 points, past the rule |
-| 3 to 6 | The unsourced 15%; estimates as actual reads; the join; no interval | A wrong or unverifiable number |
+| 3 | Mains register read without the replaced mains | Reverses the renewal order |
+| 4 to 6 | The unsourced norm of 15; the join; no interval | A wrong or unverifiable number |
 | 7, 8 | Chart axis; the spelling in the export | Cosmetic, or a cause handled elsewhere |
+
+> **Critical first.** Each of the first three notes changes what the director should decide. The cosmetic notes still go in, last.
 
 #### [day3#verdict-first] A review opens with its verdict on the decision
 
@@ -409,18 +437,18 @@ Rerun an assistant-generated analysis, find where it fails and write a verificat
 
 *After the review*
 
-- Sareea's request asked a causal question and got a description of bills
-- The right answer is a causal analysis against districts without smart meters, on a measure of use
+- The logger request needs a causal analysis against the other districts, not a count of leaks found
+- The mains request needs a description of the whole cohort, not a model: a rate per km-year answers it
 - Sometimes the right recommendation is **no analysis yet**: the data cannot reach the question by the date
 
 - **In the capstone defence.** You recommend the kind of analysis, and defend it when the sponsor changes a constraint.
 
-#### [day3#capstone-brief] Hima Municipality's permits backlog doubled: frame it, plan it, review an analysis of it
+#### [day3#capstone-brief] A municipality's permits backlog doubled: frame it, plan it, review an analysis of it
 
 *Capstone kickoff*
 
-- **Sponsor:** Fahda Al-Bishr, director of permits: "Should we hire six more plan reviewers?"
-- **Data:** 3,600 synthetic applications, an inventory, and an assistant-drafted analysis to review
+- **Sponsor:** the director of permits: "Should we hire six more plan reviewers?"
+- **Data:** 3,600 synthetic applications, an inventory, and a colleague's analysis to review
 - **Hand in:** a framing card, a two-page plan, ranked review notes, in a public repository
 
 **8 + 10** minutes: the talk, during which the sponsor changes a constraint, then the defence
@@ -429,12 +457,12 @@ Rerun an assistant-generated analysis, find where it fails and write a verificat
 
 *Checkpoint*
 
-**Question:** Four notes on the same flaw in Sareea's analysis, which treats estimated bills as actual reads.
+**Question:** Four notes on the same flaw in the mains analysis, which reads only the mains still in service.
 
-- A. "What about estimated reads?"
-- B. "Use actual reads only."
-- C. "You have overstated the change."
-- D. "Cell s2 averages estimated bills as reads, so the change mixes billing timing with metering; recompute on actual reads and report the estimated share."
+- A. "What about the mains that were replaced?"
+- B. "Add the replacement log."
+- C. "You have made cast iron look too good."
+- D. "Cell m2 reads the register only, so replaced mains are missing and the renewal order reverses; rebuild the cohort with the replacement log."
 
 #### [day3#lab-3-4] Notes that get acted on
 
@@ -457,9 +485,9 @@ Rewrite review notes so each states the problem, its consequence and a fix, rank
 
 - **Rerun, then read.** Run the analysis, reconcile every sentence with its output, then score five areas.
 - **Rank by consequence.** A flaw that flips the decision goes first, whatever order you found it in.
-- **Verify, label, then use.** Assistant output passes four checks and carries its label before anyone acts on it.
+- **Ask who left.** Before the numbers, ask which units left the data and whether the outcome made them leave.
 
-#### [day3#next] Capstone day: Hima Municipality's permits backlog
+#### [day3#next] Capstone day: the municipality's permits backlog
 
 *Next*
 

@@ -1,0 +1,18 @@
+[
+ {
+  "id": "S1",
+  "claim": "Customers surveyed after their complaint was closed rate the service 4.6 out of 5, so service is good."
+ },
+ {
+  "id": "S2",
+  "claim": "Households that joined the voluntary water-saving programme used 14% less water than the others, so the programme saves 14%."
+ },
+ {
+  "id": "S3",
+  "claim": "Of the accounts still on the instalment plan after a year, 96% pay on time, so the plan makes customers reliable payers."
+ },
+ {
+  "id": "S4",
+  "claim": "All 2,400 accounts, closed ones included, were compared on billed volume before and after the tariff change."
+ }
+]

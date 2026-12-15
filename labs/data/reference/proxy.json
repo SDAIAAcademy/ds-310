@@ -1,0 +1,28 @@
+{
+ "repeat30_pct": {
+  "before": {
+   "marked": 12.1,
+   "not_marked": 78.2
+  },
+  "after": {
+   "marked": 25.6,
+   "not_marked": 78.8
+  }
+ },
+ "marked_pct": {
+  "before": 73.5,
+  "after": 86.1
+ },
+ "settled_pct": {
+  "before": 70.4,
+  "after": 67.0
+ },
+ "scored_contacts": {
+  "before": 3903,
+  "after": 3752
+ },
+ "repair_corr": {
+  "before": 0.67,
+  "after": 0.27
+ }
+}

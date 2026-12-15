@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.1.0"
+version: "2027.2.0"
 deck: "day1"
 day: 1
 language: "en"
@@ -32,13 +32,12 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - **Session 3 · Interviewing a stakeholder**: Find the constraints, the acceptable evidence and the people affected before any analysis
 - **Session 4 · Feasibility and scope**: Test a question against the data, their classification, the time to get them and the deadline
 
-#### [day1#ghadeer-case] Ghadeer Water Company has six districts and many vague requests
+#### [day1#utility-case] The case organisation: a fictional water utility with six districts and many vague requests
 
 *The case for three days*
 
 - **2,400 accounts**, 24 months of bills, district bulk meters, leak repairs and a contact-centre log
 - Managers ask about **water loss**, estimated bills, repeat complaints, loggers and smart meters
-- Every number has a story of how it was made: **meters, billing cycles, repair jobs**
 - All data is synthetic, from a fixed seed
 
 - **The sponsor.** Director of non-revenue water and customer operations
@@ -51,8 +50,7 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 
 - **Colab:** open `00_setup_check` from the course page; it clones the repository
 - **Laptop:** from `labs/`, run `uv sync`, then `uv run jupyter lab`
-- Nothing downloads a model; everything runs on a laptop processor
-- A free hosted model key is optional: without it, tutor and assistant cells use a stand-in and say so
+- A free hosted model key is optional: without it, tutor cells use a stand-in and say so
 
 ```text
 # file: 00_setup_check
@@ -76,11 +74,11 @@ setup complete
 
 *The request*
 
-**Metering engineer, request R4:** The acoustic-logger pilot in Al-Wurud found lots of leaks. Should we buy loggers for more districts?
+**Metering engineer, request R4:** The acoustic-logger pilot in District D2 found lots of leaks. Should we buy loggers for more districts?
 
 **Analyst, first reflex (weak example):** I will count the leaks the loggers found and compare districts.
 
-**Analyst, framed (good example):** Should Ghadeer buy loggers for Al-Rawdah and Al-Hamra next year? Buy if detection cut non-revenue water by at least 3 points in Al-Wurud, relative to the other districts.
+**Analyst, framed (good example):** Should the utility buy loggers for District D1 and District D4 next year? Buy if detection cut non-revenue water by at least 3 points in District D2, relative to the other districts.
 
 #### [day1#five-requests] Five requests, five missing decisions
 
@@ -88,7 +86,7 @@ setup complete
 
 | Request | From | What is missing |
 | --- | --- | --- |
-| R1 "Water loss in Al-Rawdah is out of control" | Director | The choice the board faces |
+| R1 "Water loss in District D1 is out of control" | Director | The choice the board faces |
 | R2 "Look into the estimated bills" | Billing manager | A threshold for acting |
 | R3 "Find out what is going on" with repeats | Service manager | Everything but the topic |
 | R4 "Should we buy loggers for more districts?" | Metering engineer | The outcome: water, not leaks found |
@@ -102,7 +100,7 @@ setup complete
 - **The decision.** A question that ends in a choice: "Should ...?", "Which ...?"
 - **Options.** At least two, and "do nothing" among them: every option is judged against it
 
-> **Recap.** DS-308 Day 1 frames a decision for a memo; DS-204 Day 1 frames a prediction for a decision. Here the frame goes further: an estimand and a rule.
+> **Recap.** DS-308 frames a decision for a briefing; AE-201 frames a prediction as a decision. Here the frame adds an estimand and a rule.
 
 #### [day1#estimand-parts] An estimand states exactly which number answers the question
 
@@ -112,7 +110,7 @@ setup complete
 | --- | --- | --- |
 | **Population** | Which units, which period? | District-months of six districts, months 1 to 24 |
 | **Variable** | What is measured on each unit? | Non-revenue water, % of system input |
-| **Contrast** | With what, against what? | Al-Wurud with detection against five districts without |
+| **Contrast** | With what, against what? | District D2 with detection against five districts without |
 | **Intercurrent events** | What happens on the way that changes the meaning? | The bulk meter was recalibrated in month 13 |
 | **Summary** | Which one number? | Difference in differences, in points |
 
@@ -122,12 +120,12 @@ setup complete
 
 | Item | Value |
 | --- | --- |
-| Al-Rawdah | 39.3% |
-| Al-Wurud | 28.0% |
-| Al-Hamra | 27.7% |
-| Al-Shifa | 26.9% |
-| Al-Salam | 22.3% |
-| Al-Nakheel | 16.5% |
+| District D1 | 39.3% |
+| District D2 | 28.0% |
+| District D4 | 27.7% |
+| District D6 | 26.9% |
+| District D5 | 22.3% |
+| District D3 | 16.5% |
 
 - Non-revenue water, months 13 to 24, from Lab 1.1
 - Active detection **finds more leaks by design**: a rise in leaks found says the crews searched
@@ -140,9 +138,9 @@ setup complete
 - **Not a rule.** "Buy loggers if detection works well."
   "Act if many bills are estimated."
 - **A rule.** "Buy for a district if detection cut non-revenue water by at least 3 points and the district is above 25%."
-  "Book second visits if more than 10% of Al-Hamra bills are estimated."
+  "Book second visits if more than 10% of District D4 bills are estimated."
 
-> **Why write it now.** A threshold set after the result is seen bends to the result. Al-Hamra's share is 16.4% (Lab 1.1): the rule was set before anyone looked.
+> **Why now.** A threshold set after the result bends to the result.
 
 #### [day1#affected-and-personal-data] Every card says who is affected and whether personal data are needed at all
 
@@ -150,9 +148,8 @@ setup complete
 
 - **Affected:** customers facing interruptions, readers, crews, the budget that funds something else
 - **Personal data:** a district total answers R4; names, mobiles and national IDs do not help
-- Decide it on the card, before the data request is written
 
-- **The rule behind it.** The Personal Data Protection Law limits collected personal data to the minimum the purpose needs; its implementing regulation asks for a map linking each item to a purpose.
+- **The rule behind it.** The Personal Data Protection Law limits personal data to the minimum the purpose needs.
 
 #### [day1#peer-test] A card is done when a peer can plan from it without asking you
 
@@ -173,7 +170,7 @@ U.card_gaps({"decision": "Look into the estimated bills",
 
 *Checkpoint*
 
-**Question:** The billing manager's card reads: "Measure how accurate Al-Hamra's bills were in 2026, using all billing data, and report the results to management." What should be added first?
+**Question:** The billing manager's card reads: "Measure how accurate District D4's bills were in 2026, using all billing data, and report the results to management." What should be added first?
 
 - A. A longer period, so the estimate is more precise
 - B. The decision it informs and the number at which that decision changes
@@ -258,7 +255,6 @@ Reframe two vague requests as decision questions with an estimand (AI-off): two 
 - **C6 reframed.** "Which contact reasons are followed by a repeat contact within seven days most often, so we fix the top two first?"
 
 - Say what data would make it answerable, and what decision it would serve
-- Do not produce a chart that pretends to answer the original
 
 #### [day1#constraint-changes] When a constraint changes, the recommendation changes with it
 
@@ -279,13 +275,12 @@ Reframe two vague requests as decision questions with an estimand (AI-off): two 
 
 - The model is a cycle of **six phases**: useful as a checklist of stages
 - It assumes a model will be built: no place for "description is enough" or "no analysis"
-- It says little about stakeholders, estimands or when to stop
 
 #### [day1#check-question-type] What does this request need?
 
 *Checkpoint*
 
-**Question:** In month 13 Ghadeer moved meter reading in all six districts to a new contractor. The billing manager asks: "Did the new contractor cut the number of estimated bills?" The decision is whether to renew the contract.
+**Question:** In month 13 the utility moved meter reading in all six districts to a new contractor. The billing manager asks: "Did the new contractor cut the number of estimated bills?" The decision is whether to renew the contract.
 
 - A. A description of estimated bills by month
 - B. An experiment that randomises districts
@@ -325,8 +320,6 @@ Classify eight requests as descriptive, predictive, causal or unanswerable, name
 - **Use.** Team leaders; the outsourced call-centre supplier
 - **Affected.** Customers who call again; agents whose bonus rides on a target; older customers with estimated bills
 
-> **What goes wrong.** Only the decider is interviewed, and the affected groups appear for the first time in a complaint.
-
 #### [day1#open-questions] Open questions find constraints; closed and leading ones find agreement
 
 *How you ask*
@@ -343,9 +336,9 @@ Classify eight requests as descriptive, predictive, causal or unanswerable, name
 
 *What to ask*
 
-1. **The decision and its date**: what will you do differently, and by when?
+1. **The decision and its date**: what changes, and by when?
 2. **How the number is counted**: how do you know it is a repeat, a leak, an estimate?
-3. **Acceptable evidence**: what would convince you, and what would you not trust?
+3. **Acceptable evidence**: what would convince you?
 4. **Incentives**: which targets do people work under?
 5. **What changed**: what moved in the last year?
 6. **Rules on data**: what may be used, by whom, where?
@@ -369,15 +362,14 @@ Classify eight requests as descriptive, predictive, causal or unanswerable, name
 - **Heard.** "We shortened the call script in month 13. Handling time fell a lot."
 - **Assumed.** That repeat contacts rose after month 13. Not yet checked in the data.
 
-> **Why it matters.** An assumption written as a fact becomes a finding by Day 3, and nobody remembers it was a guess.
+> **Why it matters.** An assumption written as a fact becomes a finding by Day 3.
 
 #### [day1#acceptable-evidence] Agree the evidence before you produce it
 
 *Before the analysis*
 
 - The service manager trusts **repeat contacts within seven days**
-- She does not trust the **satisfaction survey**: few people answer it
-- An analysis built on the survey would be ignored, however good
+- The manager does not trust the **satisfaction survey**: few people answer it
 
 - **On the framing card.** The variable of the estimand is the evidence the decision maker accepts; if it is not, say why in the card.
 
@@ -432,7 +424,7 @@ Interview a role-played operations manager and record constraints and acceptable
 2. **Analysis** 4 business days for this team
 3. **Decision** the board meets in 10 business days
 
-> **What goes wrong.** The data request goes out after the plan is written, and the answer arrives after the decision.
+> **What goes wrong:** the data request goes out after the plan.
 
 #### [day1#inventory-days] The burst question wants five datasets; two arrive in time
 
@@ -440,11 +432,11 @@ Interview a role-played operations manager and record constraints and acceptable
 
 | Dataset | Held by | Class | Ready (business days) |
 | --- | --- | --- | --- |
-| Leak-repair work orders | Ghadeer | Restricted | 1 |
+| Leak-repair work orders | The utility | Restricted | 1 |
 | Daily temperature | Open data | Public | 0 |
-| Billing reads | Ghadeer | Restricted | 2 |
-| Pipe network | Ghadeer | Secret | 8 |
-| Road-works permits | Regional Roads Office | Restricted | 15 |
+| Billing reads | The utility | Restricted | 2 |
+| Pipe network | The utility | Secret | 8 |
+| Road-works permits | Regional roads office | Restricted | 15 |
 
 #### [day1#sharing-timeframe] A sharing request can take three weeks, by policy
 
@@ -453,19 +445,17 @@ Interview a role-played operations manager and record constraints and acceptable
 **10 + 5** business days: assess the request, then share once approved
 
 - The NDMO Data Sharing Policy gives the sharing entity up to 10 business days to assess and 5 to share after approval
-- It can extend the time for an extraordinary effort
-- The request must also respect data minimisation
 
 #### [day1#classification-levels] The classification of a dataset sets where and how fast you can use it
 
-*Classification*
+*Classification · recall FN-106*
 
 - **Top Secret.** Not in an analysis plan with a two-week deadline
 - **Secret.** Pipe network: a security approval, 8 days
-- **Restricted.** Billing, repairs, contacts: inside Ghadeer's environment
+- **Restricted.** Billing, repairs, contacts: inside the utility's environment
 - **Public.** Open temperature data: no request
 
-> **Hosted assistants.** A Restricted extract does not go to a public assistant; Day 3 reviews an assistant's work on synthetic data only.
+> **Hosted assistants.** A Restricted extract does not go to a public assistant.
 
 #### [day1#minimise-request] Ask for what the purpose needs, not what happens to be ready
 
@@ -474,16 +464,14 @@ Interview a role-played operations manager and record constraints and acceptable
 - **Tempting.** "Billing reads are ready in two days: take them, we might link bursts to customers later."
 - **Minimised.** "The burst question needs repairs and temperature. Billing brings names, mobiles and national IDs it does not need."
 
-> **On the card.** Every dataset kept has a reason tied to the question; every personal field dropped has one too.
+> **On the card:** a reason for every dataset kept.
 
 #### [day1#cut-scope] Cut the question until it fits, and say what the cut leaves out
 
 *Cutting scope*
 
-1. **Asked (causal)** Do road works explain the bursts in Al-Rawdah, and should renewal go to its oldest mains?
-2. **Scoped (descriptive)** Have bursts in Al-Rawdah become more frequent over 24 months, and do they follow summer temperatures, enough to justify a renewal study?
-
-Lab 1.4 run: 4.7 repairs a month in year 1, 4.9 in year 2; 4.8 in summer and 4.8 otherwise.
+1. **Asked (causal)** Do road works explain the bursts in District D1, and should renewal go to its oldest mains?
+2. **Scoped (descriptive)** Have bursts in District D1 become more frequent over 24 months, and do they follow summer temperatures, enough to justify a renewal study?
 
 #### [day1#phase-two] A scoped card says what is left unanswered and requests it now
 
@@ -525,7 +513,7 @@ Check one question against the data inventory and the deadline and cut its scope
 
 *Day 1 · wrap-up*
 
-- **Decision first.** A framing card names a choice, an estimand with five parts and the number at which the choice changes.
+- **Decision first.** A card names a choice, a five-part estimand and the number that changes it.
 - **Type before method.** Descriptive, predictive, causal or unanswerable; and "no analysis" is a valid recommendation.
 - **Feasible by the date.** Count back from the decision; minimise personal data; say what the cut leaves out.
 

@@ -10,13 +10,13 @@
    "area": "data_handling",
    "severity": "major",
    "cell": "c2",
-   "what": "Repairs are joined on the district name, and 'Al Wurud' rows are dropped"
+   "what": "Repairs are joined on the district name, and 'District-D2' rows are dropped"
   },
   "F3": {
    "area": "method",
    "severity": "critical",
    "cell": "c3",
-   "what": "Before-after in Al-Wurud only, months 10 to 12 against 13 to 15, no comparison districts"
+   "what": "Before-after in District D2 only, months 10 to 12 against 13 to 15, no comparison districts"
   },
   "F4": {
    "area": "inference",

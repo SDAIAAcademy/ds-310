@@ -1,10 +1,10 @@
 {
   "v": 1,
-  "engine": "1.0.3",
+  "engine": "1.0.4",
   "build": {
-    "at": "2026-12-14T18:28:21Z",
-    "version": "2027.1.0",
-    "commit": "b5a868c"
+    "at": "2026-12-15T09:22:19Z",
+    "version": "2027.2.0",
+    "commit": "a57e21d"
   },
   "lang": "en",
   "dir": "ltr",
@@ -29,12 +29,12 @@
     },
     {
       "deck": "day1",
-      "id": "ghadeer-case",
+      "id": "utility-case",
       "n": 3,
       "session": 0,
-      "title": "Ghadeer Water Company has six districts and many vague requests",
-      "text": "The case for three days Ghadeer Water Company has six districts and many vague requests 2,400 accounts , 24 months of bills, district bulk meters, leak repairs and a contact-centre log Managers ask about water loss, estimated bills, repeat complaints, loggers and smart meters Every number has a story of how it was made: meters, billing cycles, repair jobs All data is synthetic, from a fixed seed The sponsor Director of non-revenue water and customer operations Two stakeholders Customer service manager and metering engineer, role-played in Labs 1.3 and 2.1 You Senior analyst who frames, plans and reviews",
-      "href": "../slides/day1.html#ghadeer-case"
+      "title": "The case organisation: a fictional water utility with six districts and many vague requests",
+      "text": "The case for three days The case organisation: a fictional water utility with six districts and many vague requests 2,400 accounts , 24 months of bills, district bulk meters, leak repairs and a contact-centre log Managers ask about water loss, estimated bills, repeat complaints, loggers and smart meters All data is synthetic, from a fixed seed The sponsor Director of non-revenue water and customer operations Two stakeholders Customer service manager and metering engineer, role-played in Labs 1.3 and 2.1 You Senior analyst who frames, plans and reviews",
+      "href": "../slides/day1.html#utility-case"
     },
     {
       "deck": "day1",
@@ -42,7 +42,7 @@
       "n": 4,
       "session": 0,
       "title": "One notebook proves your setup",
-      "text": "Before the first lab One notebook proves your setup Colab: open 00_setup_check from the course page; it clones the repository Laptop: from labs/, run uv sync, then uv run jupyter lab Nothing downloads a model; everything runs on a laptop processor A free hosted model key is optional: without it, tutor and assistant cells use a stand-in and say so missing libraries: none reads.csv: 57,600 bills, 2,400 accounts, 6 districts hosted model: none; labs use stand-ins setup complete",
+      "text": "Before the first lab One notebook proves your setup Colab: open 00_setup_check from the course page; it clones the repository Laptop: from labs/, run uv sync, then uv run jupyter lab A free hosted model key is optional: without it, tutor cells use a stand-in and say so missing libraries: none reads.csv: 57,600 bills, 2,400 accounts, 6 districts hosted model: none; labs use stand-ins setup complete",
       "href": "../slides/day1.html#setup-check"
     },
     {
@@ -60,7 +60,7 @@
       "n": 6,
       "session": 1,
       "title": "A request names a worry; a question names a decision",
-      "text": "The request A request names a worry; a question names a decision Metering engineer, request R4The acoustic-logger pilot in Al-Wurud found lots of leaks. Should we buy loggers for more districts? Analyst, first reflexI will count the leaks the loggers found and compare districts. Analyst, framedShould Ghadeer buy loggers for Al-Rawdah and Al-Hamra next year? Buy if detection cut non-revenue water by at least 3 points in Al-Wurud, relative to the other districts.",
+      "text": "The request A request names a worry; a question names a decision Metering engineer, request R4The acoustic-logger pilot in District D2 found lots of leaks. Should we buy loggers for more districts? Analyst, first reflexI will count the leaks the loggers found and compare districts. Analyst, framedShould the utility buy loggers for District D1 and District D4 next year? Buy if detection cut non-revenue water by at least 3 points in District D2, relative to the other districts.",
       "href": "../slides/day1.html#worry-not-question"
     },
     {
@@ -69,7 +69,7 @@
       "n": 7,
       "session": 1,
       "title": "Five requests, five missing decisions",
-      "text": "The given Five requests, five missing decisions Request From What is missing R1 \"Water loss in Al-Rawdah is out of control\" Director The choice the board faces R2 \"Look into the estimated bills\" Billing manager A threshold for acting R3 \"Find out what is going on\" with repeats Service manager Everything but the topic R4 \"Should we buy loggers for more districts?\" Metering engineer The outcome: water, not leaks found R5 \"Do the smart meters work?\" Director Work at what: saving water or measuring it?",
+      "text": "The given Five requests, five missing decisions Request From What is missing R1 \"Water loss in District D1 is out of control\" Director The choice the board faces R2 \"Look into the estimated bills\" Billing manager A threshold for acting R3 \"Find out what is going on\" with repeats Service manager Everything but the topic R4 \"Should we buy loggers for more districts?\" Metering engineer The outcome: water, not leaks found R5 \"Do the smart meters work?\" Director Work at what: saving water or measuring it?",
       "href": "../slides/day1.html#five-requests"
     },
     {
@@ -78,7 +78,7 @@
       "n": 8,
       "session": 1,
       "title": "The decision comes first: who chooses, between what",
-      "text": "Before the data The decision comes first: who chooses, between what Decision maker A person with the authority and the budget: the director, with the capital committee The decision A question that ends in a choice: \"Should ...?\", \"Which ...?\" Options At least two, and \"do nothing\" among them: every option is judged against it Recap. DS-308 Day 1 frames a decision for a memo; DS-204 Day 1 frames a prediction for a decision. Here the frame goes further: an estimand and a rule.",
+      "text": "Before the data The decision comes first: who chooses, between what Decision maker A person with the authority and the budget: the director, with the capital committee The decision A question that ends in a choice: \"Should ...?\", \"Which ...?\" Options At least two, and \"do nothing\" among them: every option is judged against it Recap. DS-308 frames a decision for a briefing; AE-201 frames a prediction as a decision. Here the frame adds an estimand and a rule.",
       "href": "../slides/day1.html#decision-first"
     },
     {
@@ -87,7 +87,7 @@
       "n": 9,
       "session": 1,
       "title": "An estimand states exactly which number answers the question",
-      "text": "The estimand An estimand states exactly which number answers the question Part Question it answers R4, framed Population Which units, which period? District-months of six districts, months 1 to 24 Variable What is measured on each unit? Non-revenue water, % of system input Contrast With what, against what? Al-Wurud with detection against five districts without Intercurrent events What happens on the way that changes the meaning? The bulk meter was recalibrated in month 13 Summary Which one number? Difference in differences, in points",
+      "text": "The estimand An estimand states exactly which number answers the question Part Question it answers R4, framed Population Which units, which period? District-months of six districts, months 1 to 24 Variable What is measured on each unit? Non-revenue water, % of system input Contrast With what, against what? District D2 with detection against five districts without Intercurrent events What happens on the way that changes the meaning? The bulk meter was recalibrated in month 13 Summary Which one number? Difference in differences, in points",
       "href": "../slides/day1.html#estimand-parts"
     },
     {
@@ -96,7 +96,7 @@
       "n": 10,
       "session": 1,
       "title": "Leaks found is an activity; water lost is the outcome",
-      "text": "The variable Leaks found is an activity; water lost is the outcome Al-Rawdah 39.3% Al-Wurud 28.0% Al-Hamra 27.7% Al-Shifa 26.9% Al-Salam 22.3% Al-Nakheel 16.5% Non-revenue water, months 13 to 24, from Lab 1.1 Active detection finds more leaks by design: a rise in leaks found says the crews searched The company pays for water lost, so the variable is non-revenue water",
+      "text": "The variable Leaks found is an activity; water lost is the outcome District D1 39.3% District D2 28.0% District D4 27.7% District D6 26.9% District D5 22.3% District D3 16.5% Non-revenue water, months 13 to 24, from Lab 1.1 Active detection finds more leaks by design: a rise in leaks found says the crews searched The company pays for water lost, so the variable is non-revenue water",
       "href": "../slides/day1.html#leaks-found-trap"
     },
     {
@@ -105,7 +105,7 @@
       "n": 11,
       "session": 1,
       "title": "A decision rule names the number at which the choice changes",
-      "text": "The rule A decision rule names the number at which the choice changes Not a rule \"Buy loggers if detection works well.\" \"Act if many bills are estimated.\" A rule \"Buy for a district if detection cut non-revenue water by at least 3 points and the district is above 25%.\" \"Book second visits if more than 10% of Al-Hamra bills are estimated.\" Why write it now. A threshold set after the result is seen bends to the result. Al-Hamra's share is 16.4% (Lab 1.1): the rule was set before anyone looked.",
+      "text": "The rule A decision rule names the number at which the choice changes Not a rule \"Buy loggers if detection works well.\" \"Act if many bills are estimated.\" A rule \"Buy for a district if detection cut non-revenue water by at least 3 points and the district is above 25%.\" \"Book second visits if more than 10% of District D4 bills are estimated.\" Why now. A threshold set after the result bends to the result.",
       "href": "../slides/day1.html#decision-rule"
     },
     {
@@ -114,7 +114,7 @@
       "n": 12,
       "session": 1,
       "title": "Every card says who is affected and whether personal data are needed at all",
-      "text": "Responsible framing Every card says who is affected and whether personal data are needed at all Affected: customers facing interruptions, readers, crews, the budget that funds something else Personal data: a district total answers R4; names, mobiles and national IDs do not help Decide it on the card, before the data request is written The rule behind it The Personal Data Protection Law limits collected personal data to the minimum the purpose needs; its implementing regulation asks for a map linking each item to a purpose.",
+      "text": "Responsible framing Every card says who is affected and whether personal data are needed at all Affected: customers facing interruptions, readers, crews, the budget that funds something else Personal data: a district total answers R4; names, mobiles and national IDs do not help The rule behind it The Personal Data Protection Law limits personal data to the minimum the purpose needs.",
       "href": "../slides/day1.html#affected-and-personal-data"
     },
     {
@@ -132,7 +132,7 @@
       "n": 14,
       "session": 1,
       "title": "Which gap matters most in this card?",
-      "text": "Checkpoint Which gap matters most in this card? The billing manager's card reads: \"Measure how accurate Al-Hamra's bills were in 2026, using all billing data, and report the results to management.\" What should be added first? A longer period, so the estimate is more precise The decision it informs and the number at which that decision changes A chart template for the management report A model of which bills will be inaccurate next year",
+      "text": "Checkpoint Which gap matters most in this card? The billing manager's card reads: \"Measure how accurate District D4's bills were in 2026, using all billing data, and report the results to management.\" What should be added first? A longer period, so the estimate is more precise The decision it informs and the number at which that decision changes A chart template for the management report A model of which bills will be inaccurate next year",
       "href": "../slides/day1.html#check-framing"
     },
     {
@@ -195,7 +195,7 @@
       "n": 21,
       "session": 2,
       "title": "\"Unanswerable\" is an answer, if it comes with a better question",
-      "text": "The fourth label \"Unanswerable\" is an answer, if it comes with a better question C6 as asked \"Why do customers distrust us?\" No decision, and no data on trust. C6 reframed \"Which contact reasons are followed by a repeat contact within seven days most often, so we fix the top two first?\" Say what data would make it answerable, and what decision it would serve Do not produce a chart that pretends to answer the original",
+      "text": "The fourth label \"Unanswerable\" is an answer, if it comes with a better question C6 as asked \"Why do customers distrust us?\" No decision, and no data on trust. C6 reframed \"Which contact reasons are followed by a repeat contact within seven days most often, so we fix the top two first?\" Say what data would make it answerable, and what decision it would serve",
       "href": "../slides/day1.html#unanswerable"
     },
     {
@@ -213,7 +213,7 @@
       "n": 23,
       "session": 2,
       "title": "CRISP-DM starts with the business; it does not frame the question for you",
-      "text": "Process models CRISP-DM starts with the business; it does not frame the question for you Business understanding the only phase about the decision ↓ Data understanding, preparation, modeling, evaluation, deployment five phases about the data and the model The model is a cycle of six phases: useful as a checklist of stages It assumes a model will be built: no place for \"description is enough\" or \"no analysis\" It says little about stakeholders, estimands or when to stop",
+      "text": "Process models CRISP-DM starts with the business; it does not frame the question for you Business understanding the only phase about the decision ↓ Data understanding, preparation, modeling, evaluation, deployment five phases about the data and the model The model is a cycle of six phases: useful as a checklist of stages It assumes a model will be built: no place for \"description is enough\" or \"no analysis\"",
       "href": "../slides/day1.html#process-models"
     },
     {
@@ -222,7 +222,7 @@
       "n": 24,
       "session": 2,
       "title": "What does this request need?",
-      "text": "Checkpoint What does this request need? In month 13 Ghadeer moved meter reading in all six districts to a new contractor. The billing manager asks: \"Did the new contractor cut the number of estimated bills?\" The decision is whether to renew the contract. A description of estimated bills by month An experiment that randomises districts A causal analysis of existing data, stating its weaknesses A predictive model of estimated bills",
+      "text": "Checkpoint What does this request need? In month 13 the utility moved meter reading in all six districts to a new contractor. The billing manager asks: \"Did the new contractor cut the number of estimated bills?\" The decision is whether to renew the contract. A description of estimated bills by month An experiment that randomises districts A causal analysis of existing data, stating its weaknesses A predictive model of estimated bills",
       "href": "../slides/day1.html#check-question-type"
     },
     {
@@ -249,7 +249,7 @@
       "n": 27,
       "session": 3,
       "title": "Map who decides, who uses the answer and who is affected",
-      "text": "Who to talk to Map who decides, who uses the answer and who is affected Decide The service manager, with the director for the call-centre contract Use Team leaders; the outsourced call-centre supplier Affected Customers who call again; agents whose bonus rides on a target; older customers with estimated bills What goes wrong. Only the decider is interviewed, and the affected groups appear for the first time in a complaint.",
+      "text": "Who to talk to Map who decides, who uses the answer and who is affected Decide The service manager, with the director for the call-centre contract Use Team leaders; the outsourced call-centre supplier Affected Customers who call again; agents whose bonus rides on a target; older customers with estimated bills",
       "href": "../slides/day1.html#three-groups"
     },
     {
@@ -267,7 +267,7 @@
       "n": 29,
       "session": 3,
       "title": "Six topics cover most of what a stakeholder knows and you do not",
-      "text": "What to ask Six topics cover most of what a stakeholder knows and you do not The decision and its date : what will you do differently, and by when? How the number is counted : how do you know it is a repeat, a leak, an estimate? Acceptable evidence : what would convince you, and what would you not trust? Incentives : which targets do people work under? What changed : what moved in the last year? Rules on data : what may be used, by whom, where?",
+      "text": "What to ask Six topics cover most of what a stakeholder knows and you do not The decision and its date : what changes, and by when? How the number is counted : how do you know it is a repeat, a leak, an estimate? Acceptable evidence : what would convince you? Incentives : which targets do people work under? What changed : what moved in the last year? Rules on data : what may be used, by whom, where?",
       "href": "../slides/day1.html#six-topics"
     },
     {
@@ -285,7 +285,7 @@
       "n": 31,
       "session": 3,
       "title": "Write what you heard apart from what you assumed",
-      "text": "The record Write what you heard apart from what you assumed Heard \"We shortened the call script in month 13. Handling time fell a lot.\" Assumed That repeat contacts rose after month 13. Not yet checked in the data. Why it matters. An assumption written as a fact becomes a finding by Day 3, and nobody remembers it was a guess.",
+      "text": "The record Write what you heard apart from what you assumed Heard \"We shortened the call script in month 13. Handling time fell a lot.\" Assumed That repeat contacts rose after month 13. Not yet checked in the data. Why it matters. An assumption written as a fact becomes a finding by Day 3.",
       "href": "../slides/day1.html#heard-assumed"
     },
     {
@@ -294,7 +294,7 @@
       "n": 32,
       "session": 3,
       "title": "Agree the evidence before you produce it",
-      "text": "Before the analysis Agree the evidence before you produce it The service manager trusts repeat contacts within seven days She does not trust the satisfaction survey: few people answer it An analysis built on the survey would be ignored, however good On the framing card The variable of the estimand is the evidence the decision maker accepts; if it is not, say why in the card.",
+      "text": "Before the analysis Agree the evidence before you produce it The service manager trusts repeat contacts within seven days The manager does not trust the satisfaction survey: few people answer it On the framing card The variable of the estimand is the evidence the decision maker accepts; if it is not, say why in the card.",
       "href": "../slides/day1.html#acceptable-evidence"
     },
     {
@@ -339,7 +339,7 @@
       "n": 37,
       "session": 4,
       "title": "Three clocks decide whether a question is answerable in time",
-      "text": "Feasibility Three clocks decide whether a question is answerable in time Data ready access, approval or a sharing request → Analysis 4 business days for this team → Decision the board meets in 10 business days What goes wrong. The data request goes out after the plan is written, and the answer arrives after the decision.",
+      "text": "Feasibility Three clocks decide whether a question is answerable in time Data ready access, approval or a sharing request → Analysis 4 business days for this team → Decision the board meets in 10 business days What goes wrong: the data request goes out after the plan.",
       "href": "../slides/day1.html#three-clocks"
     },
     {
@@ -348,7 +348,7 @@
       "n": 38,
       "session": 4,
       "title": "The burst question wants five datasets; two arrive in time",
-      "text": "The given The burst question wants five datasets; two arrive in time Dataset Held by Class Ready (business days) Leak-repair work orders Ghadeer Restricted 1 Daily temperature Open data Public 0 Billing reads Ghadeer Restricted 2 Pipe network Ghadeer Secret 8 Road-works permits Regional Roads Office Restricted 15",
+      "text": "The given The burst question wants five datasets; two arrive in time Dataset Held by Class Ready (business days) Leak-repair work orders The utility Restricted 1 Daily temperature Open data Public 0 Billing reads The utility Restricted 2 Pipe network The utility Secret 8 Road-works permits Regional roads office Restricted 15",
       "href": "../slides/day1.html#inventory-days"
     },
     {
@@ -357,7 +357,7 @@
       "n": 39,
       "session": 4,
       "title": "A sharing request can take three weeks, by policy",
-      "text": "Data held by another entity A sharing request can take three weeks, by policy 10 + 5 business days: assess the request, then share once approved The NDMO Data Sharing Policy gives the sharing entity up to 10 business days to assess and 5 to share after approval It can extend the time for an extraordinary effort The request must also respect data minimisation",
+      "text": "Data held by another entity A sharing request can take three weeks, by policy 10 + 5 business days: assess the request, then share once approved The NDMO Data Sharing Policy gives the sharing entity up to 10 business days to assess and 5 to share after approval",
       "href": "../slides/day1.html#sharing-timeframe"
     },
     {
@@ -366,7 +366,7 @@
       "n": 40,
       "session": 4,
       "title": "The classification of a dataset sets where and how fast you can use it",
-      "text": "Classification The classification of a dataset sets where and how fast you can use it Top Secret Not in an analysis plan with a two-week deadline Secret Pipe network: a security approval, 8 days Restricted Billing, repairs, contacts: inside Ghadeer's environment Public Open temperature data: no request Hosted assistants. A Restricted extract does not go to a public assistant; Day 3 reviews an assistant's work on synthetic data only.",
+      "text": "Classification · recall FN-106 The classification of a dataset sets where and how fast you can use it Top Secret Not in an analysis plan with a two-week deadline Secret Pipe network: a security approval, 8 days Restricted Billing, repairs, contacts: inside the utility's environment Public Open temperature data: no request Hosted assistants. A Restricted extract does not go to a public assistant.",
       "href": "../slides/day1.html#classification-levels"
     },
     {
@@ -375,7 +375,7 @@
       "n": 41,
       "session": 4,
       "title": "Ask for what the purpose needs, not what happens to be ready",
-      "text": "Minimisation Ask for what the purpose needs, not what happens to be ready Tempting \"Billing reads are ready in two days: take them, we might link bursts to customers later.\" Minimised \"The burst question needs repairs and temperature. Billing brings names, mobiles and national IDs it does not need.\" On the card. Every dataset kept has a reason tied to the question; every personal field dropped has one too.",
+      "text": "Minimisation Ask for what the purpose needs, not what happens to be ready Tempting \"Billing reads are ready in two days: take them, we might link bursts to customers later.\" Minimised \"The burst question needs repairs and temperature. Billing brings names, mobiles and national IDs it does not need.\" On the card: a reason for every dataset kept.",
       "href": "../slides/day1.html#minimise-request"
     },
     {
@@ -384,7 +384,7 @@
       "n": 42,
       "session": 4,
       "title": "Cut the question until it fits, and say what the cut leaves out",
-      "text": "Cutting scope Cut the question until it fits, and say what the cut leaves out Asked (causal) Do road works explain the bursts in Al-Rawdah, and should renewal go to its oldest mains? ↓ Scoped (descriptive) Have bursts in Al-Rawdah become more frequent over 24 months, and do they follow summer temperatures, enough to justify a renewal study? Lab 1.4 run: 4.7 repairs a month in year 1, 4.9 in year 2; 4.8 in summer and 4.8 otherwise.",
+      "text": "Cutting scope Cut the question until it fits, and say what the cut leaves out Asked (causal) Do road works explain the bursts in District D1, and should renewal go to its oldest mains? ↓ Scoped (descriptive) Have bursts in District D1 become more frequent over 24 months, and do they follow summer temperatures, enough to justify a renewal study?",
       "href": "../slides/day1.html#cut-scope"
     },
     {
@@ -420,7 +420,7 @@
       "n": 46,
       "session": 4,
       "title": "Three things to keep",
-      "text": "Day 1 · wrap-up Three things to keep Decision first A framing card names a choice, an estimand with five parts and the number at which the choice changes. Type before method Descriptive, predictive, causal or unanswerable; and \"no analysis\" is a valid recommendation. Feasible by the date Count back from the decision; minimise personal data; say what the cut leaves out.",
+      "text": "Day 1 · wrap-up Three things to keep Decision first A card names a choice, a five-part estimand and the number that changes it. Type before method Descriptive, predictive, causal or unanswerable; and \"no analysis\" is a valid recommendation. Feasible by the date Count back from the decision; minimise personal data; say what the cut leaves out.",
       "href": "../slides/day1.html#wrap-up"
     },
     {
@@ -447,7 +447,7 @@
       "n": 2,
       "session": 0,
       "title": "Know the domain, plan the work",
-      "text": "Today Know the domain, plan the work Session 1 · How the data are made Meter reads become bills through estimates, billing cycles and meter swaps, and each step can mislead Session 2 · Metrics and proxies A metric tree is a set of proxies; under a target, each one can be gamed Session 3 · Analysis plans Data, method, threats and the result that would change the decision, fixed before outcomes are seen Session 4 · Threats to validity What could make the answer wrong: selection, regression to the mean, measurement change and more",
+      "text": "Today Know the domain, plan the work Session 1 · How the data are made Meter reads become bills through estimates, billing cycles and meter swaps, and each step can mislead Session 2 · Proxies and the outcome that matters The outcome a decision needs often arrives late; the proxy that stands in for it must be checked, and guarded once it carries a target Session 3 · Analysis plans for observational questions Without randomisation, the plan fixes the data, the comparison, the threats and the deciding result before any outcome is seen Session 4 · Threats to validity What could make the answer wrong: selection, regression to the mean, measurement change and more",
       "href": "../slides/day2.html#agenda"
     },
     {
@@ -456,7 +456,7 @@
       "n": 3,
       "session": 0,
       "title": "Which card is ready to plan from?",
-      "text": "Review of Day 1 Which card is ready to plan from? Four drafts for the metering engineer's logger request. Which one could a peer plan from without asking anything? \"Should Ghadeer buy loggers for Al-Rawdah next year? Buy if detection cut non-revenue water by 3 points or more in Al-Wurud against the other districts.\" \"Analyse how many leaks the loggers found in Al-Wurud.\" \"Should Ghadeer buy loggers if detection works?\" \"Build a model of leak risk by district.\"",
+      "text": "Review of Day 1 Which card is ready to plan from? Four drafts for the metering engineer's logger request. Which one could a peer plan from without asking anything? \"Should the utility buy loggers for District D1 next year? Buy if detection cut non-revenue water by 3 points or more in District D2 against the other districts.\" \"Analyse how many leaks the loggers found in District D2.\" \"Should the utility buy loggers if detection works?\" \"Build a model of leak risk by district.\"",
       "href": "../slides/day2.html#review-day1"
     },
     {
@@ -491,8 +491,8 @@
       "id": "estimated-bills",
       "n": 7,
       "session": 1,
-      "title": "Al-Hamra estimates one bill in six, and estimates miss the summer",
-      "text": "Step 3 Al-Hamra estimates one bill in six, and estimates miss the summer Al-Hamra 16.4% Al-Rawdah 4.3% Al-Salam 3.2% Al-Shifa 2.9% Al-Wurud 2.4% Al-Nakheel 2.3% An estimate is the average of the last three actual reads It does not follow the summer rise, so summer bills come in low The next actual read catches up: the error moves between months",
+      "title": "District D4 estimates one bill in six, and estimates miss the summer",
+      "text": "Step 3 District D4 estimates one bill in six, and estimates miss the summer District D4 16.4% District D1 4.3% District D5 3.2% District D6 2.9% District D2 2.4% District D3 2.3% An estimate is the average of the last three actual reads It does not follow the summer rise, so summer bills come in low The next actual read catches up: the error moves between months",
       "href": "../slides/day2.html#estimated-bills"
     },
     {
@@ -501,7 +501,7 @@
       "n": 8,
       "session": 1,
       "title": "A \"monthly\" bill covers 27 to 35 days, and that alone moves the percentage",
-      "text": "Step 2 A \"monthly\" bill covers 27 to 35 days, and that alone moves the percentage 4.29 → 0.85 standard deviation of monthly non-revenue water in Al-Salam, months 1 to 12, in points: raw, then bills rescaled to 30 days The bulk meter measures a calendar month; the bill measures a reading period A 35-day bill in a 30-day month makes the district look tight Rescaling each bill to 30 days removes about four fifths of the swing",
+      "text": "Step 2 A \"monthly\" bill covers 27 to 35 days, and that alone moves the percentage 4.29 → 0.85 standard deviation of monthly non-revenue water in District D5, months 1 to 12, in points: raw, then bills rescaled to 30 days The bulk meter measures a calendar month; the bill measures a reading period A 35-day bill in a 30-day month makes the district look tight Rescaling each bill to 30 days removes about four fifths of the swing",
       "href": "../slides/day2.html#billing-cycles"
     },
     {
@@ -509,8 +509,8 @@
       "id": "smart-meter-step",
       "n": 9,
       "session": 1,
-      "title": "Smart meters raised Al-Nakheel's bills by measuring, not by use",
-      "text": "Step 1 Smart meters raised Al-Nakheel's bills by measuring, not by use Billed per account per 30 days, year 2 against year 1 Change Al-Nakheel, smart meters from month 13 +12.1% The other five districts -1.6% Old mechanical meters miss about 1.5% more each year New meters bill water the old ones missed: apparent losses fall This is why Al-Nakheel had the lowest non-revenue water on Day 1",
+      "title": "Smart meters raised District D3's bills by measuring, not by use",
+      "text": "Step 1 Smart meters raised District D3's bills by measuring, not by use Billed per account per 30 days, year 2 against year 1 Change District D3, smart meters from month 13 +12.1% The other five districts -1.6% Old mechanical meters miss about 1.5% more each year New meters bill water the old ones missed: apparent losses fall This is why District D3 had the lowest non-revenue water on Day 1",
       "href": "../slides/day2.html#smart-meter-step"
     },
     {
@@ -519,7 +519,7 @@
       "n": 10,
       "session": 1,
       "title": "The engineer knows what the documents leave out",
-      "text": "The expert interview The engineer knows what the documents leave out YouHow is the district input measured, and has anything changed with those meters? Metering engineerThe Al-Wurud bulk meter was over-reading for a few months. It was recalibrated in month 13. YouWhen is a repair job closed? Metering engineerSince the three-day target, crews close the job when they leave the site. If the leak comes back, it is reopened.",
+      "text": "The expert interview The engineer knows what the documents leave out YouHow is the district input measured, and has anything changed with those meters? Metering engineerThe District D2 bulk meter was over-reading for a few months. It was recalibrated in month 13. YouWhen is a repair job closed? Metering engineerSince the three-day target, crews close the job when they leave the site. If the leak comes back, it is reopened.",
       "href": "../slides/day2.html#ask-the-engineer"
     },
     {
@@ -528,7 +528,7 @@
       "n": 11,
       "session": 1,
       "title": "A process map is done when it marks where the data mislead, with a number",
-      "text": "The deliverable A process map is done when it marks where the data mislead, with a number flowchart LR S1[\"1. Water passes the customer meter\"] --> S2[\"2. Reader visits ...\"] S2 --> S3[\"3. Read taken, or estimate ...\"] M3([\"⚠ Estimates: 16.4% of Al-Hamra bills\"]) -.- S3 M2([\"⚠ Cycle 27 to 35 days: sd 4.29 raw, 0.85 rescaled\"]) -.- S2 M1([\"⚠ Smart meters: billed +12.1% against -1.6%\"]) -.- S1 Mermaid text renders in a Mermaid viewer or in draw.io; the lab writes it for you.",
+      "text": "The deliverable A process map is done when it marks where the data mislead, with a number flowchart LR S1[\"1. Water passes the customer meter\"] --> S2[\"2. Reader visits ...\"] S2 --> S3[\"3. Read taken, or estimate ...\"] M3([\"⚠ Estimates: 16.4% of District D4 bills\"]) -.- S3 M2([\"⚠ Cycle 27 to 35 days: sd 4.29 raw, 0.85 rescaled\"]) -.- S2 M1([\"⚠ Smart meters: billed +12.1% against -1.6%\"]) -.- S1 Mermaid text renders in a Mermaid viewer or in draw.io; the lab writes it for you.",
       "href": "../slides/day2.html#map-with-marks"
     },
     {
@@ -537,7 +537,7 @@
       "n": 12,
       "session": 1,
       "title": "What does the rise in recorded leaks show?",
-      "text": "Checkpoint What does the rise in recorded leaks show? From month 13, Al-Wurud's crews search for leaks with acoustic loggers. Recorded leaks in Al-Wurud triple. A manager says \"the network there is getting worse\". The network in Al-Wurud is deteriorating The loggers have already cut water loss threefold The repair records are unreliable and should be ignored The crews are searching; whether less water is lost must be read from non-revenue water",
+      "text": "Checkpoint What does the rise in recorded leaks show? From month 13, District D2's crews search for leaks with acoustic loggers. Recorded leaks in District D2 triple. A manager says \"the network there is getting worse\". The network in District D2 is deteriorating The loggers have already cut water loss threefold The repair records are unreliable and should be ignored The crews are searching; whether less water is lost must be read from non-revenue water",
       "href": "../slides/day2.html#check-data-made"
     },
     {
@@ -554,18 +554,18 @@
       "id": "s2",
       "n": 14,
       "session": 2,
-      "title": "Metrics and proxies",
-      "text": "Session 2 Metrics and proxies Trace a goal to the proxies a metric tree uses for it Recognise the four ways a proxy fails under pressure Propose guardrail metrics that expose the gaming 02",
+      "title": "Proxies and the outcome that matters",
+      "text": "Session 2 Proxies and the outcome that matters Tell the outcome a decision needs from the proxy that stands in for it Check from past data whether a proxy tracks its outcome, and see the link break under a target Write a framing card that names the outcome, the proxy, its check and a guardrail 02",
       "href": "../slides/day2.html#s2"
     },
     {
       "deck": "day2",
-      "id": "metric-tree",
+      "id": "outcome-or-proxy",
       "n": 15,
       "session": 2,
-      "title": "Ghadeer's metric tree runs from a goal to leaves people can move",
-      "text": "The given Ghadeer's metric tree runs from a goal to leaves people can move Goal Little loss, good service ↓ Outcomes Non-revenue water · customer service ↓ Leaves Repair time · leaks found · estimated share · first-contact resolution · handling minutes From month 13, two leaves became targets: repair time of 3 days or less; first-contact resolution of 85% or more A leaf is a proxy: it stands for the goal while nobody pushes on it",
-      "href": "../slides/day2.html#metric-tree"
+      "title": "The decision needs an outcome; the number at hand is often a proxy",
+      "text": "The outcome and its stand-in The decision needs an outcome; the number at hand is often a proxy Decision Outcome it needs Proxy at hand Outcome known Call-centre contract No further contact within 30 days Call marked resolved 30 days later Repair crews Days from report to final fix Days from job created to job closed When no reopening follows Leak detection Water lost Leaks found Months later",
+      "href": "../slides/day2.html#outcome-or-proxy"
     },
     {
       "deck": "day2",
@@ -578,80 +578,98 @@
     },
     {
       "deck": "day2",
-      "id": "repair-time-gamed",
+      "id": "proxy-earns-place",
       "n": 17,
       "session": 2,
+      "title": "A proxy earns its place by tracking the outcome in past data",
+      "text": "The check A proxy earns its place by tracking the outcome in past data 12.1% contact again within 30 days after a call marked resolved, months 1 to 12 78.2% contact again within 30 days after a call not marked resolved Check it in data from before anyone was paid on the proxy Tracking the outcome is necessary, not enough: the action must move both in the same way",
+      "href": "../slides/day2.html#proxy-earns-place"
+    },
+    {
+      "deck": "day2",
+      "id": "repair-time-gamed",
+      "n": 18,
+      "session": 2,
       "title": "Repair time halved; the customer's wait did not",
-      "text": "The first target Repair time halved; the customer's wait did not Repair jobs Months 1 to 12 Months 13 to 24 Median days, job created to job closed (the target) 4 2 Jobs reopened after closure 5.6% 25.7% Mean days, customer report to job created 0.25 1.81 Mean days, customer report to final fix 4.85 5.17",
+      "text": "The first target Repair time halved; the customer's wait did not Repair jobs Months 1 to 12 Months 13 to 24 Median days, job created to job closed (the target) 4 2 Jobs reopened after closure 5.6% 25.7% Mean days, customer report to final fix 4.85 5.17 Correlation of the target with the customer's wait, per job 0.67 0.27",
       "href": "../slides/day2.html#repair-time-gamed"
     },
     {
       "deck": "day2",
       "id": "fcr-gamed",
-      "n": 18,
+      "n": 19,
       "session": 2,
-      "title": "More calls were marked resolved, and more customers called again",
-      "text": "The second target More calls were marked resolved, and more customers called again 73.5 → 85.9% contacts marked resolved 22.7 → 26.6% contacts followed by another within 7 days 7.7 → 6.6 average handling minutes Two changes in one month. The target and a shorter call script both started in month 13 (Lab 1.3): the repeat rise has two candidate causes.",
+      "title": "More calls were marked resolved, and fewer customers were settled",
+      "text": "The second target More calls were marked resolved, and fewer customers were settled 73.5 → 86.1% contacts marked resolved (the proxy) 70.4 → 67.0% contacts with no further contact within 30 days (the outcome) 12.1 → 25.6% contact again within 30 days after a resolved mark Two changes in month 13: the target and a shorter call script (Lab 1.3).",
       "href": "../slides/day2.html#fcr-gamed"
     },
     {
       "deck": "day2",
+      "id": "outcome-arrives-late",
+      "n": 20,
+      "session": 2,
+      "title": "The outcome arrives late: the card says when, and what to watch until then",
+      "text": "Time The outcome arrives late: the card says when, and what to watch until then Day 0 Call ends: the proxy is known → Day 30 Repeat or not: the outcome is known → Week 4 Contract decision Contacts of the last 30 days are not yet scored: unknown, not settled",
+      "href": "../slides/day2.html#outcome-arrives-late"
+    },
+    {
+      "deck": "day2",
       "id": "guardrails",
-      "n": 19,
+      "n": 21,
       "session": 2,
       "title": "A guardrail is a second metric that worsens when the first is gamed",
-      "text": "Guardrails A guardrail is a second metric that worsens when the first is gamed Guardrail Guards Behaviour it exposes Before → after Jobs reopened after closure Repair time Closing before the leak is fixed 5.6 → 25.7% Contacts followed by another within 7 days First-contact resolution Marking a call resolved when the customer must call again 22.7 → 26.6%",
+      "text": "Guardrails A guardrail is a second metric that worsens when the first is gamed Guardrail Guards Behaviour it exposes Before → after Jobs reopened after closure Repair time Closing before the leak is fixed 5.6 → 25.7% Contacts followed by another within 30 days First-contact resolution Marking a call resolved when the customer must call again 29.6 → 33.0%",
       "href": "../slides/day2.html#guardrails"
     },
     {
       "deck": "day2",
       "id": "good-guardrail",
-      "n": 20,
+      "n": 22,
       "session": 2,
       "title": "A good guardrail is hard to game in the same move",
-      "text": "Design A good guardrail is hard to game in the same move Opposite direction It worsens when the target is gamed: reopenings rise when jobs close early Different owner Someone other than the people under the target produces it: the customer's next call Closer to the goal It measures what the customer or the network lives with: report to final fix Pointer. Writing the definition of each metric (grain, filters, owner) is DS-307, Day 1.",
+      "text": "Design A good guardrail is hard to game in the same move Opposite direction It worsens when the target is gamed: reopenings rise when jobs close early Different owner Someone other than the people under the target produces it: the customer's next call Closer to the goal It measures what the customer or the network lives with: report to final fix Pointer. DS-307 puts a guardrail beside the drivers of a metric tree, with an owner and a direction; these three tests apply there too.",
       "href": "../slides/day2.html#good-guardrail"
     },
     {
       "deck": "day2",
-      "id": "tree-annotated",
-      "n": 21,
+      "id": "card-names-proxy",
+      "n": 23,
       "session": 2,
-      "title": "The annotated tree shows each failure and its guardrail on one page",
-      "text": "The deliverable The annotated tree shows each failure and its guardrail on one page flowchart TD nrw --> repair_time[\"Median days, job created to closed ⚠ adversarial: closed at first visit, jobs created later\"] nrw --> leaks_found[\"Leaks found per month ⚠ causal: searching harder raises the count\"] service --> fcr[\"First-contact resolution ⚠ adversarial: marked resolved for the bonus\"] GR1{{\"Guardrail: jobs reopened, %\"}} -.- repair_time GR2{{\"Guardrail: repeat within 7 days, %\"}} -.- fcr",
-      "href": "../slides/day2.html#tree-annotated"
+      "title": "The revised card measures the outcome and names the proxy with its check",
+      "text": "The deliverable The revised card measures the outcome and names the proxy with its check Variable: contacts with no further contact within 30 days Rule: keep the target only if that share is 70% or more Proxy: first-contact resolution (marked resolved) Check: repeats 12.1% after a resolved mark, 78.2% without (year 1) Limit: under the bonus, the mark predicts much less (25.6%) Guardrail: repeats within 30 days, reported monthly",
+      "href": "../slides/day2.html#card-names-proxy"
     },
     {
       "deck": "day2",
       "id": "check-proxies",
-      "n": 22,
+      "n": 24,
       "session": 2,
-      "title": "Which guardrail fits this target?",
-      "text": "Checkpoint Which guardrail fits this target? Ghadeer sets readers a new target: 98% of meters read on the scheduled day. Which guardrail best exposes gaming of it? Number of reader visits per day Size of the correction at the next actual read, by reader Share of meters read on the scheduled day, by district Readers' own notes on access problems",
+      "title": "Which evidence lets a proxy stand in for the outcome?",
+      "text": "Checkpoint Which evidence lets a proxy stand in for the outcome? The utility wants to pay leak crews on \"leaks repaired within 48 hours\", because water lost is known only from the yearly balance. Which evidence best supports using the proxy? Repairs within 48 hours rose by a third last year In past years, with nobody paid for speed, districts that repaired faster lost less water Crew supervisors agree that speed matters most The measure is easy to compute weekly from the job system",
       "href": "../slides/day2.html#check-proxies"
     },
     {
       "deck": "day2",
       "id": "lab-2-2",
-      "n": 23,
+      "n": 25,
       "session": 2,
-      "title": "Stress-test the metric tree",
-      "text": "Lab 2.2 · 25 min Stress-test the metric tree Stress-test the water-loss and customer-service metric tree for gaming, label each failure, and add two guardrails with the behaviour each prevents. D2_2_stress_test_water.ipynb Read the tree and the date the targets started 3 min Repair time before and after the target 6 min First-contact resolution and repeat contacts 6 min Label each gamed metric with its mechanism 4 min Two guardrails and the behaviour each prevents 6 min ✱ Stretch: A guardrail for estimated reads inside non-revenue water",
+      "title": "Does the proxy track the outcome?",
+      "text": "Lab 2.2 · 25 min Does the proxy track the outcome? Test whether first-contact resolution and repair time tracked the outcomes customers live with before the targets, show where the link broke, and rewrite the framing card around the outcome. D2_2_proxy_and_outcome.ipynb Read the draft card: which line is a proxy? 3 min Before the target: does the proxy predict the 30-day outcome? 6 min After the target: the proxy against the outcome 6 min Repair time against the customer's wait 5 min Rewrite the card: outcome, proxy, check and guardrail 5 min ✱ Stretch: A guardrail for estimated bills inside non-revenue water",
       "href": "../slides/day2.html#lab-2-2"
     },
     {
       "deck": "day2",
       "id": "s3",
-      "n": 24,
+      "n": 26,
       "session": 3,
-      "title": "Analysis plans",
-      "text": "Session 3 Analysis plans Write an analysis plan with data, method and threats to validity Compute what change the available data can detect State in advance the result that would change the decision 03",
+      "title": "Analysis plans for observational questions",
+      "text": "Session 3 Analysis plans for observational questions Write an analysis plan for an observational question with data, comparison and threats to validity Compute what change the available data can detect State in advance the result that would change the decision 03",
       "href": "../slides/day2.html#s3"
     },
     {
       "deck": "day2",
       "id": "plan-sections",
-      "n": 25,
+      "n": 27,
       "session": 3,
       "title": "Seven sections, two pages, written before any result",
       "text": "An analysis plan Seven sections, two pages, written before any result Question : the framed decision Data : datasets, fields, grain, when ready Method : with its comparison Detectable change : can the data see the effect? Threats : at least three, each with its answer The result that changes the decision , in numbers Timeline : in business days, back from the decision",
@@ -660,16 +678,16 @@
     {
       "deck": "day2",
       "id": "fixed-before",
-      "n": 26,
+      "n": 28,
       "session": 3,
       "title": "Choices made after seeing the data bend the answer, even without fishing",
-      "text": "Why before Choices made after seeing the data bend the answer, even without fishing Which months, which districts, raw or rescaled, mean or median: each choice is a fork Made after looking, each fork drifts toward the result someone hoped for Gelman and Loken: a multiple-comparisons problem arises even with one analysis and no conscious fishing In Lab 2.3 You do not compute the effect of detection. You write the method, the threshold and the exclusions first. Recap. DS-205 pre-registers an experiment; here the same discipline covers any analysis.",
+      "text": "Recall · DS-205 pre-registration Choices made after seeing the data bend the answer, even without fishing Which months, which districts, raw or rescaled, mean or median: each choice is a fork Made after looking, each fork drifts toward the result someone hoped for Gelman and Loken: a multiple-comparisons problem arises even with one analysis and no conscious fishing Recall. DS-205 pre-registers an experiment, where randomisation supplies the comparison. An observational plan fixes the same choices in advance and must also choose its comparison.",
       "href": "../slides/day2.html#fixed-before"
     },
     {
       "deck": "day2",
       "id": "plan-data-grain",
-      "n": 27,
+      "n": 29,
       "session": 3,
       "title": "Ask for the grain the method needs, not the rows the system holds",
       "text": "Data Ask for the grain the method needs, not the rows the system holds Dataset What the plan asks for Ready Bulk supply Input by district and month 1 day Billing reads Billed m3 and billing days as district-month totals: no names, mobiles or national IDs 2 days Pipe network, road works Not needed for this question 8 and 15 days",
@@ -678,16 +696,16 @@
     {
       "deck": "day2",
       "id": "plan-method",
-      "n": 28,
+      "n": 30,
       "session": 3,
-      "title": "Compare Al-Wurud with the other districts, and skip the months that mix effects",
-      "text": "Method Compare Al-Wurud with the other districts, and skip the months that mix effects Before: months 1 to 9 Al-Wurud and five districts → Months 10 to 14 left out meter drift, recalibration, detection starting → After: months 15 to 24 the same districts Difference in differences: Al-Wurud's change minus the other districts' change, bills rescaled to 30 days.",
+      "title": "Compare District D2 with the other districts, and skip the months that mix effects",
+      "text": "Method · recap of DS-303 Compare District D2 with the other districts, and skip the months that mix effects Before: months 1 to 9 District D2 and five districts → Months 10 to 14 left out meter drift, recalibration, detection starting → After: months 15 to 24 the same districts Difference in differences (DS-303 teaches it in full): District D2's change minus the other districts' change, bills rescaled to 30 days.",
       "href": "../slides/day2.html#plan-method"
     },
     {
       "deck": "day2",
       "id": "detectable-change",
-      "n": 29,
+      "n": 31,
       "session": 3,
       "title": "With raw bills the plan cannot see the 3 points it needs",
       "text": "Detectable change With raw bills the plan cannot see the 3 points it needs Raw bills 6.45 points Rescaled to 30 days 1.27 points The decision rule 3 points Smallest change 9 months before and 10 after can detect: about 2.8 standard errors Noise from the five comparison districts in year 1 Knowing this before the analysis changes the method",
@@ -696,16 +714,16 @@
     {
       "deck": "day2",
       "id": "would-change",
-      "n": 30,
+      "n": 32,
       "session": 3,
       "title": "Write the result that would change the decision, in numbers",
-      "text": "The deciding result Write the result that would change the decision, in numbers Vague \"If detection shows a meaningful effect, consider extending it.\" Deciding \"Below 3 points, or an interval that reaches 0: do not buy. 3 points or more: buy for Al-Rawdah (39.3%) and consider Al-Hamra.\"",
+      "text": "The deciding result Write the result that would change the decision, in numbers Vague \"If detection shows a meaningful effect, consider extending it.\" Deciding \"Below 3 points, or an interval that reaches 0: do not buy. 3 points or more: buy for District D1 (39.3%) and consider District D4.\"",
       "href": "../slides/day2.html#would-change"
     },
     {
       "deck": "day2",
       "id": "plan-rubric",
-      "n": 31,
+      "n": 33,
       "session": 3,
       "title": "A rule check catches missing parts; a reader judges the rest",
       "text": "Scoring A rule check catches missing parts; a reader judges the rest U.score_plan(plan) {'complete': 2, 'data_feasible': 2, 'method_has_comparison': 2, 'threats': 2, 'would_change_numeric': 2, 'fits_two_pages': 2, 'total': 12, 'max': 12} Necessary, not sufficient. A plan can score 12 and pick the wrong comparison. The peer swap of Session 4 is the second check.",
@@ -714,16 +732,16 @@
     {
       "deck": "day2",
       "id": "check-plans",
-      "n": 32,
+      "n": 34,
       "session": 3,
       "title": "What is wrong with this plan?",
-      "text": "Checkpoint What is wrong with this plan? An analyst computes non-revenue water for all six districts, sees which districts moved like Al-Wurud before month 13, and then writes into the plan that those two are the comparison. Two comparison districts are too few Pre-period data should never be looked at The comparison was chosen after seeing the data, so it can bend toward a hoped-for result It should say \"difference in differences\" explicitly",
+      "text": "Checkpoint What is wrong with this plan? An analyst computes non-revenue water for all six districts, sees which districts moved like District D2 before month 13, and then writes into the plan that those two are the comparison. Two comparison districts are too few Pre-period data should never be looked at The comparison was chosen after seeing the data, so it can bend toward a hoped-for result It should say \"difference in differences\" explicitly",
       "href": "../slides/day2.html#check-plans"
     },
     {
       "deck": "day2",
       "id": "lab-2-3",
-      "n": 33,
+      "n": 35,
       "session": 3,
       "title": "A plan for a framed question",
       "text": "Lab 2.3 · 25 min A plan for a framed question Write a plan for a framed question, including the result that would change the decision, and score it against the rubric. D2_3_write_plan_framed.ipynb Read the card, the inventory and the deadline 3 min Data and method 7 min What change the data can detect 5 min Threats and the result that changes the decision 7 min Score the plan against the rubric 3 min ✱ Stretch: Plan B, if the meter data arrive a week late",
@@ -732,7 +750,7 @@
     {
       "deck": "day2",
       "id": "s4",
-      "n": 34,
+      "n": 36,
       "session": 4,
       "title": "Threats to validity",
       "text": "Session 4 Threats to validity Name the main threats to the validity of a plan Show regression to the mean in data chosen for being extreme Rank threats by how much they could change the decision 04",
@@ -741,43 +759,43 @@
     {
       "deck": "day2",
       "id": "threat-catalogue",
-      "n": 35,
+      "n": 37,
       "session": 4,
       "title": "Ten questions that could make the answer wrong",
-      "text": "Ten threats Ten questions that could make the answer wrong Threat The question Threat The question Selection Chosen in a way linked to the outcome? Construct Does the metric still mean what it meant? Regression to the mean Picked because it was extreme? Missing or merged Are events lost or merged? History Did something else change at once? Spillover Does one unit affect the others? Measurement change Did the way of measuring change? Forking paths Choices made after seeing the data? Seasonality Do the periods differ by season? Small sample Too few units to see the signal?",
+      "text": "Ten threats Ten questions that could make the answer wrong Threat The question Threat The question Selection Chosen, or kept, in a way linked to the outcome? Construct Does the metric still mean what it meant? Regression to the mean Picked because it was extreme? Missing or merged Are events lost or merged? History Did something else change at once? Spillover Does one unit affect the others? Measurement change Did the way of measuring change? Forking paths Choices made after seeing the data? Seasonality Do the periods differ by season? Small sample Too few units to see the signal?",
       "href": "../slides/day2.html#threat-catalogue"
     },
     {
       "deck": "day2",
       "id": "regression-to-mean",
-      "n": 36,
+      "n": 38,
       "session": 4,
       "title": "The district picked for its worst month improves next month on its own",
-      "text": "In the data The district picked for its worst month improves next month on its own -3.42 points: next-month change of the district with the highest non-revenue water, months 1 to 12 +0.33 points: next-month change of all districts in the same months Plan A. Al-Wurud was chosen because it was highest in month 12. Part of its fall would have happened with no detection at all.",
+      "text": "Recall DS-205, in the data The district picked for its worst month improves next month on its own -3.42 points: next-month change of the district with the highest non-revenue water, months 1 to 12 +0.33 points: next-month change of all districts in the same months Plan A. District D2 was chosen because it was highest in month 12. Part of its fall would have happened with no detection at all.",
       "href": "../slides/day2.html#regression-to-mean"
     },
     {
       "deck": "day2",
       "id": "measurement-change",
-      "n": 37,
+      "n": 39,
       "session": 4,
       "title": "Plan A's \"before\" months were inflated by a meter fault",
-      "text": "Measurement change Plan A's \"before\" months were inflated by a meter fault Non-revenue water, bills rescaled to 30 days Al-Wurud Other districts Months 1 to 9 31.5% 29.0% Months 10 to 12 (bulk meter over-reading) 36.2% 29.1% Months 13 to 15 32.1% 27.4%",
+      "text": "Measurement change Plan A's \"before\" months were inflated by a meter fault Non-revenue water, bills rescaled to 30 days District D2 Other districts Months 1 to 9 31.5% 29.0% Months 10 to 12 (bulk meter over-reading) 36.2% 29.1% Months 13 to 15 32.1% 27.4%",
       "href": "../slides/day2.html#measurement-change"
     },
     {
       "deck": "day2",
       "id": "history-month-13",
-      "n": 38,
+      "n": 40,
       "session": 4,
       "title": "Month 13 changed five things at once",
-      "text": "History Month 13 changed five things at once Active detection in Al-Wurud Bulk-meter recalibration in Al-Wurud Smart meters in Al-Nakheel Repair-time and first-contact targets everywhere A shorter call script in the contact centre What a comparison answers Changes shared by every district cancel out. Changes in one district, such as Al-Nakheel's meters, distort the comparison: run it with and without that district.",
+      "text": "History Month 13 changed five things at once Active detection in District D2 Bulk-meter recalibration in District D2 Smart meters in District D3 Repair-time and first-contact targets everywhere A shorter call script in the contact centre What a comparison answers Changes shared by every district cancel out. Changes in one district, such as District D3's meters, distort the comparison: run it with and without that district.",
       "href": "../slides/day2.html#history-month-13"
     },
     {
       "deck": "day2",
       "id": "construct-threat",
-      "n": 39,
+      "n": 41,
       "session": 4,
       "title": "Plan B measures the target with the metric the target corrupted",
       "text": "Construct Plan B measures the target with the metric the target corrupted Plan B \"First-contact resolution rose by 12 points: keep the target.\" The flag is set by the agents whose bonus depends on it. Better Judge the target by repeat contacts within seven days, which the customer produces, and state that mobile-number linking undercounts them.",
@@ -786,7 +804,7 @@
     {
       "deck": "day2",
       "id": "rank-threats",
-      "n": 40,
+      "n": 42,
       "session": 4,
       "title": "List three threats, ordered by how much each could change the decision",
       "text": "Ranking List three threats, ordered by how much each could change the decision Could reverse the decision : the estimate may be mostly artefact (regression to the mean, measurement change) Could move it across the threshold : a bias of a few points near the 3-point rule (history) Adds noise only : mention it, do not lead with it (small sample, when the detectable change is small) Tomorrow. Review notes are ranked the same way: by consequence, not by the order you found them.",
@@ -795,25 +813,25 @@
     {
       "deck": "day2",
       "id": "peer-swap",
-      "n": 41,
+      "n": 43,
       "session": 4,
       "title": "Give a peer three threats, most dangerous first, with one sentence each",
-      "text": "The swap Give a peer three threats, most dangerous first, with one sentence each Reviewer1. Measurement change: you use months 10 to 12 as \"before\", and the bulk meter over-read then. 2. History: Al-Nakheel's smart meters change one comparison district. 3. Seasonality: the periods hold different months. AuthorAgreed on 1 and 2. On 3: both periods compare against districts measured in the same months, so seasonality cancels.",
+      "text": "The swap Give a peer three threats, most dangerous first, with one sentence each Reviewer1. Measurement change: you use months 10 to 12 as \"before\", and the bulk meter over-read then. 2. History: District D3's smart meters change one comparison district. 3. Seasonality: the periods hold different months. AuthorAgreed on 1 and 2. On 3: both periods compare against districts measured in the same months, so seasonality cancels.",
       "href": "../slides/day2.html#peer-swap"
     },
     {
       "deck": "day2",
       "id": "check-threats",
-      "n": 42,
+      "n": 44,
       "session": 4,
       "title": "What is the main threat to this plan?",
-      "text": "Checkpoint What is the main threat to this plan? A plan compares Al-Nakheel's non-revenue water, bills rescaled to 30 days, in year 1 (27.7%) and year 2 (19.0%), after the smart meters, and concludes that the meters cut leakage. Measurement change: the new meters bill water the old ones missed Small sample: twelve months each side are too few Regression to the mean: Al-Nakheel was picked for a bad month Seasonality: summer months differ",
+      "text": "Checkpoint What is the main threat to this plan? A plan compares District D3's non-revenue water, bills rescaled to 30 days, in year 1 (27.7%) and year 2 (19.0%), after the smart meters, and concludes that the meters cut leakage. Measurement change: the new meters bill water the old ones missed Small sample: twelve months each side are too few Regression to the mean: District D3 was picked for a bad month Seasonality: summer months differ",
       "href": "../slides/day2.html#check-threats"
     },
     {
       "deck": "day2",
       "id": "lab-2-4",
-      "n": 43,
+      "n": 45,
       "session": 4,
       "title": "Three threats each",
       "text": "Lab 2.4 · 25 min Three threats each Swap plans with a peer and list each other's three main threats, after doing the same for two supplied plans. D2_4_swap_plans_peer.ipynb Read the threat catalogue 3 min Plan A: its three main threats 7 min Regression to the mean in the data 5 min Plan B: its three main threats 5 min Swap with your neighbour and list theirs 5 min ✱ Stretch: Rewrite one plan so that its worst threat is answered",
@@ -822,19 +840,19 @@
     {
       "deck": "day2",
       "id": "wrap-up",
-      "n": 44,
+      "n": 46,
       "session": 4,
       "title": "Three things to keep",
-      "text": "Day 2 · wrap-up Three things to keep Know how it is made Estimates, billing cycles and meter swaps move non-revenue water without a drop saved. Targets bend proxies Pair every target with a guardrail that worsens when it is gamed. Plan, then look Method, exclusions, detectable change and the deciding result are fixed before the outcome.",
+      "text": "Day 2 · wrap-up Three things to keep Know how it is made Estimates, billing cycles and meter swaps move non-revenue water without a drop saved. Check the proxy Frame the outcome; keep a proxy only while past data show it tracks the outcome, and guard it. Plan, then look Method, exclusions, detectable change and the deciding result are fixed before the outcome.",
       "href": "../slides/day2.html#wrap-up"
     },
     {
       "deck": "day2",
       "id": "next",
-      "n": 45,
+      "n": 47,
       "session": 4,
       "title": "Day 3: Review others' work",
-      "text": "Next Day 3: Review others' work Tomorrow you review three analyses by the junior analyst and one by the assistant Sareea. Bring your threat list from Lab 2.4: it is the start of a review checklist.",
+      "text": "Next Day 3: Review others' work Tomorrow you review analyses received from colleagues, including one that lost the units that failed. Bring your threat list from Lab 2.4: it is the start of a review checklist.",
       "href": "../slides/day2.html#next"
     },
     {
@@ -852,7 +870,7 @@
       "n": 2,
       "session": 0,
       "title": "Review others' work",
-      "text": "Today Review others' work Session 1 · A review checklist Rerun first, then check five areas from question to conclusion Session 2 · Finding the flaws that matter Rank flaws by what they do to the decision, not by how easy they were to find Session 3 · Reviewing assistant-generated analysis An assistant's analysis looks finished; rerun it and verify every number before anyone uses it Session 4 · Review notes people act on Each note states the problem, its consequence and a fix; the note that matters most comes first",
+      "text": "Today Review others' work Session 1 · A review checklist Rerun first, then check five areas from question to conclusion Session 2 · Finding the flaws that matter Rank flaws by what they do to the decision, not by how easy they were to find Session 3 · Survivorship and selection traps An analysis can be right about the rows it received and wrong about the population; ask who left before the data were drawn Session 4 · Review notes people act on Each note states the problem, its consequence and a fix; the note that matters most comes first",
       "href": "../slides/day3.html#agenda"
     },
     {
@@ -861,7 +879,7 @@
       "n": 3,
       "session": 0,
       "title": "Which plan is protected against yesterday's main threats?",
-      "text": "Review of Day 2 Which plan is protected against yesterday's main threats? Three plans for the logger decision. Which one answers the bulk-meter drift and the month-13 changes? Al-Wurud months 10 to 12 against 13 to 15 Al-Wurud year 1 against year 2 Leaks found in Al-Wurud, year 1 against year 2 Al-Wurud against the other districts, months 1 to 9 against 15 to 24, without Al-Nakheel",
+      "text": "Review of Day 2 Which plan is protected against yesterday's main threats? Three plans for the logger decision. Which one answers the bulk-meter drift and the month-13 changes? District D2 months 10 to 12 against 13 to 15 District D2 year 1 against year 2 Leaks found in District D2, year 1 against year 2 District D2 against the other districts, months 1 to 9 against 15 to 24, without District D3",
       "href": "../slides/day3.html#review-day2"
     },
     {
@@ -888,7 +906,7 @@
       "n": 6,
       "session": 1,
       "title": "Five areas, from the question to the words, scored 0 to 2",
-      "text": "The checklist Five areas, from the question to the words, scored 0 to 2 Area 2 1 0 Question fit Answers the decision asked A nearby question Another question Data handling Right rows and denominators, checked One unchecked step A step that changes the answer Method Fits the question type, with a comparison Fits, but weak Does not fit Inference Claims match evidence, uncertainty stated Some overreach Claims what the data cannot show Communication The reader acts correctly Misleading in part Misleads",
+      "text": "The checklist Five areas, from the question to the words, scored 0 to 2 Area 2 1 0 Question fit Answers the decision asked A nearby question Another question Data handling Right rows and denominators, checked One unchecked step A step that changes the answer Method Fits the question type, with a comparison Fits, but weak Does not fit Inference Claims match evidence, uncertainty stated Some overreach Claims what the data cannot show Communication The reader acts correctly Misleading in part Misleads Evidence for each score. Score each area against its anchors, and write one sentence of evidence for it. A score without evidence is an opinion.",
       "href": "../slides/day3.html#five-areas"
     },
     {
@@ -897,7 +915,7 @@
       "n": 7,
       "session": 1,
       "title": "The sentence was not written from the output",
-      "text": "The rerun catches it The sentence was not written from the output district D5 707 D4 705 D3 699 D6 684 D1 668 D2 635 Cell 3 prints \"Al-Hamra (D4) has the most contacts, so it is where service is worst. Move two agents to the Al-Hamra queue.\" The output says Al-Salam (D5) has the most contacts, 707 against 705: and a count of contacts is not a measure of service anyway.",
+      "text": "The rerun catches it The sentence was not written from the output district D5 707 D4 705 D3 699 D6 684 D1 668 D2 635 Cell 3 prints \"District D4 has the most contacts, so it is where service is worst. Move two agents to the District D4 queue.\" The output says District D5 has the most contacts, 707 against 705: and a count of contacts is not a measure of service anyway.",
       "href": "../slides/day3.html#short-notebook"
     },
     {
@@ -906,7 +924,7 @@
       "n": 8,
       "session": 1,
       "title": "A measure of service ranks the districts differently",
-      "text": "Method A measure of service ranks the districts differently Al-Rawdah 28.0% Al-Shifa 27.2% Al-Salam 26.6% Al-Hamra 26.4% Al-Wurud 26.0% Al-Nakheel 25.3% Contacts followed by another within 7 days, months 13 to 24 The districts sit within three points of each other: no district stands out A reviewer may run one check of their own; they do not redo the analysis",
+      "text": "Method A measure of service ranks the districts differently District D1 28.0% District D6 27.2% District D5 26.6% District D4 26.4% District D2 26.0% District D3 25.3% Contacts followed by another within 7 days, months 13 to 24 The districts sit within three points of each other: no district stands out A reviewer may run one check of their own; they do not redo the analysis",
       "href": "../slides/day3.html#service-measure"
     },
     {
@@ -915,7 +933,7 @@
       "n": 9,
       "session": 1,
       "title": "Two points out of ten, each with its sentence",
-      "text": "The score Two points out of ten, each with its sentence Area Score Why Question fit 1 Answers \"most contacts\", not \"worst service\" Data handling 1 Raw counts; Al-Hamra's access problems drive billing calls Method 0 A count of contacts does not measure service Inference 0 Volume read as quality; staff moved on it Communication 0 Names Al-Hamra; the output shows Al-Salam first",
+      "text": "The score Two points out of ten, each with its sentence Area Score Why Question fit 1 Answers \"most contacts\", not \"worst service\" Data handling 1 Raw counts; District D4's access problems drive billing calls Method 0 A count of contacts does not measure service Inference 0 Volume read as quality; staff moved on it Communication 0 Names District D4; the output shows District D5 first Read the low scores together. The analysis answered another question, so its method and its claim fail with it.",
       "href": "../slides/day3.html#score-sheet"
     },
     {
@@ -933,7 +951,7 @@
       "n": 11,
       "session": 1,
       "title": "Which area does this flaw belong to?",
-      "text": "Checkpoint Which area does this flaw belong to? An analysis of estimated bills prints \"estimated share: 16.4%\" for Al-Hamra. The summary below says \"about one bill in four is estimated in Al-Hamra\". Data handling Communication: the words misstate the output Method Inference",
+      "text": "Checkpoint Which area does this flaw belong to? An analysis of estimated bills prints \"estimated share: 16.4%\" for District D4. The summary below says \"about one bill in four is estimated in District D4\". Data handling Communication: the words misstate the output Method Inference",
       "href": "../slides/day3.html#check-checklist"
     },
     {
@@ -960,7 +978,7 @@
       "n": 14,
       "session": 2,
       "title": "Seven kinds of flaw, four in each variant",
-      "text": "The pool Seven kinds of flaw, four in each variant Kind of flaw Area F1 Success measured by an activity, not the outcome Question fit F2 A join on a text key silently drops rows Data handling F3 Before-after in one unit, no comparison, months that mix changes Method F4 Significance or certainty claimed with no interval Inference F5 Volumes not adjusted for the billing period Data handling F6 A chart axis that does not start at zero Communication F7 Estimated bills dropped from billed volume Data handling",
+      "text": "The pool Seven kinds of flaw, four in each variant Kind of flaw Area F1 Success measured by an activity, not the outcome Question fit F2 A join on a text key silently drops rows Data handling F3 Before-after in one unit, no comparison, months that mix changes Method F4 Significance or certainty claimed with no interval Inference F5 Volumes not adjusted for the billing period Data handling F6 A chart axis that does not start at zero Communication F7 Estimated bills dropped from billed volume Data handling Quiet flaws. Three of the seven are in data handling. They are hard to see: the code runs and the numbers look normal.",
       "href": "../slides/day3.html#seven-kinds"
     },
     {
@@ -969,7 +987,7 @@
       "n": 15,
       "session": 2,
       "title": "The consequence of a flaw is what it does to the answer, measured",
-      "text": "Consequence The consequence of a flaw is what it does to the answer, measured The analysis with no flaw the reference answer → The analysis with only this flaw the flawed answer → The difference points moved, and does the decision flip? U.consequence(MY_NUMBER, \"F3\") # clean 2.34 → flawed 4.12 points; decision: do not buy → buy",
+      "text": "Consequence The consequence of a flaw is what it does to the answer, measured The analysis with no flaw the reference answer → The analysis with only this flaw the flawed answer → The difference points moved, and does the decision flip? U.consequence(MY_NUMBER, \"F3\") # clean 2.34 → flawed 4.12 points; decision: do not buy → buy One flaw at a time. With several flaws present, one flaw can hide what another does to the answer.",
       "href": "../slides/day3.html#consequence-defined"
     },
     {
@@ -978,7 +996,7 @@
       "n": 16,
       "session": 2,
       "title": "Two of four flaws reverse the recommendation; two change nothing",
-      "text": "Variant 0 Two of four flaws reverse the recommendation; two change nothing Flaw alone Effect, points Decision F1 · success measured as leaks found (rose 3.4 times) none buy F3 · months 10 to 12 against 13 to 15, Al-Wurud only 4.12 buy F2 · join drops rows spelt \"Al Wurud\" 2.34 do not buy F6 · chart axis from 20% 2.34 do not buy",
+      "text": "Variant 0 Two of four flaws reverse the recommendation; two change nothing Flaw alone Effect, points Decision F1 · success measured as leaks found (rose 3.4 times) none buy F3 · months 10 to 12 against 13 to 15, District D2 only 4.12 buy F2 · join drops rows spelt \"District-D2\" 2.34 do not buy F6 · chart axis from 20% 2.34 do not buy The order. Rank flaws by what each does to the decision, not by the order you found them or the work to fix them.",
       "href": "../slides/day3.html#variant-zero"
     },
     {
@@ -987,7 +1005,7 @@
       "n": 17,
       "session": 2,
       "title": "Without the flaws, detection cut non-revenue water by 2.3 points: do not buy",
-      "text": "The answer Without the flaws, detection cut non-revenue water by 2.3 points: do not buy 2.3 points, 95% interval 1.4 to 3.3, against the other districts without Al-Nakheel The plan of Lab 2.3 fixed the rule before: below 3 points, do not buy The junior analyst's notebook said buy, on leaks found rising 3.4 times The fall is real but small: worth knowing, not worth the loggers at this price",
+      "text": "The answer Without the flaws, detection cut non-revenue water by 2.3 points: do not buy 2.3 points, 95% interval 1.4 to 3.3, against the other districts without District D3 The plan of Lab 2.3 fixed the rule before: below 3 points, do not buy The junior analyst's notebook said buy, on leaks found rising 3.4 times The fall is real but small: worth knowing, not worth the loggers at this price",
       "href": "../slides/day3.html#clean-answer"
     },
     {
@@ -1031,86 +1049,95 @@
       "id": "s3",
       "n": 22,
       "session": 3,
-      "title": "Reviewing assistant-generated analysis",
-      "text": "Session 3 Reviewing assistant-generated analysis Name the failures typical of assistant-generated analyses Rerun an assistant's notebook and reconcile its summary with its output Write a verification note that meets the duty to verify 03",
+      "title": "Survivorship and selection traps",
+      "text": "Session 3 Survivorship and selection traps Ask of any received analysis which units were in the population and which left before the data were drawn Rebuild the full cohort from the records of the units that left, and recompute the result Name survivorship, self-selection and selection on the outcome in received claims 03",
       "href": "../slides/day3.html#s3"
     },
     {
       "deck": "day3",
-      "id": "assistant-failures",
+      "id": "received-claim",
       "n": 23,
       "session": 3,
-      "title": "An assistant's analysis looks finished; check five things before believing it",
-      "text": "What to expect An assistant's analysis looks finished; check five things before believing it It may not run : a column or a function that does not exist Its numbers may not come from its code : a summary written beside the output Outside numbers with no source: benchmarks, norms The direction of a change reversed in the words The method answers an easier question than the one asked Recap. Recomputing and running a request twice are DS-206; here you review someone else's assistant-generated work.",
-      "href": "../slides/day3.html#assistant-failures"
+      "title": "Network planning says cast iron bursts least, so renew PVC first",
+      "text": "The received analysis Network planning says cast iron bursts least, so renew PVC first Mains in the asset register Bursts per 100 km a year, 2022 to 2026 Cast iron, laid 1968 to 1989 6.7 Ductile iron, laid 1990 to 2004 7.8 PVC, laid 2005 to 2016 10.4 It reruns exactly. The question is which rows went in.",
+      "href": "../slides/day3.html#received-claim"
     },
     {
       "deck": "day3",
-      "id": "sareea-summary",
+      "id": "who-is-missing",
       "n": 24,
       "session": 3,
-      "title": "Sareea's summary reversed the direction of the change",
-      "text": "The case Sareea's summary reversed the direction of the change Al-Nakheel, billed m3 per account per month Before After Change Sareea's summary 21.4 19.6 -8.2% Recomputed from reads.csv 25.8 28.7 +11.5% And. The notebook stops at cell s2 (no column \"consumption\"), and the \"industry benchmark of 15%\" has no source.",
-      "href": "../slides/day3.html#sareea-summary"
+      "title": "The register lists survivors: mains replaced after two bursts left it",
+      "text": "Who left The register lists survivors: mains replaced after two bursts left it 600 mains in the ground, start of 2022 → 165 replaced after a second burst, moved to a log → 435 in the register what the analysis read The rule that removed mains is the outcome being measured, so the mains that burst most are the ones missing.",
+      "href": "../slides/day3.html#who-is-missing"
     },
     {
       "deck": "day3",
-      "id": "four-checks",
+      "id": "rebuild-cohort",
       "n": 25,
       "session": 3,
-      "title": "All four checks fail, each with its evidence",
-      "text": "Four checks All four checks fail, each with its evidence Check Result Evidence Reruns as delivered fail KeyError: \"consumption\" is not a column Every number traced to output fail 21.4, 19.6 and -8.2% appear nowhere Outside numbers sourced fail The 15% benchmark has no source Method fits the question fail Bills measure what the meters register, not what people use",
-      "href": "../slides/day3.html#four-checks"
+      "title": "Rebuild the cohort, and count each main only while it was in service",
+      "text": "The fix Rebuild the cohort, and count each main only while it was in service reg = register.assign(km_years=register.length_km * 5) rep = replaced.assign(km_years=replaced.length_km * (replaced.replaced_year - 2021)) full = pd.concat([reg, rep]) g = full.groupby(\"material\") rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum() The cohort. Every main in service at the start of 2022 counts once. A replaced main counts only for its years in service.",
+      "href": "../slides/day3.html#rebuild-cohort"
     },
     {
       "deck": "day3",
-      "id": "duty-to-verify",
+      "id": "ranking-reverses",
       "n": 26,
       "session": 3,
-      "title": "Verifying assistant output before use is a duty, not a courtesy",
-      "text": "The national guideline Verifying assistant output before use is a duty, not a courtesy Identify content generated with generative AI Check it for factual accuracy, especially in official reports Verify generated code before using or running it Source SDAIA's Generative AI Guidelines for Government, in its sections on reliability and on users' responsibilities.",
-      "href": "../slides/day3.html#duty-to-verify"
+      "title": "Counted with the mains that left, cast iron bursts most",
+      "text": "The result Counted with the mains that left, cast iron bursts most Bursts per 100 km a year Register only Whole cohort Share replaced Cast iron 6.7 24.8 32.0% Ductile iron 7.8 16.0 19.4% PVC 10.4 21.8 29.2% The reversal. Cast iron moves from the lowest burst rate to the highest. The register alone would have sent the renewal budget to PVC first.",
+      "href": "../slides/day3.html#ranking-reverses"
     },
     {
       "deck": "day3",
-      "id": "verification-note",
+      "id": "selection-family",
       "n": 27,
       "session": 3,
-      "title": "A verification note says what may be used, what may not, and what next",
-      "text": "The deliverable A verification note says what may be used, what may not, and what next Status Not verified: do not use the summary May be used Billed m3 per account in Al-Nakheel rose from 25.8 to 28.7 (+11.5%) after the smart meters May not be used The 8.2% fall, the 15% benchmark, the roll-out advice Next Measure use another way (night flow at the district meter), against districts without smart meters",
-      "href": "../slides/day3.html#verification-note"
+      "title": "Three ways the outcome chooses the rows you receive",
+      "text": "The family Three ways the outcome chooses the rows you receive Survivorship Units removed by the outcome before the data were drawn: mains replaced after bursts Self-selection Units chose the group compared: households that joined a water-saving programme Selection on the outcome Only units with one result were measured: a survey of closed complaints only One structure. In all three, whether a row is in the data depends on the outcome, or on something that drives it.",
+      "href": "../slides/day3.html#selection-family"
     },
     {
       "deck": "day3",
-      "id": "hosted-models",
+      "id": "questions-to-ask",
       "n": 28,
       "session": 3,
-      "title": "A hosted model may analyse synthetic data; Ghadeer's real extracts stay inside",
-      "text": "In the lab A hosted model may analyse synthetic data; Ghadeer's real extracts stay inside The stretch sends the same prompt to a free hosted open-weight model, and you verify its answer the same way Without a key, the lab returns Sareea's recorded answer and says so Classification. Billing and contact extracts are Restricted: they do not go to a public assistant. The course data is synthetic, which is why it may.",
-      "href": "../slides/day3.html#hosted-models"
+      "title": "Ask four questions of any received analysis before its numbers",
+      "text": "The reviewer's questions Ask four questions of any received analysis before its numbers Which units were in the population at the start? Which left before the data were drawn, and when? Is leaving linked to the outcome? Do records of the leavers exist: a log, an archive, closed accounts? No records? Say so in the note, bound the result, or withdraw the claim.",
+      "href": "../slides/day3.html#questions-to-ask"
     },
     {
       "deck": "day3",
-      "id": "check-assistant",
+      "id": "selection-note",
       "n": 29,
       "session": 3,
-      "title": "What do you do with this summary?",
-      "text": "Checkpoint What do you do with this summary? An assistant's notebook runs, and its summary's three numbers all appear in the output. The summary concludes that smart meters \"cut leakage in Al-Nakheel by nine points\". Withhold it: the numbers are right but the method measures billing, not leakage Accept it: every number traces to the output Accept it once a chart is added Reject it because an assistant wrote it",
-      "href": "../slides/day3.html#check-assistant"
+      "title": "The review note names the missing units, the reversal and the fix",
+      "text": "The note The review note names the missing units, the reversal and the fix Note M1 · critical Cell m2 reads the register only, so the mains replaced after two bursts are missing. Cast iron looks soundest at 6.7 bursts per 100 km a year; with the replaced mains it is 24.8, the highest, and the renewal order reverses. Fix: rebuild the cohort from the register and the replacement log, divide bursts by km-years, and rank the materials again with an interval for each.",
+      "href": "../slides/day3.html#selection-note"
+    },
+    {
+      "deck": "day3",
+      "id": "check-selection",
+      "n": 30,
+      "session": 3,
+      "title": "What do you ask first?",
+      "text": "Checkpoint What do you ask first? A received analysis: of the smart meters installed three years ago and still in service, 98% read correctly, so the meters are reliable. How many meters from that batch were removed as faulty, and are they counted? Is 98% far enough above the supplier's figure to be significant? Did a second analyst check the reads? Would a chart by district make the result clearer?",
+      "href": "../slides/day3.html#check-selection"
     },
     {
       "deck": "day3",
       "id": "lab-3-3",
-      "n": 30,
+      "n": 31,
       "session": 3,
-      "title": "Verify the assistant's analysis",
-      "text": "Lab 3.3 · 25 min Verify the assistant's analysis Rerun an assistant-generated analysis, find where it fails and write a verification note. D3_3_rerun_assistant_generated.ipynb Read the prompt and the summary the assistant gave 3 min Rerun the notebook 5 min Where it fails: four checks 9 min Write the verification note 6 min Label the assistant's part 2 min ✱ Stretch: Ask a free hosted model for the same analysis and verify its answer",
+      "title": "The mains that left the register",
+      "text": "Lab 3.3 · 25 min The mains that left the register Rerun a mains analysis that reads only the pipes still in service, rebuild the cohort with the replacement log, show the renewal order reverse, and write the review note. D3_3_selection_traps.ipynb Read the received analysis and its claim 3 min Rerun it on the register 4 min Rebuild the cohort with the replacement log 8 min Recompute the rates and compare the order 4 min Name the selection in four received claims 3 min Write the review note 3 min ✱ Stretch: An interval for each rate: does the new order survive the noise?",
       "href": "../slides/day3.html#lab-3-3"
     },
     {
       "deck": "day3",
       "id": "s4",
-      "n": 31,
+      "n": 32,
       "session": 4,
       "title": "Review notes people act on",
       "text": "Session 4 Review notes people act on Rewrite a vague note as problem, consequence and fix Order notes by consequence for the decision Recommend the kind of analysis the request needed 04",
@@ -1119,16 +1146,16 @@
     {
       "deck": "day3",
       "id": "weak-strong-note",
-      "n": 32,
+      "n": 33,
       "session": 4,
       "title": "A note gets acted on when it names the problem, the consequence and the fix",
-      "text": "One note, twice A note gets acted on when it names the problem, the consequence and the fix Weak \"The join looks off.\" Acted on Problem: cell c2 joins repairs on the district name; rows spelt \"Al Wurud\" are dropped. Consequence: about a third of Al-Wurud's repairs vanish from the count. Fix: join on a district code and assert the row count.",
+      "text": "One note, twice A note gets acted on when it names the problem, the consequence and the fix Weak \"The join looks off.\" Acted on Problem: cell c2 joins repairs on the district name; rows spelt \"District-D2\" are dropped. Consequence: about a third of District D2's repairs vanish from the count. Fix: join on a district code and assert the row count.",
       "href": "../slides/day3.html#weak-strong-note"
     },
     {
       "deck": "day3",
       "id": "note-parts",
-      "n": 33,
+      "n": 34,
       "session": 4,
       "title": "Three parts, each a full sentence",
       "text": "The parts Three parts, each a full sentence Problem Where, and exactly what: the cell, the line, the number Consequence What it does to the number or the decision, in points or in the choice Fix An action: \"join on the code\", not \"consider the join\" Tone. Write about the analysis, not the analyst: \"cell c3 compares\" rather than \"you compared\".",
@@ -1137,16 +1164,16 @@
     {
       "deck": "day3",
       "id": "ranked-notes",
-      "n": 34,
+      "n": 35,
       "session": 4,
       "title": "Eight notes, ranked by what they do to the decision",
-      "text": "The order Eight notes, ranked by what they do to the decision Rank Note Consequence 1 Success measured as leaks found Reverses the decision 2 Before-after with no comparison Adds about 1.8 points, past the rule 3 to 6 The unsourced 15%; estimates as actual reads; the join; no interval A wrong or unverifiable number 7, 8 Chart axis; the spelling in the export Cosmetic, or a cause handled elsewhere",
+      "text": "The order Eight notes, ranked by what they do to the decision Rank Note Consequence 1 Success measured as leaks found Reverses the decision 2 Before-after with no comparison Adds about 1.8 points, past the rule 3 Mains register read without the replaced mains Reverses the renewal order 4 to 6 The unsourced norm of 15; the join; no interval A wrong or unverifiable number 7, 8 Chart axis; the spelling in the export Cosmetic, or a cause handled elsewhere Critical first. Each of the first three notes changes what the director should decide. The cosmetic notes still go in, last.",
       "href": "../slides/day3.html#ranked-notes"
     },
     {
       "deck": "day3",
       "id": "verdict-first",
-      "n": 35,
+      "n": 36,
       "session": 4,
       "title": "A review opens with its verdict on the decision",
       "text": "The first lines A review opens with its verdict on the decision For the director The recommendation to buy loggers does not hold. Measured on water lost against the other districts, detection cut non-revenue water by 2.3 points, below the 3-point rule; the analysis counted leaks found and compared the wrong months. The junior analyst will rerun it with the fixes below before the capital committee meets.",
@@ -1155,34 +1182,34 @@
     {
       "deck": "day3",
       "id": "recommend-kind",
-      "n": 36,
+      "n": 37,
       "session": 4,
       "title": "A review can conclude that the request needed another kind of analysis",
-      "text": "After the review A review can conclude that the request needed another kind of analysis Sareea's request asked a causal question and got a description of bills The right answer is a causal analysis against districts without smart meters, on a measure of use Sometimes the right recommendation is no analysis yet: the data cannot reach the question by the date In the capstone defence You recommend the kind of analysis, and defend it when the sponsor changes a constraint.",
+      "text": "After the review A review can conclude that the request needed another kind of analysis The logger request needs a causal analysis against the other districts, not a count of leaks found The mains request needs a description of the whole cohort, not a model: a rate per km-year answers it Sometimes the right recommendation is no analysis yet: the data cannot reach the question by the date In the capstone defence You recommend the kind of analysis, and defend it when the sponsor changes a constraint.",
       "href": "../slides/day3.html#recommend-kind"
     },
     {
       "deck": "day3",
       "id": "capstone-brief",
-      "n": 37,
+      "n": 38,
       "session": 4,
-      "title": "Hima Municipality's permits backlog doubled: frame it, plan it, review an analysis of it",
-      "text": "Capstone kickoff Hima Municipality's permits backlog doubled: frame it, plan it, review an analysis of it Sponsor: Fahda Al-Bishr, director of permits: \"Should we hire six more plan reviewers?\" Data: 3,600 synthetic applications, an inventory, and an assistant-drafted analysis to review Hand in: a framing card, a two-page plan, ranked review notes, in a public repository 8 + 10 minutes: the talk, during which the sponsor changes a constraint, then the defence",
+      "title": "A municipality's permits backlog doubled: frame it, plan it, review an analysis of it",
+      "text": "Capstone kickoff A municipality's permits backlog doubled: frame it, plan it, review an analysis of it Sponsor: the director of permits: \"Should we hire six more plan reviewers?\" Data: 3,600 synthetic applications, an inventory, and a colleague's analysis to review Hand in: a framing card, a two-page plan, ranked review notes, in a public repository 8 + 10 minutes: the talk, during which the sponsor changes a constraint, then the defence",
       "href": "../slides/day3.html#capstone-brief"
     },
     {
       "deck": "day3",
       "id": "check-notes",
-      "n": 38,
+      "n": 39,
       "session": 4,
       "title": "Which note will the author act on?",
-      "text": "Checkpoint Which note will the author act on? Four notes on the same flaw in Sareea's analysis, which treats estimated bills as actual reads. \"What about estimated reads?\" \"Use actual reads only.\" \"You have overstated the change.\" \"Cell s2 averages estimated bills as reads, so the change mixes billing timing with metering; recompute on actual reads and report the estimated share.\"",
+      "text": "Checkpoint Which note will the author act on? Four notes on the same flaw in the mains analysis, which reads only the mains still in service. \"What about the mains that were replaced?\" \"Add the replacement log.\" \"You have made cast iron look too good.\" \"Cell m2 reads the register only, so replaced mains are missing and the renewal order reverses; rebuild the cohort with the replacement log.\"",
       "href": "../slides/day3.html#check-notes"
     },
     {
       "deck": "day3",
       "id": "lab-3-4",
-      "n": 39,
+      "n": 40,
       "session": 4,
       "title": "Notes that get acted on",
       "text": "Lab 3.4 · 25 min Notes that get acted on Rewrite review notes so each states the problem, its consequence and a fix, rank them, and choose the review target of the capstone. D3_4_rewrite_review_notes.ipynb Read the eight weak notes 3 min Rewrite each: problem, consequence, fix 12 min Rank by consequence 4 min Tutor feedback and one revision 4 min Open the capstone brief 2 min ✱ Stretch: Write the summary paragraph a manager reads first",
@@ -1191,19 +1218,19 @@
     {
       "deck": "day3",
       "id": "wrap-up",
-      "n": 40,
+      "n": 41,
       "session": 4,
       "title": "Three things to keep",
-      "text": "Day 3 · wrap-up Three things to keep Rerun, then read Run the analysis, reconcile every sentence with its output, then score five areas. Rank by consequence A flaw that flips the decision goes first, whatever order you found it in. Verify, label, then use Assistant output passes four checks and carries its label before anyone acts on it.",
+      "text": "Day 3 · wrap-up Three things to keep Rerun, then read Run the analysis, reconcile every sentence with its output, then score five areas. Rank by consequence A flaw that flips the decision goes first, whatever order you found it in. Ask who left Before the numbers, ask which units left the data and whether the outcome made them leave.",
       "href": "../slides/day3.html#wrap-up"
     },
     {
       "deck": "day3",
       "id": "next",
-      "n": 41,
+      "n": 42,
       "session": 4,
-      "title": "Capstone day: Hima Municipality's permits backlog",
-      "text": "Next Capstone day: Hima Municipality's permits backlog Read labs/capstone/BRIEF.md, start your repository from labs/capstone/README.md, and draft the framing card. Bring questions for the sponsor.",
+      "title": "Capstone day: the municipality's permits backlog",
+      "text": "Next Capstone day: the municipality's permits backlog Read labs/capstone/BRIEF.md, start your repository from labs/capstone/README.md, and draft the framing card. Bring questions for the sponsor.",
       "href": "../slides/day3.html#next"
     },
     {
@@ -1238,8 +1265,8 @@
       "id": "the-brief",
       "n": 4,
       "session": 0,
-      "title": "Hima Municipality: the permits backlog doubled after applications moved online",
-      "text": "The case Hima Municipality: the permits backlog doubled after applications moved online Fahda Al-Bishr, director of permitsShould we hire six more plan reviewers? Tell me what to do. Daifallah Al-Juaid, head of plan reviewMany online applications arrive without the documents we need, and files go back to applicants, sometimes twice. permits.csv: 3,600 synthetic applications of one year inventory.json: what data exist, who holds them, how long they take review/backlog_analysis.py: an analysis drafted with an assistant, to review",
+      "title": "A municipality's permits backlog doubled after applications moved online",
+      "text": "The case A municipality's permits backlog doubled after applications moved online Director of permitsShould we hire six more plan reviewers? Tell me what to do. Head of plan reviewMany online applications arrive without the documents we need, and files go back to applicants, sometimes twice. permits.csv: 3,600 synthetic applications of one year inventory.json: what data exist, who holds them, how long they take review/backlog_analysis.py: a colleague's analysis, to review",
       "href": "../slides/capstone.html#the-brief"
     },
     {
@@ -1293,7 +1320,7 @@
       "n": 10,
       "session": 0,
       "title": "A practice constraint change: what happens to your plan?",
-      "text": "Practise it now A practice constraint change: what happens to your plan? Fahda Al-BishrThe council has frozen hiring for this year. Whatever you recommend must work with the reviewers we have. Does the decision still exist? Which options are left? Does the kind of analysis change: from a causal question about staff to a description of where time is lost? What stays the same in your plan, and why?",
+      "text": "Practise it now A practice constraint change: what happens to your plan? Director of permitsThe council has frozen hiring for this year. Whatever you recommend must work with the reviewers we have. Does the decision still exist? Which options are left? Does the kind of analysis change: from a causal question about staff to a description of where time is lost? What stays the same in your plan, and why?",
       "href": "../slides/capstone.html#practice-change"
     },
     {

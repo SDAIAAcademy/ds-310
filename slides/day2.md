@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.1.0"
+version: "2027.2.0"
 deck: "day2"
 day: 2
 language: "en"
@@ -28,8 +28,8 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 *Today*
 
 - **Session 1 · How the data are made**: Meter reads become bills through estimates, billing cycles and meter swaps, and each step can mislead
-- **Session 2 · Metrics and proxies**: A metric tree is a set of proxies; under a target, each one can be gamed
-- **Session 3 · Analysis plans**: Data, method, threats and the result that would change the decision, fixed before outcomes are seen
+- **Session 2 · Proxies and the outcome that matters**: The outcome a decision needs often arrives late; the proxy that stands in for it must be checked, and guarded once it carries a target
+- **Session 3 · Analysis plans for observational questions**: Without randomisation, the plan fixes the data, the comparison, the threats and the deciding result before any outcome is seen
 - **Session 4 · Threats to validity**: What could make the answer wrong: selection, regression to the mean, measurement change and more
 
 #### [day2#review-day1] Which card is ready to plan from?
@@ -38,9 +38,9 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 
 **Question:** Four drafts for the metering engineer's logger request. Which one could a peer plan from without asking anything?
 
-- A. "Should Ghadeer buy loggers for Al-Rawdah next year? Buy if detection cut non-revenue water by 3 points or more in Al-Wurud against the other districts."
-- B. "Analyse how many leaks the loggers found in Al-Wurud."
-- C. "Should Ghadeer buy loggers if detection works?"
+- A. "Should the utility buy loggers for District D1 next year? Buy if detection cut non-revenue water by 3 points or more in District D2 against the other districts."
+- B. "Analyse how many leaks the loggers found in District D2."
+- C. "Should the utility buy loggers if detection works?"
 - D. "Build a model of leak risk by district."
 
 ### Session 1: How the data are made
@@ -76,18 +76,18 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 6. The bulk meter gives district input for the calendar month
 7. Non-revenue water is input minus billed
 
-#### [day2#estimated-bills] Al-Hamra estimates one bill in six, and estimates miss the summer
+#### [day2#estimated-bills] District D4 estimates one bill in six, and estimates miss the summer
 
 *Step 3*
 
 | Item | Value |
 | --- | --- |
-| Al-Hamra | 16.4% |
-| Al-Rawdah | 4.3% |
-| Al-Salam | 3.2% |
-| Al-Shifa | 2.9% |
-| Al-Wurud | 2.4% |
-| Al-Nakheel | 2.3% |
+| District D4 | 16.4% |
+| District D1 | 4.3% |
+| District D5 | 3.2% |
+| District D6 | 2.9% |
+| District D2 | 2.4% |
+| District D3 | 2.3% |
 
 - An estimate is the **average of the last three actual reads**
 - It does not follow the summer rise, so summer bills come in low
@@ -97,24 +97,24 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 
 *Step 2*
 
-**4.29 → 0.85** standard deviation of monthly non-revenue water in Al-Salam, months 1 to 12, in points: raw, then bills rescaled to 30 days
+**4.29 → 0.85** standard deviation of monthly non-revenue water in District D5, months 1 to 12, in points: raw, then bills rescaled to 30 days
 
 - The bulk meter measures a calendar month; the bill measures a reading period
 - A 35-day bill in a 30-day month makes the district look tight
 - Rescaling each bill to 30 days removes about four fifths of the swing
 
-#### [day2#smart-meter-step] Smart meters raised Al-Nakheel's bills by measuring, not by use
+#### [day2#smart-meter-step] Smart meters raised District D3's bills by measuring, not by use
 
 *Step 1*
 
 | Billed per account per 30 days, year 2 against year 1 | Change |
 | --- | --- |
-| Al-Nakheel, smart meters from month 13 | +12.1% |
+| District D3, smart meters from month 13 | +12.1% |
 | The other five districts | -1.6% |
 
 - Old mechanical meters miss about **1.5% more each year**
 - New meters bill water the old ones missed: **apparent losses** fall
-- This is why Al-Nakheel had the lowest non-revenue water on Day 1
+- This is why District D3 had the lowest non-revenue water on Day 1
 
 #### [day2#ask-the-engineer] The engineer knows what the documents leave out
 
@@ -122,7 +122,7 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 
 **You:** How is the district input measured, and has anything changed with those meters?
 
-**Metering engineer (good example):** The Al-Wurud bulk meter was over-reading for a few months. It was recalibrated in month 13.
+**Metering engineer (good example):** The District D2 bulk meter was over-reading for a few months. It was recalibrated in month 13.
 
 **You:** When is a repair job closed?
 
@@ -137,7 +137,7 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 flowchart LR
   S1["1. Water passes the customer meter"] --> S2["2. Reader visits ..."]
   S2 --> S3["3. Read taken, or estimate ..."]
-  M3(["⚠ Estimates: 16.4% of Al-Hamra bills"]) -.- S3
+  M3(["⚠ Estimates: 16.4% of District D4 bills"]) -.- S3
   M2(["⚠ Cycle 27 to 35 days: sd 4.29 raw, 0.85 rescaled"]) -.- S2
   M1(["⚠ Smart meters: billed +12.1% against -1.6%"]) -.- S1
 ```
@@ -148,9 +148,9 @@ Mermaid text renders in a Mermaid viewer or in draw.io; the lab writes it for yo
 
 *Checkpoint*
 
-**Question:** From month 13, Al-Wurud's crews search for leaks with acoustic loggers. Recorded leaks in Al-Wurud triple. A manager says "the network there is getting worse".
+**Question:** From month 13, District D2's crews search for leaks with acoustic loggers. Recorded leaks in District D2 triple. A manager says "the network there is getting worse".
 
-- A. The network in Al-Wurud is deteriorating
+- A. The network in District D2 is deteriorating
 - B. The loggers have already cut water loss threefold
 - C. The repair records are unreliable and should be ignored
 - D. The crews are searching; whether less water is lost must be read from non-revenue water
@@ -170,26 +170,25 @@ Map the meter-to-bill process and mark where the data can mislead: a Mermaid pro
 - [ ] Save the map (2 min)
 - [ ] ✱ Stretch: Add a fourth mark on the leak-repair work order
 
-### Session 2: Metrics and proxies
+### Session 2: Proxies and the outcome that matters
 
-#### [day2#s2] Metrics and proxies
+#### [day2#s2] Proxies and the outcome that matters
 
 *Session 2*
 
-- Trace a goal to the proxies a metric tree uses for it
-- Recognise the four ways a proxy fails under pressure
-- Propose guardrail metrics that expose the gaming
+- Tell the outcome a decision needs from the proxy that stands in for it
+- Check from past data whether a proxy tracks its outcome, and see the link break under a target
+- Write a framing card that names the outcome, the proxy, its check and a guardrail
 
-#### [day2#metric-tree] Ghadeer's metric tree runs from a goal to leaves people can move
+#### [day2#outcome-or-proxy] The decision needs an outcome; the number at hand is often a proxy
 
-*The given*
+*The outcome and its stand-in*
 
-1. **Goal** Little loss, good service
-2. **Outcomes** Non-revenue water · customer service
-3. **Leaves** Repair time · leaks found · estimated share · first-contact resolution · handling minutes
-
-- From month 13, two leaves became **targets**: repair time of 3 days or less; first-contact resolution of 85% or more
-- A leaf is a **proxy**: it stands for the goal while nobody pushes on it
+| Decision | Outcome it needs | Proxy at hand | Outcome known |
+| --- | --- | --- | --- |
+| Call-centre contract | No further contact within 30 days | Call marked resolved | 30 days later |
+| Repair crews | Days from report to final fix | Days from job created to job closed | When no reopening follows |
+| Leak detection | Water lost | Leaks found | Months later |
 
 #### [day2#goodhart-four] A proxy fails under pressure in four ways
 
@@ -202,6 +201,16 @@ Map the meter-to-bill process and mark where the data can mislead: a Mermaid pro
 
 > **The original law.** An observed regularity tends to collapse once pressure is placed on it for control.
 
+#### [day2#proxy-earns-place] A proxy earns its place by tracking the outcome in past data
+
+*The check*
+
+- **12.1%** contact again within 30 days after a call marked resolved, months 1 to 12
+- **78.2%** contact again within 30 days after a call not marked resolved
+
+- Check it in data from before anyone was paid on the proxy
+- Tracking the outcome is necessary, not enough: the action must move both in the same way
+
 #### [day2#repair-time-gamed] Repair time halved; the customer's wait did not
 
 *The first target*
@@ -210,18 +219,28 @@ Map the meter-to-bill process and mark where the data can mislead: a Mermaid pro
 | --- | --- | --- |
 | Median days, job created to job closed (the target) | 4 | 2 |
 | Jobs reopened after closure | 5.6% | 25.7% |
-| Mean days, customer report to job created | 0.25 | 1.81 |
 | Mean days, customer report to final fix | 4.85 | 5.17 |
+| Correlation of the target with the customer's wait, per job | 0.67 | 0.27 |
 
-#### [day2#fcr-gamed] More calls were marked resolved, and more customers called again
+#### [day2#fcr-gamed] More calls were marked resolved, and fewer customers were settled
 
 *The second target*
 
-- **73.5 → 85.9%** contacts marked resolved
-- **22.7 → 26.6%** contacts followed by another within 7 days
-- **7.7 → 6.6** average handling minutes
+- **73.5 → 86.1%** contacts marked resolved (the proxy)
+- **70.4 → 67.0%** contacts with no further contact within 30 days (the outcome)
+- **12.1 → 25.6%** contact again within 30 days after a resolved mark
 
-> **Two changes in one month.** The target and a shorter call script both started in month 13 (Lab 1.3): the repeat rise has two candidate causes.
+> **Two changes in month 13:** the target and a shorter call script (Lab 1.3).
+
+#### [day2#outcome-arrives-late] The outcome arrives late: the card says when, and what to watch until then
+
+*Time*
+
+1. **Day 0** Call ends: the proxy is known
+2. **Day 30** Repeat or not: the outcome is known
+3. **Week 4** Contract decision
+
+- Contacts of the last 30 days are **not yet scored**: unknown, not settled
 
 #### [day2#guardrails] A guardrail is a second metric that worsens when the first is gamed
 
@@ -230,7 +249,7 @@ Map the meter-to-bill process and mark where the data can mislead: a Mermaid pro
 | Guardrail | Guards | Behaviour it exposes | Before → after |
 | --- | --- | --- | --- |
 | Jobs reopened after closure | Repair time | Closing before the leak is fixed | 5.6 → 25.7% |
-| Contacts followed by another within 7 days | First-contact resolution | Marking a call resolved when the customer must call again | 22.7 → 26.6% |
+| Contacts followed by another within 30 days | First-contact resolution | Marking a call resolved when the customer must call again | 29.6 → 33.0% |
 
 #### [day2#good-guardrail] A good guardrail is hard to game in the same move
 
@@ -240,58 +259,55 @@ Map the meter-to-bill process and mark where the data can mislead: a Mermaid pro
 - **Different owner.** Someone other than the people under the target produces it: the customer's next call
 - **Closer to the goal.** It measures what the customer or the network lives with: report to final fix
 
-> **Pointer.** Writing the definition of each metric (grain, filters, owner) is DS-307, Day 1.
+> **Pointer.** DS-307 puts a guardrail beside the drivers of a metric tree, with an owner and a direction; these three tests apply there too.
 
-#### [day2#tree-annotated] The annotated tree shows each failure and its guardrail on one page
+#### [day2#card-names-proxy] The revised card measures the outcome and names the proxy with its check
 
 *The deliverable*
 
 ```text
-# file: out/metric_tree_annotated.mmd
-flowchart TD
-  nrw --> repair_time["Median days, job created to closed
-     ⚠ adversarial: closed at first visit, jobs created later"]
-  nrw --> leaks_found["Leaks found per month
-     ⚠ causal: searching harder raises the count"]
-  service --> fcr["First-contact resolution
-     ⚠ adversarial: marked resolved for the bonus"]
-  GR1{{"Guardrail: jobs reopened, %"}} -.- repair_time
-  GR2{{"Guardrail: repeat within 7 days, %"}} -.- fcr
+# file: out/card_2_2.md
+Variable: contacts with no further contact within 30 days
+Rule: keep the target only if that share is 70% or more
+Proxy: first-contact resolution (marked resolved)
+Check: repeats 12.1% after a resolved mark, 78.2% without (year 1)
+Limit: under the bonus, the mark predicts much less (25.6%)
+Guardrail: repeats within 30 days, reported monthly
 ```
 
-#### [day2#check-proxies] Which guardrail fits this target?
+#### [day2#check-proxies] Which evidence lets a proxy stand in for the outcome?
 
 *Checkpoint*
 
-**Question:** Ghadeer sets readers a new target: 98% of meters read on the scheduled day. Which guardrail best exposes gaming of it?
+**Question:** The utility wants to pay leak crews on "leaks repaired within 48 hours", because water lost is known only from the yearly balance. Which evidence best supports using the proxy?
 
-- A. Number of reader visits per day
-- B. Size of the correction at the next actual read, by reader
-- C. Share of meters read on the scheduled day, by district
-- D. Readers' own notes on access problems
+- A. Repairs within 48 hours rose by a third last year
+- B. In past years, with nobody paid for speed, districts that repaired faster lost less water
+- C. Crew supervisors agree that speed matters most
+- D. The measure is easy to compute weekly from the job system
 
-#### [day2#lab-2-2] Stress-test the metric tree
+#### [day2#lab-2-2] Does the proxy track the outcome?
 
 Lab 2.2 · 25 min
 
-Stress-test the water-loss and customer-service metric tree for gaming, label each failure, and add two guardrails with the behaviour each prevents.
+Test whether first-contact resolution and repair time tracked the outcomes customers live with before the targets, show where the link broke, and rewrite the framing card around the outcome.
 
-[D2_2_stress_test_water.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_2_stress_test_water.ipynb)
+[D2_2_proxy_and_outcome.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_2_proxy_and_outcome.ipynb)
 
-- [ ] Read the tree and the date the targets started (3 min)
-- [ ] Repair time before and after the target (6 min)
-- [ ] First-contact resolution and repeat contacts (6 min)
-- [ ] Label each gamed metric with its mechanism (4 min)
-- [ ] Two guardrails and the behaviour each prevents (6 min)
-- [ ] ✱ Stretch: A guardrail for estimated reads inside non-revenue water
+- [ ] Read the draft card: which line is a proxy? (3 min)
+- [ ] Before the target: does the proxy predict the 30-day outcome? (6 min)
+- [ ] After the target: the proxy against the outcome (6 min)
+- [ ] Repair time against the customer's wait (5 min)
+- [ ] Rewrite the card: outcome, proxy, check and guardrail (5 min)
+- [ ] ✱ Stretch: A guardrail for estimated bills inside non-revenue water
 
-### Session 3: Analysis plans
+### Session 3: Analysis plans for observational questions
 
-#### [day2#s3] Analysis plans
+#### [day2#s3] Analysis plans for observational questions
 
 *Session 3*
 
-- Write an analysis plan with data, method and threats to validity
+- Write an analysis plan for an observational question with data, comparison and threats to validity
 - Compute what change the available data can detect
 - State in advance the result that would change the decision
 
@@ -310,15 +326,13 @@ Stress-test the water-loss and customer-service metric tree for gaming, label ea
 
 #### [day2#fixed-before] Choices made after seeing the data bend the answer, even without fishing
 
-*Why before*
+*Recall · DS-205 pre-registration*
 
 - Which months, which districts, raw or rescaled, mean or median: each choice is a fork
 - Made after looking, each fork drifts toward the result someone hoped for
 - Gelman and Loken: a multiple-comparisons problem arises even with **one analysis and no conscious fishing**
 
-- **In Lab 2.3.** You do not compute the effect of detection. You write the method, the threshold and the exclusions first.
-
-> **Recap.** DS-205 pre-registers an experiment; here the same discipline covers any analysis.
+> **Recall.** DS-205 pre-registers an experiment, where randomisation supplies the comparison. An observational plan fixes the same choices in advance and must also choose its comparison.
 
 #### [day2#plan-data-grain] Ask for the grain the method needs, not the rows the system holds
 
@@ -330,15 +344,15 @@ Stress-test the water-loss and customer-service metric tree for gaming, label ea
 | Billing reads | Billed m3 and billing days as district-month totals: no names, mobiles or national IDs | 2 days |
 | Pipe network, road works | Not needed for this question | 8 and 15 days |
 
-#### [day2#plan-method] Compare Al-Wurud with the other districts, and skip the months that mix effects
+#### [day2#plan-method] Compare District D2 with the other districts, and skip the months that mix effects
 
-*Method*
+*Method · recap of DS-303*
 
-1. **Before: months 1 to 9** Al-Wurud and five districts
+1. **Before: months 1 to 9** District D2 and five districts
 2. **Months 10 to 14 left out** meter drift, recalibration, detection starting
 3. **After: months 15 to 24** the same districts
 
-Difference in differences: Al-Wurud's change minus the other districts' change, bills rescaled to 30 days.
+Difference in differences (DS-303 teaches it in full): District D2's change minus the other districts' change, bills rescaled to 30 days.
 
 #### [day2#detectable-change] With raw bills the plan cannot see the 3 points it needs
 
@@ -359,7 +373,7 @@ Difference in differences: Al-Wurud's change minus the other districts' change, 
 *The deciding result*
 
 - **Vague.** "If detection shows a meaningful effect, consider extending it."
-- **Deciding.** "Below 3 points, or an interval that reaches 0: do not buy. 3 points or more: buy for Al-Rawdah (39.3%) and consider Al-Hamra."
+- **Deciding.** "Below 3 points, or an interval that reaches 0: do not buy. 3 points or more: buy for District D1 (39.3%) and consider District D4."
 
 #### [day2#plan-rubric] A rule check catches missing parts; a reader judges the rest
 
@@ -379,7 +393,7 @@ U.score_plan(plan)
 
 *Checkpoint*
 
-**Question:** An analyst computes non-revenue water for all six districts, sees which districts moved like Al-Wurud before month 13, and then writes into the plan that those two are the comparison.
+**Question:** An analyst computes non-revenue water for all six districts, sees which districts moved like District D2 before month 13, and then writes into the plan that those two are the comparison.
 
 - A. Two comparison districts are too few
 - B. Pre-period data should never be looked at
@@ -417,7 +431,7 @@ Write a plan for a framed question, including the result that would change the d
 
 | Threat | The question | Threat | The question |
 | --- | --- | --- | --- |
-| Selection | Chosen in a way linked to the outcome? | Construct | Does the metric still mean what it meant? |
+| Selection | Chosen, or kept, in a way linked to the outcome? | Construct | Does the metric still mean what it meant? |
 | Regression to the mean | Picked because it was extreme? | Missing or merged | Are events lost or merged? |
 | History | Did something else change at once? | Spillover | Does one unit affect the others? |
 | Measurement change | Did the way of measuring change? | Forking paths | Choices made after seeing the data? |
@@ -425,18 +439,18 @@ Write a plan for a framed question, including the result that would change the d
 
 #### [day2#regression-to-mean] The district picked for its worst month improves next month on its own
 
-*In the data*
+*Recall DS-205, in the data*
 
 - **-3.42** points: next-month change of the district with the highest non-revenue water, months 1 to 12
 - **+0.33** points: next-month change of all districts in the same months
 
-> **Plan A.** Al-Wurud was chosen because it was highest in month 12. Part of its fall would have happened with no detection at all.
+> **Plan A.** District D2 was chosen because it was highest in month 12. Part of its fall would have happened with no detection at all.
 
 #### [day2#measurement-change] Plan A's "before" months were inflated by a meter fault
 
 *Measurement change*
 
-| Non-revenue water, bills rescaled to 30 days | Al-Wurud | Other districts |
+| Non-revenue water, bills rescaled to 30 days | District D2 | Other districts |
 | --- | --- | --- |
 | Months 1 to 9 | 31.5% | 29.0% |
 | Months 10 to 12 (bulk meter over-reading) | 36.2% | 29.1% |
@@ -446,13 +460,13 @@ Write a plan for a framed question, including the result that would change the d
 
 *History*
 
-- Active detection in Al-Wurud
-- Bulk-meter recalibration in Al-Wurud
-- Smart meters in Al-Nakheel
+- Active detection in District D2
+- Bulk-meter recalibration in District D2
+- Smart meters in District D3
 - Repair-time and first-contact targets everywhere
 - A shorter call script in the contact centre
 
-- **What a comparison answers.** Changes shared by every district cancel out. Changes in one district, such as Al-Nakheel's meters, distort the comparison: run it with and without that district.
+- **What a comparison answers.** Changes shared by every district cancel out. Changes in one district, such as District D3's meters, distort the comparison: run it with and without that district.
 
 #### [day2#construct-threat] Plan B measures the target with the metric the target corrupted
 
@@ -475,7 +489,7 @@ Write a plan for a framed question, including the result that would change the d
 
 *The swap*
 
-**Reviewer:** 1. Measurement change: you use months 10 to 12 as "before", and the bulk meter over-read then. 2. History: Al-Nakheel's smart meters change one comparison district. 3. Seasonality: the periods hold different months.
+**Reviewer:** 1. Measurement change: you use months 10 to 12 as "before", and the bulk meter over-read then. 2. History: District D3's smart meters change one comparison district. 3. Seasonality: the periods hold different months.
 
 **Author (good example):** Agreed on 1 and 2. On 3: both periods compare against districts measured in the same months, so seasonality cancels.
 
@@ -483,11 +497,11 @@ Write a plan for a framed question, including the result that would change the d
 
 *Checkpoint*
 
-**Question:** A plan compares Al-Nakheel's non-revenue water, bills rescaled to 30 days, in year 1 (27.7%) and year 2 (19.0%), after the smart meters, and concludes that the meters cut leakage.
+**Question:** A plan compares District D3's non-revenue water, bills rescaled to 30 days, in year 1 (27.7%) and year 2 (19.0%), after the smart meters, and concludes that the meters cut leakage.
 
 - A. Measurement change: the new meters bill water the old ones missed
 - B. Small sample: twelve months each side are too few
-- C. Regression to the mean: Al-Nakheel was picked for a bad month
+- C. Regression to the mean: District D3 was picked for a bad month
 - D. Seasonality: summer months differ
 
 #### [day2#lab-2-4] Three threats each
@@ -510,11 +524,11 @@ Swap plans with a peer and list each other's three main threats, after doing the
 *Day 2 · wrap-up*
 
 - **Know how it is made.** Estimates, billing cycles and meter swaps move non-revenue water without a drop saved.
-- **Targets bend proxies.** Pair every target with a guardrail that worsens when it is gamed.
+- **Check the proxy.** Frame the outcome; keep a proxy only while past data show it tracks the outcome, and guard it.
 - **Plan, then look.** Method, exclusions, detectable change and the deciding result are fixed before the outcome.
 
 #### [day2#next] Day 3: Review others' work
 
 *Next*
 
-Tomorrow you review three analyses by the junior analyst and one by the assistant Sareea. Bring your threat list from Lab 2.4: it is the start of a review checklist.
+Tomorrow you review analyses received from colleagues, including one that lost the units that failed. Bring your threat list from Lab 2.4: it is the start of a review checklist.
