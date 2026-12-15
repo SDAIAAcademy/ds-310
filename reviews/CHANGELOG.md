@@ -36,3 +36,4 @@
 - Review fixes: `plan-method` is labelled a recap of DS-303 (difference in differences), `regression-to-mean`
   a recall of DS-205 and `classification-levels` a recall of FN-106. Day 3 table and code slides gain a one-line
   reading each, for second-language readers (1,939 words on slides without tables and code, was 1,738).
+  `q-proxy-04` says why each wrong option is a real loss.

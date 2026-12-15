@@ -708,10 +708,10 @@
       ],
       "explanation": "Apparent losses are water used but not billed, such as meter error or unauthorised use; the others are water that leaves the network.",
       "misconceptions": [
-        "Water physically lost is a real loss",
-        "Water physically lost is a real loss",
+        "A burst main lets water leave the network before any meter: a real loss",
+        "A service-pipe leak loses water before the customer's meter records it: a real loss",
         "",
-        "Water physically lost is a real loss"
+        "An overflowing tank spills water the utility produced and nobody used: a real loss"
       ],
       "lo": [
         "LO3"
