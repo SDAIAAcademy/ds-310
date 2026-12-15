@@ -1,5 +1,9 @@
 # Changes
 
+## 2027.2.1 (2026-12-15)
+
+- Notes: `outcome-or-proxy` (day 2, session 2) recalls DS-207, which checks a proxy label by group at equal need, and says what this session asks instead.
+
 ## 2027.2.0 (2026-12-14)
 
 - Prerequisites: AE-201 Machine Learning Foundations and Model Evaluation replaces DS-204; DS-205 stays; DS-303 added, whose difference in differences the plans and Labs 1.1 and 2.3 use (recapped on `plan-method`).
