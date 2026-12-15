@@ -51,6 +51,7 @@
     <tr><td><b>Inference</b></td><td>Claims match evidence, uncertainty stated</td><td>Some overreach</td><td>Claims what the data cannot show</td></tr>
     <tr><td><b>Communication</b></td><td>The reader acts correctly</td><td>Misleading in part</td><td>Misleads</td></tr>
   </table>
+  <div class="callout note mt"><b>Evidence for each score.</b> Score each area against its anchors, and write one sentence of evidence for it. A score without evidence is an opinion.</div>
   <aside class="notes"><p>The five areas are those of outcome 5. Anchored levels are what make two reviewers agree: a score without a sentence of evidence is an opinion. DS-407 later turns such a checklist into a team standard; here it is a personal tool.</p></aside>
 </section>
 
@@ -105,6 +106,7 @@ D2    635</code></pre>
     <tr><td>Inference</td><td class="num">0</td><td>Volume read as quality; staff moved on it</td></tr>
     <tr><td>Communication</td><td class="num">0</td><td>Names District D4; the output shows District D5 first</td></tr>
   </table>
+  <div class="callout note mt"><b>Read the low scores together.</b> The analysis answered another question, so its method and its claim fail with it.</div>
   <aside class="notes"><p>The reference score of Lab 3.1. The lab accepts a score within one point per area. Where a participant is two points away, ask for their sentence: usually they read the text and skipped the output.</p></aside>
 </section>
 
@@ -157,6 +159,7 @@ D2    635</code></pre>
     <tr><td>F6</td><td>A chart axis that does not start at zero</td><td>Communication</td></tr>
     <tr><td>F7</td><td>Estimated bills dropped from billed volume</td><td>Data handling</td></tr>
   </table>
+  <div class="callout note mt"><b>Quiet flaws.</b> Three of the seven are in data handling. They are hard to see: the code runs and the numbers look normal.</div>
   <aside class="notes"><p>Every participant's variant of the junior analyst's analysis holds four of these, always with at least one of F1 or F3. F7 also flips the decision on its own (2.34 to 4.16 points in the Lab 3.2 run), so a participant who holds it has more than one decision-flipping flaw to rank first. The pool is public; which four you have is not. Each kind was met on Days 1 and 2: the review uses that domain knowledge.</p></aside>
 </section>
 
@@ -172,6 +175,7 @@ D2    635</code></pre>
   </div>
   <pre class="code mt" data-file="Lab 3.2"><code class="language-python">U.consequence(MY_NUMBER, "F3")
 # clean 2.34 → flawed 4.12 points; decision: do not buy → buy</code></pre>
+  <div class="callout note mt"><b>One flaw at a time.</b> With several flaws present, one flaw can hide what another does to the answer.</div>
   <aside class="notes"><p>Isolating one flaw at a time keeps flaws from masking each other: with F1 present, no flaw changes the printed number, because the headline is about leaks. In real reviews you rarely have the clean version; you estimate the consequence by fixing the flaw and rerunning, as the stretch does.</p></aside>
 </section>
 
@@ -185,6 +189,7 @@ D2    635</code></pre>
     <tr><td>F2 · join drops rows spelt "District-D2"</td><td class="num">2.34</td><td>do not buy</td></tr>
     <tr><td>F6 · chart axis from 20%</td><td class="num">2.34</td><td>do not buy</td></tr>
   </table>
+  <div class="callout note mt"><b>The order.</b> Rank flaws by what each does to the decision, not by the order you found them or the work to fix them.</div>
   <aside class="notes"><p>The Lab 3.2 run of variant 0, the one you demonstrate. F2 drops about a third of District D2's repair rows and changes the effect by nothing: the effect comes from the water balance. A reviewer who leads with F2 because it was the first found has the order wrong.</p></aside>
 </section>
 
@@ -288,6 +293,7 @@ rep = replaced.assign(km_years=replaced.length_km
 full = pd.concat([reg, rep])
 g = full.groupby("material")
 rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
+  <div class="callout note mt"><b>The cohort.</b> Every main in service at the start of 2022 counts once. A replaced main counts only for its years in service.</div>
   <aside class="notes"><p>Lab 3.3, task 3. Two details matter. A replaced main counts only for its years in service, so the denominator is km-years, not length times five. And the cohort is defined at the start of the window: mains laid after 2022 would need their own start year. Check that every main appears once.</p></aside>
 </section>
 
@@ -300,6 +306,7 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
     <tr><td>Ductile iron</td><td class="num">7.8</td><td class="num">16.0</td><td class="num">19.4%</td></tr>
     <tr><td>PVC</td><td class="num">10.4</td><td class="num">21.8</td><td class="num">29.2%</td></tr>
   </table>
+  <div class="callout note mt"><b>The reversal.</b> Cast iron moves from the lowest burst rate to the highest. The register alone would have sent the renewal budget to PVC first.</div>
   <aside class="notes"><p>The group that lost most to the outcome looks best among its survivors. Cast iron and PVC have overlapping intervals (the lab's stretch), so the settled finding is that cast iron is not the soundest, not that it is certainly the worst. Pipe age would be the next question.</p></aside>
 </section>
 
@@ -311,6 +318,7 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
     <div class="card c-amber"><h4>Self-selection</h4><p class="small mb0">Units chose the group compared: households that joined a water-saving programme</p></div>
     <div class="card c-purple"><h4>Selection on the outcome</h4><p class="small mb0">Only units with one result were measured: a survey of closed complaints only</p></div>
   </div>
+  <div class="callout note mt"><b>One structure.</b> In all three, whether a row is in the data depends on the outcome, or on something that drives it.</div>
   <aside class="notes"><p>All three are the same structure: whether a unit is in the data depends on the outcome, or on something that drives it. The survey of closed complaints never hears from the customers whose complaints are still open or who gave up. Session 4 of Day 2 listed selection among the ten threats; here it is met in received work.</p><p>Sources: Hernán, Hernández-Díaz and Robins (2004), A structural approach to selection bias.</p></aside>
 </section>
 
@@ -391,6 +399,7 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
     <tr><td>4 to 6</td><td>The unsourced norm of 15; the join; no interval</td><td>A wrong or unverifiable number</td></tr>
     <tr><td>7, 8</td><td>Chart axis; the spelling in the export</td><td>Cosmetic, or a cause handled elsewhere</td></tr>
   </table>
+  <div class="callout note mt"><b>Critical first.</b> Each of the first three notes changes what the director should decide. The cosmetic notes still go in, last.</div>
   <aside class="notes"><p>The order of the Lab 3.4 solution, which the check accepts when the three critical notes come first and the two cosmetic ones last. The middle four can be argued; ask two participants to defend different orders.</p></aside>
 </section>
 

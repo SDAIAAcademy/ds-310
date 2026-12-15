@@ -33,3 +33,6 @@
   districts are coded District D1 to District D6, and the repairs export's second spelling is `District-D2`. The
   helper module is `labs/water.py` (`WATER_QUICK`, `WATER_PARTICIPANT`); the case slide of day 1 is `utility-case`.
   The data were regenerated with seed 310: only these strings changed.
+- Review fixes: `plan-method` is labelled a recap of DS-303 (difference in differences), `regression-to-mean`
+  a recall of DS-205 and `classification-levels` a recall of FN-106. Day 3 table and code slides gain a one-line
+  reading each, for second-language readers (1,939 words on slides without tables and code, was 1,738).
