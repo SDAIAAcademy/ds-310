@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.2.0"
+version: "2027.2.1"
 deck: "day3"
 day: 3
 language: "en"
