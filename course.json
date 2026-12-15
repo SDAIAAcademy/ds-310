@@ -21,6 +21,7 @@
   "prerequisites": [
     "AE-201 Machine Learning Foundations and Model Evaluation",
     "DS-205 Designing and Reading Experiments",
+    "DS-303 Causal Inference from Observational Data",
     "Has completed at least one analysis for a stakeholder",
     "Reads a notebook in Python or R and reruns it",
     "Setup: a laptop processor with uv, or Google Colab. Nothing downloads a model; a free hosted model key is optional (every tutor cell has a stand-in). Run 00_setup_check before Day 1; see labs/README.md."

@@ -2,7 +2,7 @@
 
 ## 2027.2.0 (2026-12-14)
 
-- Prerequisites: AE-201 Machine Learning Foundations and Model Evaluation replaces DS-204; DS-205 stays.
+- Prerequisites: AE-201 Machine Learning Foundations and Model Evaluation replaces DS-204; DS-205 stays; DS-303 added, whose difference in differences the plans and Labs 1.1 and 2.3 use (recapped on `plan-method`).
 - Changed: day 2, session 2 is now "Proxies and the outcome that matters". A proxy earns its place by tracking the
   outcome in past data, the link breaks under a target, the outcome arrives late, and the card names the proxy, its
   check and a guardrail: `outcome-or-proxy`, `proxy-earns-place`, `outcome-arrives-late`, `card-names-proxy`, a new
