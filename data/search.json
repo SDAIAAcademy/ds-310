@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "engine": "1.0.4",
+  "engine": "1.0.5",
   "build": {
     "at": "2026-12-15T11:42:07Z",
     "version": "2027.2.1",
@@ -141,7 +141,7 @@
       "n": 15,
       "session": 1,
       "title": "Two framing cards (AI-off)",
-      "text": "Lab 1.1 · 25 min Two framing cards (AI-off) Reframe two vague requests as decision questions with an estimand (AI-off): two framing cards that a peer can plan from without further questions. D1_1_reframe_two_vague.ipynb Read the two requests and the baseline numbers 4 min Card 1: decision maker, decision and options 6 min Card 1: estimand and decision rule 6 min Card 2: the same, faster 6 min Peer test: what a planner would still ask 3 min ✱ Stretch: Frame a third request and swap it with a neighbour",
+      "text": "Lab 1.1 · 25 min Two framing cards (AI-off) Reframe two vague requests as decision questions with an estimand (AI-off): two framing cards that a peer can plan from without further questions. Open in Colab Read the two requests and the baseline numbers 4 min Card 1: decision maker, decision and options 6 min Card 1: estimand and decision rule 6 min Card 2: the same, faster 6 min Peer test: what a planner would still ask 3 min ✱ Stretch: Frame a third request and swap it with a neighbour",
       "href": "../slides/day1.html#lab-1-1"
     },
     {
@@ -231,7 +231,7 @@
       "n": 25,
       "session": 2,
       "title": "Eight requests classified",
-      "text": "Lab 1.2 · 25 min Eight requests classified Classify eight requests as descriptive, predictive, causal or unanswerable, name the analysis each needs, and revise when the sponsor changes a constraint. D1_2_classify_eight_requests.ipynb Read the four labels and the eight requests 3 min Classify each request 8 min Name the analysis each one needs 6 min The sponsor changes a constraint: revise 5 min Compare with the key and explain one disagreement 3 min ✱ Stretch: Rewrite the unanswerable request so that data could answer it",
+      "text": "Lab 1.2 · 25 min Eight requests classified Classify eight requests as descriptive, predictive, causal or unanswerable, name the analysis each needs, and revise when the sponsor changes a constraint. Open in Colab Read the four labels and the eight requests 3 min Classify each request 8 min Name the analysis each one needs 6 min The sponsor changes a constraint: revise 5 min Compare with the key and explain one disagreement 3 min ✱ Stretch: Rewrite the unanswerable request so that data could answer it",
       "href": "../slides/day1.html#lab-1-2"
     },
     {
@@ -321,7 +321,7 @@
       "n": 35,
       "session": 3,
       "title": "Interview the operations manager",
-      "text": "Lab 1.3 · 25 min Interview the operations manager Interview a role-played operations manager and record constraints and acceptable evidence: an interview record with the constraints found and the questions left. D1_3_interview_role_played.ipynb Read the request and the stakeholder map 3 min Write six open questions 6 min Interview: a role-play or the stand-in 8 min Record constraints and acceptable evidence 6 min List what you did not ask 2 min ✱ Stretch: Interview the data protection officer about the same request",
+      "text": "Lab 1.3 · 25 min Interview the operations manager Interview a role-played operations manager and record constraints and acceptable evidence: an interview record with the constraints found and the questions left. Open in Colab Read the request and the stakeholder map 3 min Write six open questions 6 min Interview: a role-play or the stand-in 8 min Record constraints and acceptable evidence 6 min List what you did not ask 2 min ✱ Stretch: Interview the data protection officer about the same request",
       "href": "../slides/day1.html#lab-1-3"
     },
     {
@@ -411,7 +411,7 @@
       "n": 45,
       "session": 4,
       "title": "Check and cut one question",
-      "text": "Lab 1.4 · 25 min Check and cut one question Check one question against the data inventory and the deadline and cut its scope until it is answerable in ten business days. D1_4_check_one_question.ipynb Read the card and the data inventory 3 min Days until each dataset is ready 7 min Classification and personal data per dataset 5 min Cut the scope to fit ten business days 7 min Write the scoped card 3 min ✱ Stretch: The sponsor moves the deadline to five business days: cut again",
+      "text": "Lab 1.4 · 25 min Check and cut one question Check one question against the data inventory and the deadline and cut its scope until it is answerable in ten business days. Open in Colab Read the card and the data inventory 3 min Days until each dataset is ready 7 min Classification and personal data per dataset 5 min Cut the scope to fit ten business days 7 min Write the scoped card 3 min ✱ Stretch: The sponsor moves the deadline to five business days: cut again",
       "href": "../slides/day1.html#lab-1-4"
     },
     {
@@ -546,7 +546,7 @@
       "n": 13,
       "session": 1,
       "title": "The meter-to-bill map",
-      "text": "Lab 2.1 · 25 min The meter-to-bill map Map the meter-to-bill process and mark where the data can mislead: a Mermaid process map with three marked points, each with its number from the data. D2_1_map_meter_bill.ipynb Read the briefing pack 5 min Ask the metering engineer three questions 5 min The process as a Mermaid map 5 min Three points where the data mislead, with numbers 8 min Save the map 2 min ✱ Stretch: Add a fourth mark on the leak-repair work order",
+      "text": "Lab 2.1 · 25 min The meter-to-bill map Map the meter-to-bill process and mark where the data can mislead: a Mermaid process map with three marked points, each with its number from the data. Open in Colab Read the briefing pack 5 min Ask the metering engineer three questions 5 min The process as a Mermaid map 5 min Three points where the data mislead, with numbers 8 min Save the map 2 min ✱ Stretch: Add a fourth mark on the leak-repair work order",
       "href": "../slides/day2.html#lab-2-1"
     },
     {
@@ -654,7 +654,7 @@
       "n": 25,
       "session": 2,
       "title": "Does the proxy track the outcome?",
-      "text": "Lab 2.2 · 25 min Does the proxy track the outcome? Test whether first-contact resolution and repair time tracked the outcomes customers live with before the targets, show where the link broke, and rewrite the framing card around the outcome. D2_2_proxy_and_outcome.ipynb Read the draft card: which line is a proxy? 3 min Before the target: does the proxy predict the 30-day outcome? 6 min After the target: the proxy against the outcome 6 min Repair time against the customer's wait 5 min Rewrite the card: outcome, proxy, check and guardrail 5 min ✱ Stretch: A guardrail for estimated bills inside non-revenue water",
+      "text": "Lab 2.2 · 25 min Does the proxy track the outcome? Test whether first-contact resolution and repair time tracked the outcomes customers live with before the targets, show where the link broke, and rewrite the framing card around the outcome. Open in Colab Read the draft card: which line is a proxy? 3 min Before the target: does the proxy predict the 30-day outcome? 6 min After the target: the proxy against the outcome 6 min Repair time against the customer's wait 5 min Rewrite the card: outcome, proxy, check and guardrail 5 min ✱ Stretch: A guardrail for estimated bills inside non-revenue water",
       "href": "../slides/day2.html#lab-2-2"
     },
     {
@@ -744,7 +744,7 @@
       "n": 35,
       "session": 3,
       "title": "A plan for a framed question",
-      "text": "Lab 2.3 · 25 min A plan for a framed question Write a plan for a framed question, including the result that would change the decision, and score it against the rubric. D2_3_write_plan_framed.ipynb Read the card, the inventory and the deadline 3 min Data and method 7 min What change the data can detect 5 min Threats and the result that changes the decision 7 min Score the plan against the rubric 3 min ✱ Stretch: Plan B, if the meter data arrive a week late",
+      "text": "Lab 2.3 · 25 min A plan for a framed question Write a plan for a framed question, including the result that would change the decision, and score it against the rubric. Open in Colab Read the card, the inventory and the deadline 3 min Data and method 7 min What change the data can detect 5 min Threats and the result that changes the decision 7 min Score the plan against the rubric 3 min ✱ Stretch: Plan B, if the meter data arrive a week late",
       "href": "../slides/day2.html#lab-2-3"
     },
     {
@@ -834,7 +834,7 @@
       "n": 45,
       "session": 4,
       "title": "Three threats each",
-      "text": "Lab 2.4 · 25 min Three threats each Swap plans with a peer and list each other's three main threats, after doing the same for two supplied plans. D2_4_swap_plans_peer.ipynb Read the threat catalogue 3 min Plan A: its three main threats 7 min Regression to the mean in the data 5 min Plan B: its three main threats 5 min Swap with your neighbour and list theirs 5 min ✱ Stretch: Rewrite one plan so that its worst threat is answered",
+      "text": "Lab 2.4 · 25 min Three threats each Swap plans with a peer and list each other's three main threats, after doing the same for two supplied plans. Open in Colab Read the threat catalogue 3 min Plan A: its three main threats 7 min Regression to the mean in the data 5 min Plan B: its three main threats 5 min Swap with your neighbour and list theirs 5 min ✱ Stretch: Rewrite one plan so that its worst threat is answered",
       "href": "../slides/day2.html#lab-2-4"
     },
     {
@@ -960,7 +960,7 @@
       "n": 12,
       "session": 1,
       "title": "Score a short notebook",
-      "text": "Lab 3.1 · 25 min Score a short notebook Apply the checklist to a short notebook and score it in five areas, then compare with the reference score. D3_1_apply_checklist_short.ipynb Rerun the short notebook 5 min Score question fit and data handling 6 min Score method and inference 6 min Score communication and the total 4 min Compare with the reference score 4 min ✱ Stretch: Name the one change that would raise the score most",
+      "text": "Lab 3.1 · 25 min Score a short notebook Apply the checklist to a short notebook and score it in five areas, then compare with the reference score. Open in Colab Rerun the short notebook 5 min Score question fit and data handling 6 min Score method and inference 6 min Score communication and the total 4 min Compare with the reference score 4 min ✱ Stretch: Name the one change that would raise the score most",
       "href": "../slides/day3.html#lab-3-1"
     },
     {
@@ -1041,7 +1041,7 @@
       "n": 21,
       "session": 2,
       "title": "Rank the flaws of your variant",
-      "text": "Lab 3.2 · 25 min Rank the flaws of your variant Review a seeded-flaw notebook, a variant of its own for each participant, and rank its flaws by consequence. D3_2_review_seeded_flaw.ipynb Load your variant and rerun it 5 min Find the flaws, cell by cell 9 min Consequence of each, with a recomputed number 6 min Rank by consequence 3 min Check your flags 2 min ✱ Stretch: Fix the top flaw and rerun the analysis",
+      "text": "Lab 3.2 · 25 min Rank the flaws of your variant Review a seeded-flaw notebook, a variant of its own for each participant, and rank its flaws by consequence. Open in Colab Load your variant and rerun it 5 min Find the flaws, cell by cell 9 min Consequence of each, with a recomputed number 6 min Rank by consequence 3 min Check your flags 2 min ✱ Stretch: Fix the top flaw and rerun the analysis",
       "href": "../slides/day3.html#lab-3-2"
     },
     {
@@ -1131,7 +1131,7 @@
       "n": 31,
       "session": 3,
       "title": "The mains that left the register",
-      "text": "Lab 3.3 · 25 min The mains that left the register Rerun a mains analysis that reads only the pipes still in service, rebuild the cohort with the replacement log, show the renewal order reverse, and write the review note. D3_3_selection_traps.ipynb Read the received analysis and its claim 3 min Rerun it on the register 4 min Rebuild the cohort with the replacement log 8 min Recompute the rates and compare the order 4 min Name the selection in four received claims 3 min Write the review note 3 min ✱ Stretch: An interval for each rate: does the new order survive the noise?",
+      "text": "Lab 3.3 · 25 min The mains that left the register Rerun a mains analysis that reads only the pipes still in service, rebuild the cohort with the replacement log, show the renewal order reverse, and write the review note. Open in Colab Read the received analysis and its claim 3 min Rerun it on the register 4 min Rebuild the cohort with the replacement log 8 min Recompute the rates and compare the order 4 min Name the selection in four received claims 3 min Write the review note 3 min ✱ Stretch: An interval for each rate: does the new order survive the noise?",
       "href": "../slides/day3.html#lab-3-3"
     },
     {
@@ -1212,7 +1212,7 @@
       "n": 40,
       "session": 4,
       "title": "Notes that get acted on",
-      "text": "Lab 3.4 · 25 min Notes that get acted on Rewrite review notes so each states the problem, its consequence and a fix, rank them, and choose the review target of the capstone. D3_4_rewrite_review_notes.ipynb Read the eight weak notes 3 min Rewrite each: problem, consequence, fix 12 min Rank by consequence 4 min Tutor feedback and one revision 4 min Open the capstone brief 2 min ✱ Stretch: Write the summary paragraph a manager reads first",
+      "text": "Lab 3.4 · 25 min Notes that get acted on Rewrite review notes so each states the problem, its consequence and a fix, rank them, and choose the review target of the capstone. Open in Colab Read the eight weak notes 3 min Rewrite each: problem, consequence, fix 12 min Rank by consequence 4 min Tutor feedback and one revision 4 min Open the capstone brief 2 min ✱ Stretch: Write the summary paragraph a manager reads first",
       "href": "../slides/day3.html#lab-3-4"
     },
     {

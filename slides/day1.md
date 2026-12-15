@@ -183,7 +183,7 @@ Lab 1.1 · 25 min
 
 Reframe two vague requests as decision questions with an estimand (AI-off): two framing cards that a peer can plan from without further questions.
 
-[D1_1_reframe_two_vague.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_1_reframe_two_vague.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_1_reframe_two_vague.ipynb)
 
 - [ ] Read the two requests and the baseline numbers (4 min)
 - [ ] Card 1: decision maker, decision and options (6 min)
@@ -293,7 +293,7 @@ Lab 1.2 · 25 min
 
 Classify eight requests as descriptive, predictive, causal or unanswerable, name the analysis each needs, and revise when the sponsor changes a constraint.
 
-[D1_2_classify_eight_requests.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_2_classify_eight_requests.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_2_classify_eight_requests.ipynb)
 
 - [ ] Read the four labels and the eight requests (3 min)
 - [ ] Classify each request (8 min)
@@ -397,7 +397,7 @@ Lab 1.3 · 25 min
 
 Interview a role-played operations manager and record constraints and acceptable evidence: an interview record with the constraints found and the questions left.
 
-[D1_3_interview_role_played.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_3_interview_role_played.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_3_interview_role_played.ipynb)
 
 - [ ] Read the request and the stakeholder map (3 min)
 - [ ] Write six open questions (6 min)
@@ -500,7 +500,7 @@ Lab 1.4 · 25 min
 
 Check one question against the data inventory and the deadline and cut its scope until it is answerable in ten business days.
 
-[D1_4_check_one_question.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_4_check_one_question.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_4_check_one_question.ipynb)
 
 - [ ] Read the card and the data inventory (3 min)
 - [ ] Days until each dataset is ready (7 min)

@@ -153,7 +153,7 @@ Lab 3.1 · 25 min
 
 Apply the checklist to a short notebook and score it in five areas, then compare with the reference score.
 
-[D3_1_apply_checklist_short.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_1_apply_checklist_short.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_1_apply_checklist_short.ipynb)
 
 - [ ] Rerun the short notebook (5 min)
 - [ ] Score question fit and data handling (6 min)
@@ -263,7 +263,7 @@ Lab 3.2 · 25 min
 
 Review a seeded-flaw notebook, a variant of its own for each participant, and rank its flaws by consequence.
 
-[D3_2_review_seeded_flaw.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_2_review_seeded_flaw.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_2_review_seeded_flaw.ipynb)
 
 - [ ] Load your variant and rerun it (5 min)
 - [ ] Find the flaws, cell by cell (9 min)
@@ -376,7 +376,7 @@ Lab 3.3 · 25 min
 
 Rerun a mains analysis that reads only the pipes still in service, rebuild the cohort with the replacement log, show the renewal order reverse, and write the review note.
 
-[D3_3_selection_traps.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_3_selection_traps.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_3_selection_traps.ipynb)
 
 - [ ] Read the received analysis and its claim (3 min)
 - [ ] Rerun it on the register (4 min)
@@ -470,7 +470,7 @@ Lab 3.4 · 25 min
 
 Rewrite review notes so each states the problem, its consequence and a fix, rank them, and choose the review target of the capstone.
 
-[D3_4_rewrite_review_notes.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_4_rewrite_review_notes.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_4_rewrite_review_notes.ipynb)
 
 - [ ] Read the eight weak notes (3 min)
 - [ ] Rewrite each: problem, consequence, fix (12 min)

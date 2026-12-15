@@ -35,22 +35,22 @@ Slides: https://sdaiaacademy.github.io/ds-310/slides/day1.md
   - Separate the decision behind a request from the topic it names
   - State an estimand with population, variable, contrast and summary
   - Write a decision rule a peer can apply without asking you
-  - [Lab 1.1: Two framing cards (AI-off) (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_1_reframe_two_vague.ipynb)
+  - [Lab 1.1: Two framing cards (AI-off)](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_1_reframe_two_vague.ipynb)
 - **Session 2: Question types**
   - Classify a request as descriptive, predictive, causal or unanswerable
   - Match each type to description, an experiment, a causal analysis, a model or no analysis
   - Change the recommendation when a constraint changes
-  - [Lab 1.2: Eight requests classified (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_2_classify_eight_requests.ipynb)
+  - [Lab 1.2: Eight requests classified](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_2_classify_eight_requests.ipynb)
 - **Session 3: Interviewing a stakeholder**
   - Map decision makers, users and affected groups for a request
   - Ask open questions that surface constraints and acceptable evidence
   - Record what was said apart from what was assumed
-  - [Lab 1.3: Interview the operations manager (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_3_interview_role_played.ipynb)
+  - [Lab 1.3: Interview the operations manager](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_3_interview_role_played.ipynb)
 - **Session 4: Feasibility and scope**
   - Estimate when each dataset in a plan can be ready
   - Apply classification, sharing time limits and minimisation to a data request
   - Cut a question's scope until it fits the deadline
-  - [Lab 1.4: Check and cut one question (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_4_check_one_question.ipynb)
+  - [Lab 1.4: Check and cut one question](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D1_4_check_one_question.ipynb)
 
 ### Day 2: Know the domain, plan the work
 
@@ -60,22 +60,22 @@ Slides: https://sdaiaacademy.github.io/ds-310/slides/day2.md
   - Read a briefing pack and an expert interview for how a metric is produced
   - Draw the meter-to-bill process as a diagram
   - Mark where the data can mislead, with a number from the data
-  - [Lab 2.1: The meter-to-bill map (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_1_map_meter_bill.ipynb)
+  - [Lab 2.1: The meter-to-bill map](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_1_map_meter_bill.ipynb)
 - **Session 2: Proxies and the outcome that matters**
   - Tell the outcome a decision needs from the proxy that stands in for it
   - Check from past data whether a proxy tracks its outcome, and see the link break under a target
   - Write a framing card that names the outcome, the proxy, its check and a guardrail
-  - [Lab 2.2: Does the proxy track the outcome? (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_2_proxy_and_outcome.ipynb)
+  - [Lab 2.2: Does the proxy track the outcome?](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_2_proxy_and_outcome.ipynb)
 - **Session 3: Analysis plans for observational questions**
   - Write an analysis plan for an observational question with data, comparison and threats to validity
   - Compute what change the available data can detect
   - State in advance the result that would change the decision
-  - [Lab 2.3: A plan for a framed question (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_3_write_plan_framed.ipynb)
+  - [Lab 2.3: A plan for a framed question](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_3_write_plan_framed.ipynb)
 - **Session 4: Threats to validity**
   - Name the main threats to the validity of a plan
   - Show regression to the mean in data chosen for being extreme
   - Rank threats by how much they could change the decision
-  - [Lab 2.4: Three threats each (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_4_swap_plans_peer.ipynb)
+  - [Lab 2.4: Three threats each](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D2_4_swap_plans_peer.ipynb)
 
 ### Day 3: Review others' work
 
@@ -85,22 +85,22 @@ Slides: https://sdaiaacademy.github.io/ds-310/slides/day3.md
   - Rerun an analysis before judging it
   - Apply a checklist of five areas from question fit to communication
   - Score an analysis so another reviewer would score it alike
-  - [Lab 3.1: Score a short notebook (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_1_apply_checklist_short.ipynb)
+  - [Lab 3.1: Score a short notebook](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_1_apply_checklist_short.ipynb)
 - **Session 2: Finding the flaws that matter**
   - Locate seeded flaws cell by cell
   - Measure each flaw's consequence with a recomputed number
   - Rank flaws by their effect on the decision
-  - [Lab 3.2: Rank the flaws of your variant (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_2_review_seeded_flaw.ipynb)
+  - [Lab 3.2: Rank the flaws of your variant](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_2_review_seeded_flaw.ipynb)
 - **Session 3: Survivorship and selection traps**
   - Ask of any received analysis which units were in the population and which left before the data were drawn
   - Rebuild the full cohort from the records of the units that left, and recompute the result
   - Name survivorship, self-selection and selection on the outcome in received claims
-  - [Lab 3.3: The mains that left the register (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_3_selection_traps.ipynb)
+  - [Lab 3.3: The mains that left the register](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_3_selection_traps.ipynb)
 - **Session 4: Review notes people act on**
   - Rewrite a vague note as problem, consequence and fix
   - Order notes by consequence for the decision
   - Recommend the kind of analysis the request needed
-  - [Lab 3.4: Notes that get acted on (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_4_rewrite_review_notes.ipynb)
+  - [Lab 3.4: Notes that get acted on](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_4_rewrite_review_notes.ipynb)
 
 ### Capstone: Capstone: the permits backlog, framed and defended
 
@@ -185,4 +185,4 @@ A framing card, analysis plan and peer review for a second synthetic case (a mun
 
 SDAIA Academy · Data Science Track · Problem Framing and Analytical Review
 
-Course version 2027.2.1 · engine 1.0.4 · built 2026-12-15 · commit 8dfe69e
+Course version 2027.2.1 · engine 1.0.5 · built 2026-12-15 · commit 8dfe69e
