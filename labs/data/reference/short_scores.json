@@ -9,6 +9,6 @@
   "data_handling": "Counts contacts, but districts have different numbers of accounts and access issues.",
   "method": "No rate per account and no measure of service such as repeat contacts.",
   "inference": "Volume of contacts read as quality of service.",
-  "communication": "The text names Al-Hamra as highest; the rerun shows Al-Salam (707) above Al-Hamra (705)."
+  "communication": "The text names District D4 as highest; the rerun shows District D5 (707) above District D4 (705)."
  }
 }

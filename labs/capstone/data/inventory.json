@@ -4,7 +4,7 @@
   {
    "id": "permits",
    "name": "Permit applications and decisions",
-   "holder": "Hima Municipality",
+   "holder": "The municipality",
    "classification": "Restricted",
    "access_business_days": 1,
    "personal_data": [
@@ -17,7 +17,7 @@
   {
    "id": "reviewer_rota",
    "name": "Plan reviewers' rota and leave",
-   "holder": "Hima Municipality",
+   "holder": "The municipality",
    "classification": "Restricted",
    "access_business_days": 3,
    "personal_data": [

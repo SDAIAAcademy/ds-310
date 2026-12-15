@@ -8,7 +8,7 @@
 #
 # Day 1 · Session 1 (Requests are not questions) · 25 min.
 #
-# Two managers of Ghadeer Water Company sent vague requests. You turn each into a framing card: who decides, between
+# Two managers of a fictional water utility with six districts (the case organisation) sent vague requests. You turn each into a framing card: who decides, between
 # which options, the estimand (population, variable, contrast, intercurrent events, summary), the decision rule, who is
 # affected and whether personal data are needed at all. A peer must be able to plan from the card without asking you.
 #
@@ -36,12 +36,12 @@ if IN_COLAB:
     os.chdir("/content/ds-310/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("ghadeer.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("water.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import pandas as pd
-import ghadeer as U
+import water as U
 
 # %% [markdown]
 # ## 1 · The two requests and the baseline numbers (4')
@@ -76,7 +76,7 @@ except NotImplementedError:
     base = pd.DataFrame({"nrw_pct": R["nrw_last12"], "estimated_pct": R["estimated_share"]})
 print(base)
 U.check(abs(base.loc["D1", "nrw_pct"] - U.reference("numbers")["nrw_last12"]["D1"]) < 0.05, "non-revenue water matches")
-U.check(base.estimated_pct.idxmax() == "D4", "Al-Hamra (D4) has the most estimated bills")
+U.check(base.estimated_pct.idxmax() == "D4", "District D4 has the most estimated bills")
 
 # %% [markdown]
 # 🔍 Request R4 says the pilot "found lots of leaks". Is the number of leaks found the thing the company wants, or a
@@ -93,8 +93,8 @@ def card1_part_one() -> dict:
     # BEGIN SOLUTION
     return {
         "decision_maker": "Director of non-revenue water, with the capital committee",
-        "decision": "Should Ghadeer buy acoustic loggers for active leak detection in Al-Rawdah and Al-Hamra next year?",
-        "options": ["Buy loggers for both districts", "Buy loggers for Al-Rawdah only",
+        "decision": "Should the utility buy acoustic loggers for active leak detection in District D1 and District D4 next year?",
+        "options": ["Buy loggers for both districts", "Buy loggers for District D1 only",
                     "Do not buy: keep repairing leaks on customer reports, as now"],
     }
     # END SOLUTION
@@ -124,11 +124,11 @@ def card1_part_two() -> dict:
         "estimand": {
             "population": "District-months of the six districts, months 1 to 24",
             "variable": "Non-revenue water in percent of system input, bills rescaled to 30 days",
-            "contrast": "Al-Wurud with active detection (from month 13) against the five districts without it",
-            "intercurrent": "The Al-Wurud bulk meter was recalibrated in month 13: compare from month 13 on, not with months 10 to 12",
+            "contrast": "District D2 with active detection (from month 13) against the five districts without it",
+            "intercurrent": "The District D2 bulk meter was recalibrated in month 13: compare from month 13 on, not with months 10 to 12",
             "summary": "Difference in differences of mean non-revenue water, in percentage points",
         },
-        "decision_rule": "Buy loggers for a district if detection cut non-revenue water by at least 3 points in Al-Wurud "
+        "decision_rule": "Buy loggers for a district if detection cut non-revenue water by at least 3 points in District D2 "
                          "and the district's own non-revenue water is above 25%",
         "affected": ["Customers in the districts, who face interruptions during repairs", "Repair crews",
                      "The capital budget, which funds either loggers or mains renewal"],
@@ -160,17 +160,17 @@ def card2() -> dict:
     # BEGIN SOLUTION
     return {
         "decision_maker": "Billing manager",
-        "decision": "Should Ghadeer book a second reading visit for Al-Hamra accounts whose meters the reader cannot reach?",
+        "decision": "Should the utility book a second reading visit for District D4 accounts whose meters the reader cannot reach?",
         "options": ["Book a second visit for every account with an estimated bill",
                     "Move hard-to-reach meters to the property boundary", "Do nothing: keep estimating, as now"],
         "estimand": {
-            "population": "Al-Hamra accounts billed in months 13 to 24",
+            "population": "District D4 accounts billed in months 13 to 24",
             "variable": "Whether a bill is estimated, and the correction at the next actual read in m3",
             "contrast": "Accounts with a meter-access problem against accounts without one",
             "intercurrent": "Accounts that closed or changed meter in the period are left out and counted",
             "summary": "Share of bills estimated, in percent, and the mean correction per estimated bill",
         },
-        "decision_rule": "Book second visits if more than 10% of Al-Hamra bills are estimated",
+        "decision_rule": "Book second visits if more than 10% of District D4 bills are estimated",
         "affected": ["Customers who receive estimated bills, often older residents", "Meter readers", "The billing team"],
         "personal_data_needed": False,
         "personal_data_note": "Account IDs and read types are enough; names, mobiles and national IDs are not needed",
@@ -201,7 +201,7 @@ for name, c in cards.items():
 U.check(not U.card_gaps(card1), "card 1 leaves a planner no questions")
 if card2_:
     U.check(not U.card_gaps(card2_), "card 2 leaves a planner no questions")
-print("Al-Hamra estimated share:", base.loc["D4", "estimated_pct"], "% → rule threshold 10%")
+print("District D4 estimated share:", base.loc["D4", "estimated_pct"], "% → rule threshold 10%")
 
 # %% [markdown]
 # ## ✱ Stretch · R5, the smart meters
@@ -213,11 +213,11 @@ print("Al-Hamra estimated share:", base.loc["D4", "estimated_pct"], "% → rule 
 def card3() -> dict:
     # BEGIN SOLUTION
     return {
-        "decision_maker": "Director of non-revenue water and customer operations", "decision": "Should Ghadeer replace mechanical meters with smart meters in Al-Hamra next year?",
+        "decision_maker": "Director of non-revenue water and customer operations", "decision": "Should the utility replace mechanical meters with smart meters in District D4 next year?",
         "options": ["Replace all meters", "Replace meters older than eight years", "Do not replace"],
-        "estimand": {"population": "Al-Nakheel accounts, months 1 to 24, against accounts of the other districts",
+        "estimand": {"population": "District D3 accounts, months 1 to 24, against accounts of the other districts",
                      "variable": "Billed m3 per account rescaled to 30 days, and district non-revenue water",
-                     "contrast": "With smart meters (Al-Nakheel from month 13) against mechanical meters",
+                     "contrast": "With smart meters (District D3 from month 13) against mechanical meters",
                      "intercurrent": "Seasonal rise in summer: compare the same months of the two years",
                      "summary": "Difference in differences of billed m3 per account and of non-revenue water, in percent and points"},
         "decision_rule": "Replace if billed water rises by at least 5% at the same real use, which pays for the meters",

@@ -3,12 +3,12 @@
   {
    "id": "R1",
    "from": "Director of non-revenue water and customer operations",
-   "text": "Water loss in Al-Rawdah is out of control. I need to know why before the board meets in two weeks."
+   "text": "Water loss in District D1 is out of control. I need to know why before the board meets in two weeks."
   },
   {
    "id": "R2",
    "from": "Billing manager",
-   "text": "Customers in Al-Hamra say their bills are wrong. Can you look into the estimated bills?"
+   "text": "Customers in District D4 say their bills are wrong. Can you look into the estimated bills?"
   },
   {
    "id": "R3",
@@ -18,12 +18,12 @@
   {
    "id": "R4",
    "from": "Metering and leak-repair engineer",
-   "text": "The acoustic-logger pilot in Al-Wurud found lots of leaks. Should we buy loggers for more districts?"
+   "text": "The acoustic-logger pilot in District D2 found lots of leaks. Should we buy loggers for more districts?"
   },
   {
    "id": "R5",
    "from": "Director of non-revenue water and customer operations",
-   "text": "Do the smart meters work? Al-Nakheel's consumption went up after we installed them."
+   "text": "Do the smart meters work? District D3's consumption went up after we installed them."
   }
  ],
  "classify": [
@@ -53,11 +53,11 @@
   },
   {
    "id": "C7",
-   "text": "What share of bills in Al-Hamra were estimated this year?"
+   "text": "What share of bills in District D4 were estimated this year?"
   },
   {
    "id": "C8",
-   "text": "Did the move to smart meters in Al-Nakheel reduce water loss there, compared with similar districts?"
+   "text": "Did the move to smart meters in District D3 reduce water loss there, compared with similar districts?"
   }
  ],
  "constraint_change": {

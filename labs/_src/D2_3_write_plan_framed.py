@@ -37,12 +37,12 @@ if IN_COLAB:
     os.chdir("/content/ds-310/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("ghadeer.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("water.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import json
-import ghadeer as U
+import water as U
 
 # %% [markdown]
 # ## 1 · The card, the inventory, the deadline (3')
@@ -70,7 +70,7 @@ def data_and_method() -> dict:
         "data": ["bulk_supply", "billing_reads"],
         "data_note": "Bulk-meter input by district and month; billed m3 and billing-period days as district-month totals from "
                      "the billing team, so no names, mobiles or national IDs leave the billing system",
-        "method": "Difference in differences: mean non-revenue water in Al-Wurud against the mean of the other five districts, "
+        "method": "Difference in differences: mean non-revenue water in District D2 against the mean of the other five districts, "
                   "months 1 to 9 before against months 15 to 24 after, bills rescaled to 30 days; months 10 to 14 left out "
                   "(bulk-meter drift and its correction, and the start of detection)",
     }
@@ -131,13 +131,13 @@ def threats_and_result() -> dict:
         "detectable_change": f"About {mde['rescaled']} points with bills rescaled to 30 days ({mde['raw']} raw): rescale, or the "
                              "3-point rule cannot be tested",
         "threats": [
-            "Measurement change: the Al-Wurud bulk meter over-read in months 10 to 12; those months are left out",
-            "History: smart meters reached Al-Nakheel in month 13; run the comparison with and without Al-Nakheel",
-            "Selection: Al-Wurud was chosen for a high month; use the full pre-period, not the months just before",
+            "Measurement change: the District D2 bulk meter over-read in months 10 to 12; those months are left out",
+            "History: smart meters reached District D3 in month 13; run the comparison with and without District D3",
+            "Selection: District D2 was chosen for a high month; use the full pre-period, not the months just before",
             "Seasonality: the periods cover different months; compare against districts measured in the same months",
         ],
         "would_change": "If the difference in differences is below 3 points, or its interval reaches 0, do not buy loggers; "
-                        "if it is 3 points or more, buy for Al-Rawdah (39.3%) and consider Al-Hamra",
+                        "if it is 3 points or more, buy for District D1 (39.3%) and consider District D4",
         "timeline": "Days 1 to 2 data (bulk 1 day, billing totals 2 days); days 3 to 6 analysis; day 7 review; day 8 note to the director",
     }
     # END SOLUTION
@@ -179,7 +179,7 @@ print(U.tutor(plan["would_change"], "is my deciding result fixed before the outc
 # %%
 def plan_b() -> str:
     # BEGIN SOLUTION
-    return ("Without billed totals there is no non-revenue water. Deliver on day 8 the leak counts and repair times of Al-Wurud "
+    return ("Without billed totals there is no non-revenue water. Deliver on day 8 the leak counts and repair times of District D2 "
             "as context, labelled as activity, not outcome, and move the decision note to when the totals arrive.")
     # END SOLUTION
 

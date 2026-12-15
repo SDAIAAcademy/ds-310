@@ -37,11 +37,11 @@ if IN_COLAB:
     os.chdir("/content/ds-310/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("ghadeer.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("water.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
-import ghadeer as U
+import water as U
 
 # %% [markdown]
 # ## 1 · The weak notes (3')
@@ -66,17 +66,17 @@ def rewrite() -> list[dict]:
         {"id": "N8", "problem": "Cell c4 measures success as leaks found, which rose 3.4 times, not as water lost",
          "consequence": "The recommendation to buy loggers rests on activity; measured on water, the effect is 2.3 points and the decision is not to buy",
          "fix": "Report the change in non-revenue water against the other districts as the headline, and leaks found as context"},
-        {"id": "N4", "problem": "Cell c3 compares Al-Wurud's months 10 to 12 with 13 to 15, with no comparison districts",
+        {"id": "N4", "problem": "Cell c3 compares District D2's months 10 to 12 with 13 to 15, with no comparison districts",
          "consequence": "The bulk-meter drift and regression to the mean add about 1.8 points, enough to cross the 3-point rule and reverse the decision",
-         "fix": "Use months 1 to 9 against 15 to 24, bills rescaled to 30 days, against the other districts without Al-Nakheel"},
+         "fix": "Use months 1 to 9 against 15 to 24, bills rescaled to 30 days, against the other districts without District D3"},
         {"id": "N7", "problem": "Cell m2 of the mains analysis reads the register only, so the mains replaced after two bursts are missing",
          "consequence": "Cast iron looks the soundest material; with the replaced mains counted it bursts most, and the renewal order reverses",
          "fix": "Rebuild the cohort from the register and the replacement log, and divide bursts by km-years in service"},
         {"id": "N6", "problem": "The mains analysis calls 15 bursts per 100 km a year the usual norm, with no source",
          "consequence": "A number nobody can verify is used to call cast iron sound, and the renewal decision would rest on it",
          "fix": "Remove the norm, or replace it with a sourced figure and its reference"},
-        {"id": "N1", "problem": "Cell c2 joins repairs on the district name, and rows spelt 'Al Wurud' are dropped",
-         "consequence": "About a third of Al-Wurud's repairs vanish from the leaks-found count, so any count-based claim is wrong",
+        {"id": "N1", "problem": "Cell c2 joins repairs on the district name, and rows spelt 'District-D2' are dropped",
+         "consequence": "About a third of District D2's repairs vanish from the leaks-found count, so any count-based claim is wrong",
          "fix": "Normalise the spelling or join on a district code, and assert the row count before and after the join"},
         {"id": "N3", "problem": "The mains analysis states the gap between materials as a fact, with no interval and no count of bursts",
          "consequence": "The reader cannot tell a real gap from chance in a few hundred bursts, so the claim looks more certain than it is",
@@ -84,7 +84,7 @@ def rewrite() -> list[dict]:
         {"id": "N2", "problem": "The chart in cell c6 starts its axis at 20%, which makes a small fall look steep",
          "consequence": "The picture overstates the change for readers who look at the chart rather than the number in the text",
          "fix": "Start the axis at zero, or mark the axis break clearly and print the change on the chart"},
-        {"id": "N5", "problem": "The repairs export spells the district as both 'Al Wurud' and 'Al-Wurud'",
+        {"id": "N5", "problem": "The repairs export spells the district as both 'District-D2' and 'District D2'",
          "consequence": "Cosmetic in the report itself, but it is the cause of the dropped rows of note N1",
          "fix": "Ask the export owner to use one spelling, and keep the join on the district code"},
     ]

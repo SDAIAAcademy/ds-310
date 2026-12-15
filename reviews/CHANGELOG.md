@@ -28,3 +28,8 @@
   `q-select-01` to `q-select-03`, `q-notes-04`, `q-notes-05`); `q-assistant-01` to `q-assistant-03` removed;
   `q-proxy-04` moved to the water balance; `q-notes-02` re-worded.
 - Sources: Fleming and DeMets (1996), Hernán, Hernández-Díaz and Robins (2004), Mangel and Samaniego (1984).
+- Changed: the case organisations are described, not named: "a fictional water utility (the case organisation)", then
+  "the utility"; the capstone's "a municipality", then "the municipality"; the roads office in lower case. The six
+  districts are coded District D1 to District D6, and the repairs export's second spelling is `District-D2`. The
+  helper module is `labs/water.py` (`WATER_QUICK`, `WATER_PARTICIPANT`); the case slide of day 1 is `utility-case`.
+  The data were regenerated with seed 310: only these strings changed.

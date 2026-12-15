@@ -6,9 +6,9 @@
   <aside class="notes"><p>Four sessions, each with a 25-minute lab. Lab 1.1 is done without any assistant, like the supervised framing check of the assessment. The other labs allow a tutor that asks questions; it never writes the framing for you.</p></aside>
 </section>
 
-<section class="slide" id="ghadeer-case" data-lo="LO1">
+<section class="slide" id="utility-case" data-lo="LO1">
   <div class="kicker">The case for three days</div>
-  <h2>Ghadeer Water Company has six districts and many vague requests</h2>
+  <h2>The case organisation: a fictional water utility with six districts and many vague requests</h2>
   <div class="cols cols-2">
     <ul class="bullets">
       <li><b>2,400 accounts</b>, 24 months of bills, district bulk meters, leak repairs and a contact-centre log</li>
@@ -49,9 +49,9 @@ setup complete</code></pre>
   <div class="kicker">The request</div>
   <h2>A request names a worry; a question names a decision</h2>
   <div class="chat">
-    <div class="msg user"><span class="who">Metering engineer, request R4</span>The acoustic-logger pilot in Al-Wurud found lots of leaks. Should we buy loggers for more districts?</div>
+    <div class="msg user"><span class="who">Metering engineer, request R4</span>The acoustic-logger pilot in District D2 found lots of leaks. Should we buy loggers for more districts?</div>
     <div class="msg ai bad"><span class="who">Analyst, first reflex</span>I will count the leaks the loggers found and compare districts.</div>
-    <div class="msg ai good"><span class="who">Analyst, framed</span>Should Ghadeer buy loggers for Al-Rawdah and Al-Hamra next year? Buy if detection cut non-revenue water by at least 3 points in Al-Wurud, relative to the other districts.</div>
+    <div class="msg ai good"><span class="who">Analyst, framed</span>Should the utility buy loggers for District D1 and District D4 next year? Buy if detection cut non-revenue water by at least 3 points in District D2, relative to the other districts.</div>
   </div>
   <aside class="notes"><p>Read the request aloud. Ask the room what the first reflex would produce: a count of leaks found. Then ask who would act on that count, and how. The framed version names a choice, a measure of the outcome and the number at which the choice flips. That is the whole of Session 1 in one exchange.</p></aside>
 </section>
@@ -61,7 +61,7 @@ setup complete</code></pre>
   <h2>Five requests, five missing decisions</h2>
   <table class="t small">
     <tr><th>Request</th><th>From</th><th>What is missing</th></tr>
-    <tr><td>R1 "Water loss in Al-Rawdah is out of control"</td><td>Director</td><td>The choice the board faces</td></tr>
+    <tr><td>R1 "Water loss in District D1 is out of control"</td><td>Director</td><td>The choice the board faces</td></tr>
     <tr><td>R2 "Look into the estimated bills"</td><td>Billing manager</td><td>A threshold for acting</td></tr>
     <tr><td>R3 "Find out what is going on" with repeats</td><td>Service manager</td><td>Everything but the topic</td></tr>
     <tr class="hl"><td>R4 "Should we buy loggers for more districts?"</td><td>Metering engineer</td><td>The outcome: water, not leaks found</td></tr>
@@ -89,11 +89,11 @@ setup complete</code></pre>
     <tr><th>Part</th><th>Question it answers</th><th>R4, framed</th></tr>
     <tr><td><b>Population</b></td><td>Which units, which period?</td><td>District-months of six districts, months 1 to 24</td></tr>
     <tr><td><b>Variable</b></td><td>What is measured on each unit?</td><td>Non-revenue water, % of system input</td></tr>
-    <tr><td><b>Contrast</b></td><td>With what, against what?</td><td>Al-Wurud with detection against five districts without</td></tr>
+    <tr><td><b>Contrast</b></td><td>With what, against what?</td><td>District D2 with detection against five districts without</td></tr>
     <tr><td><b>Intercurrent events</b></td><td>What happens on the way that changes the meaning?</td><td>The bulk meter was recalibrated in month 13</td></tr>
     <tr><td><b>Summary</b></td><td>Which one number?</td><td>Difference in differences, in points</td></tr>
   </table>
-  <aside class="notes"><p>The five attributes come from the ICH E9(R1) addendum on estimands, written for clinical trials and now used well beyond them. Stress the intercurrent event: the Al-Wurud bulk meter over-read for three months and was fixed in the month detection started, so a careless before-after counts a meter repair as a leak saving.</p><p>Sources: ICH E9(R1) Addendum on estimands (2019).</p></aside>
+  <aside class="notes"><p>The five attributes come from the ICH E9(R1) addendum on estimands, written for clinical trials and now used well beyond them. Stress the intercurrent event: the District D2 bulk meter over-read for three months and was fixed in the month detection started, so a careless before-after counts a meter repair as a leak saving.</p><p>Sources: ICH E9(R1) Addendum on estimands (2019).</p></aside>
 </section>
 
 <section class="slide" id="leaks-found-trap" data-lo="LO1">
@@ -101,12 +101,12 @@ setup complete</code></pre>
   <h2>Leaks found is an activity; water lost is the outcome</h2>
   <div class="cols cols-2">
     <div class="bars">
-      <div class="row"><span>Al-Rawdah</span><div class="bar c-coral" style="--w:79%"></div><span class="val">39.3%</span></div>
-      <div class="row"><span>Al-Wurud</span><div class="bar c-teal" style="--w:56%"></div><span class="val">28.0%</span></div>
-      <div class="row"><span>Al-Hamra</span><div class="bar c-amber" style="--w:55%"></div><span class="val">27.7%</span></div>
-      <div class="row"><span>Al-Shifa</span><div class="bar c-cyan" style="--w:54%"></div><span class="val">26.9%</span></div>
-      <div class="row"><span>Al-Salam</span><div class="bar c-cyan" style="--w:45%"></div><span class="val">22.3%</span></div>
-      <div class="row"><span>Al-Nakheel</span><div class="bar c-purple" style="--w:33%"></div><span class="val">16.5%</span></div>
+      <div class="row"><span>District D1</span><div class="bar c-coral" style="--w:79%"></div><span class="val">39.3%</span></div>
+      <div class="row"><span>District D2</span><div class="bar c-teal" style="--w:56%"></div><span class="val">28.0%</span></div>
+      <div class="row"><span>District D4</span><div class="bar c-amber" style="--w:55%"></div><span class="val">27.7%</span></div>
+      <div class="row"><span>District D6</span><div class="bar c-cyan" style="--w:54%"></div><span class="val">26.9%</span></div>
+      <div class="row"><span>District D5</span><div class="bar c-cyan" style="--w:45%"></div><span class="val">22.3%</span></div>
+      <div class="row"><span>District D3</span><div class="bar c-purple" style="--w:33%"></div><span class="val">16.5%</span></div>
     </div>
     <ul class="bullets">
       <li>Non-revenue water, months 13 to 24, from Lab 1.1</li>
@@ -114,7 +114,7 @@ setup complete</code></pre>
       <li>The company pays for water lost, so the variable is <b>non-revenue water</b></li>
     </ul>
   </div>
-  <aside class="notes"><p>The numbers are the Lab 1.1 baseline: mean non-revenue water by district over the last 12 months. Ask why Al-Nakheel is lowest. Someone may guess "fewer leaks"; the real reason (smart meters bill water the old meters missed) is Day 2. Leave it as a puzzle.</p></aside>
+  <aside class="notes"><p>The numbers are the Lab 1.1 baseline: mean non-revenue water by district over the last 12 months. Ask why District D3 is lowest. Someone may guess "fewer leaks"; the real reason (smart meters bill water the old meters missed) is Day 2. Leave it as a puzzle.</p></aside>
 </section>
 
 <section class="slide" id="decision-rule" data-lo="LO1">
@@ -122,10 +122,10 @@ setup complete</code></pre>
   <h2>A decision rule names the number at which the choice changes</h2>
   <div class="cols cols-2">
     <div class="card c-coral"><h4>Not a rule</h4><p class="small mb0">"Buy loggers if detection works well."<br/>"Act if many bills are estimated."</p></div>
-    <div class="card c-teal"><h4>A rule</h4><p class="small mb0">"Buy for a district if detection cut non-revenue water by at least 3 points and the district is above 25%."<br/>"Book second visits if more than 10% of Al-Hamra bills are estimated."</p></div>
+    <div class="card c-teal"><h4>A rule</h4><p class="small mb0">"Buy for a district if detection cut non-revenue water by at least 3 points and the district is above 25%."<br/>"Book second visits if more than 10% of District D4 bills are estimated."</p></div>
   </div>
   <div class="callout tip mt"><b>Why now.</b> A threshold set after the result bends to the result.</div>
-  <aside class="notes"><p>Al-Hamra's estimated share is 16.4% (Lab 1.1): the 10% rule was set before anyone looked. Ask where the thresholds come from: cost (what a district's loggers cost against the water they save), capacity, or policy. If nobody can say, the rule is a placeholder and the card says so. The 16.4% is the Lab 1.1 run over two years.</p></aside>
+  <aside class="notes"><p>District D4's estimated share is 16.4% (Lab 1.1): the 10% rule was set before anyone looked. Ask where the thresholds come from: cost (what a district's loggers cost against the water they save), capacity, or policy. If nobody can say, the rule is a placeholder and the card says so. The 16.4% is the Lab 1.1 run over two years.</p></aside>
 </section>
 
 <section class="slide" id="affected-and-personal-data" data-lo="LO1">
@@ -158,7 +158,7 @@ setup complete</code></pre>
   <div class="kicker">Checkpoint</div>
   <h2>Which gap matters most in this card?</h2>
   <div class="quiz" data-type="single" data-lo="LO1">
-    <p class="lead">The billing manager's card reads: "Measure how accurate Al-Hamra's bills were in 2026, using all billing data, and report the results to management." What should be added first?</p>
+    <p class="lead">The billing manager's card reads: "Measure how accurate District D4's bills were in 2026, using all billing data, and report the results to management." What should be added first?</p>
     <div class="opts">
       <div class="opt" data-why="Treats more data as more answer: the card's problem is that no answer would change anything">A longer period, so the estimate is more precise</div>
       <div class="opt" data-ok>The decision it informs and the number at which that decision changes</div>
@@ -171,7 +171,7 @@ setup complete</code></pre>
 </section>
 
 <section class="slide lab" id="lab-1-1" data-auto="lab" data-lab="1.1">
-  <aside class="notes"><p>AI-off: no assistant, no chat window. Walk the room at minute 10: most will have a decision that is a topic ("water loss in Al-Wurud") rather than a choice. At minute 18, check that the estimand's intercurrent event mentions the bulk-meter recalibration. Anyone who finishes early does the R5 stretch: are smart meters saving water or measuring it?</p></aside>
+  <aside class="notes"><p>AI-off: no assistant, no chat window. Walk the room at minute 10: most will have a decision that is a topic ("water loss in District D2") rather than a choice. At minute 18, check that the estimand's intercurrent event mentions the bulk-meter recalibration. Anyone who finishes early does the R5 stretch: are smart meters saving water or measuring it?</p></aside>
 </section>
 
 <!-- Session 2 -->
@@ -207,7 +207,7 @@ setup complete</code></pre>
       <tr><td>Descriptive</td><td>Inferential</td><td>An "n of 1" analysis</td></tr>
     </table>
   </div>
-  <aside class="notes"><p>The table is from Leek and Peng's one-page article in Science. Ask for a Ghadeer example of the first row: "districts with more loggers have fewer leaks, so loggers prevent leaks" when loggers went where crews already were.</p><p>Sources: Leek and Peng (2015), What is the question? Science 347(6228).</p></aside>
+  <aside class="notes"><p>The table is from Leek and Peng's one-page article in Science. Ask for an example from the utility of the first row: "districts with more loggers have fewer leaks, so loggers prevent leaks" when loggers went where crews already were.</p><p>Sources: Leek and Peng (2015), What is the question? Science 347(6228).</p></aside>
 </section>
 
 <section class="slide" id="which-misleads" data-lo="LO6">
@@ -274,14 +274,14 @@ setup complete</code></pre>
       <li>It assumes a model will be built: no place for "description is enough" or "no analysis"</li>
     </ul>
   </div>
-  <aside class="notes"><p>It also says little about stakeholders, estimands or when to stop. Use CRISP-DM as a map of where framing sits, not as a method of framing. The phase list is in IBM's CRISP-DM guide. Its limit for this course: it presumes a modelling project, while half of Ghadeer's requests need a description or nothing.</p><p>Sources: IBM SPSS Modeler, CRISP-DM Help Overview.</p></aside>
+  <aside class="notes"><p>It also says little about stakeholders, estimands or when to stop. Use CRISP-DM as a map of where framing sits, not as a method of framing. The phase list is in IBM's CRISP-DM guide. Its limit for this course: it presumes a modelling project, while half of the utility's requests need a description or nothing.</p><p>Sources: IBM SPSS Modeler, CRISP-DM Help Overview.</p></aside>
 </section>
 
 <section class="slide" id="check-question-type" data-lo="LO6">
   <div class="kicker">Checkpoint</div>
   <h2>What does this request need?</h2>
   <div class="quiz" data-type="single" data-lo="LO6">
-    <p class="lead">In month 13 Ghadeer moved meter reading in all six districts to a new contractor. The billing manager asks: "Did the new contractor cut the number of estimated bills?" The decision is whether to renew the contract.</p>
+    <p class="lead">In month 13 the utility moved meter reading in all six districts to a new contractor. The billing manager asks: "Did the new contractor cut the number of estimated bills?" The decision is whether to renew the contract.</p>
     <div class="opts">
       <div class="opt" data-why="Answers how many, not what the contractor did: a before-after count mixes the contractor with everything else that changed">A description of estimated bills by month</div>
       <div class="opt" data-why="Assumes the change can still be assigned at random: every district already moved, so no trial is possible">An experiment that randomises districts</div>
@@ -309,7 +309,7 @@ setup complete</code></pre>
     <div class="card c-cyan"><h4>Use</h4><p class="small mb0">Team leaders; the outsourced call-centre supplier</p></div>
     <div class="card c-coral"><h4>Affected</h4><p class="small mb0">Customers who call again; agents whose bonus rides on a target; older customers with estimated bills</p></div>
   </div>
-  <aside class="notes"><p>What goes wrong: only the decider is interviewed, and the affected groups appear for the first time in a complaint. This is the map participants draw before the Lab 1.3 interview, for request R3. The affected column is where the ethics of the analysis live: the agents' bonuses and the older customers in Al-Hamra both shape what a fair answer looks like.</p></aside>
+  <aside class="notes"><p>What goes wrong: only the decider is interviewed, and the affected groups appear for the first time in a complaint. This is the map participants draw before the Lab 1.3 interview, for request R3. The affected column is where the ethics of the analysis live: the agents' bonuses and the older customers in District D4 both shape what a fair answer looks like.</p></aside>
 </section>
 
 <section class="slide" id="open-questions" data-lo="LO3">
@@ -429,11 +429,11 @@ setup complete</code></pre>
   <h2>The burst question wants five datasets; two arrive in time</h2>
   <table class="t small">
     <tr><th>Dataset</th><th>Held by</th><th>Class</th><th class="num">Ready (business days)</th></tr>
-    <tr><td>Leak-repair work orders</td><td>Ghadeer</td><td>Restricted</td><td class="num">1</td></tr>
+    <tr><td>Leak-repair work orders</td><td>The utility</td><td>Restricted</td><td class="num">1</td></tr>
     <tr><td>Daily temperature</td><td>Open data</td><td>Public</td><td class="num">0</td></tr>
-    <tr><td>Billing reads</td><td>Ghadeer</td><td>Restricted</td><td class="num">2</td></tr>
-    <tr class="hl"><td>Pipe network</td><td>Ghadeer</td><td>Secret</td><td class="num">8</td></tr>
-    <tr class="hl"><td>Road-works permits</td><td>Regional Roads Office</td><td>Restricted</td><td class="num">15</td></tr>
+    <tr><td>Billing reads</td><td>The utility</td><td>Restricted</td><td class="num">2</td></tr>
+    <tr class="hl"><td>Pipe network</td><td>The utility</td><td>Secret</td><td class="num">8</td></tr>
+    <tr class="hl"><td>Road-works permits</td><td>Regional roads office</td><td>Restricted</td><td class="num">15</td></tr>
   </table>
   <aside class="notes"><p>From the Lab 1.4 run. Billing reads are ready in time but are dropped for another reason (next slides). Ask the room where the 15 comes from before showing the next slide.</p></aside>
 </section>
@@ -456,11 +456,11 @@ setup complete</code></pre>
   <div class="cols cols-4">
     <div class="card c-coral"><h4>Top Secret</h4><p class="small mb0">Not in an analysis plan with a two-week deadline</p></div>
     <div class="card c-amber"><h4>Secret</h4><p class="small mb0">Pipe network: a security approval, 8 days</p></div>
-    <div class="card c-cyan"><h4>Restricted</h4><p class="small mb0">Billing, repairs, contacts: inside Ghadeer's environment</p></div>
+    <div class="card c-cyan"><h4>Restricted</h4><p class="small mb0">Billing, repairs, contacts: inside the utility's environment</p></div>
     <div class="card c-teal"><h4>Public</h4><p class="small mb0">Open temperature data: no request</p></div>
   </div>
   <div class="callout note mt"><b>Hosted assistants.</b> A Restricted extract does not go to a public assistant.</div>
-  <aside class="notes"><p>The four levels are those of the NDMO Data Classification Policy. The times are Ghadeer's own (synthetic). The callout applies to the tutor cells too: they send only your own draft, and the course data is synthetic.</p><p>Sources: NDMO Data Classification Policy.</p></aside>
+  <aside class="notes"><p>The four levels are those of the NDMO Data Classification Policy. The times are the utility's own (synthetic). The callout applies to the tutor cells too: they send only your own draft, and the course data is synthetic.</p><p>Sources: NDMO Data Classification Policy.</p></aside>
 </section>
 
 <section class="slide" id="minimise-request" data-lo="LO1">
@@ -478,9 +478,9 @@ setup complete</code></pre>
   <div class="kicker">Cutting scope</div>
   <h2>Cut the question until it fits, and say what the cut leaves out</h2>
   <div class="flow v">
-    <div class="step c-coral"><b>Asked (causal)</b>Do road works explain the bursts in Al-Rawdah, and should renewal go to its oldest mains?</div>
+    <div class="step c-coral"><b>Asked (causal)</b>Do road works explain the bursts in District D1, and should renewal go to its oldest mains?</div>
     <div class="arrow">↓</div>
-    <div class="step c-teal"><b>Scoped (descriptive)</b>Have bursts in Al-Rawdah become more frequent over 24 months, and do they follow summer temperatures, enough to justify a renewal study?</div>
+    <div class="step c-teal"><b>Scoped (descriptive)</b>Have bursts in District D1 become more frequent over 24 months, and do they follow summer temperatures, enough to justify a renewal study?</div>
   </div>
   <aside class="notes"><p>Lab 1.4 run: 4.7 repairs a month in year 1, 4.9 in year 2; 4.8 in summer and 4.8 otherwise. The scoped question is smaller and honest about its type. The numbers from the run already hint at the answer: no clear rise, no summer pattern. That is a useful result for the board: it says the renewal decision needs the pipe and road-works data, so request them today.</p></aside>
 </section>
@@ -510,7 +510,7 @@ setup complete</code></pre>
     </div>
     <div class="callout tip why"><b>Why.</b> Minimisation ties the data to the purpose. No part of the burst question needs customers, so no personal field enters the plan.</div>
   </div>
-  <aside class="notes"><p>Answer: leave it out. Hashing is a good control when personal data are needed; here they are not needed at all. The Restricted option is a frequent confusion: Restricted data are used every day inside Ghadeer's environment.</p></aside>
+  <aside class="notes"><p>Answer: leave it out. Hashing is a good control when personal data are needed; here they are not needed at all. The Restricted option is a frequent confusion: Restricted data are used every day inside the utility's environment.</p></aside>
 </section>
 
 <section class="slide lab" id="lab-1-4" data-auto="lab" data-lab="1.4">

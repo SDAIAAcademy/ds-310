@@ -38,13 +38,13 @@ if IN_COLAB:
     os.chdir("/content/ds-310/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("ghadeer.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("water.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import json
 import pandas as pd
-import ghadeer as U
+import water as U
 
 WINDOW = 30  # days: the outcome is "no further contact from the same account within 30 days"
 REF = U.reference("proxy")
@@ -62,7 +62,7 @@ print("gaps the Day 1 checker finds:", U.card_gaps(card) or "none")
 
 # %% [markdown]
 # 🔍 A card can be complete and still frame the wrong number. "Marked resolved" is the agent's judgement at the end of
-# the call. The outcome is whether the customer had to contact Ghadeer again.
+# the call. The outcome is whether the customer had to contact the water utility (the case organisation) again.
 
 # %% [markdown]
 # ## 2 · Before the target: does the proxy predict the outcome? (6')
@@ -218,7 +218,7 @@ print(U.tutor(md, "does this card measure the outcome or the proxy?"))
 # %% [markdown]
 # ## ✱ Stretch · A guardrail for estimated bills
 #
-# Non-revenue water is the outcome for leak work, and it is known only months later. Al-Hamra could lower it on paper
+# Non-revenue water is the outcome for leak work, and it is known only months later. District D4 could lower it on paper
 # by estimating bills generously. Which second number would show it?
 
 # %%
@@ -227,7 +227,7 @@ def estimate_guardrail() -> dict:
     r = U.csv("reads")
     share = 100 * (r.read_type == "estimated").groupby([r.district, r.month > 12]).mean().unstack()
     return {"metric": "Share of bills estimated, by district, %", "guards": "non-revenue water",
-            "al_hamra_year1": round(float(share.loc["D4", False]), 1), "al_hamra_year2": round(float(share.loc["D4", True]), 1)}
+            "d4_year1": round(float(share.loc["D4", False]), 1), "d4_year2": round(float(share.loc["D4", True]), 1)}
     # END SOLUTION
 
 

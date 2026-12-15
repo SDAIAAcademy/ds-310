@@ -3,7 +3,7 @@
 </section>
 
 <section class="slide" id="agenda" data-auto="agenda">
-  <aside class="notes"><p>Four sessions and four labs, all on the synthetic Ghadeer data. Lab 2.1 has a role-played engineer; the trainer plays the metering engineer from the role card, or participants use the stand-in.</p></aside>
+  <aside class="notes"><p>Four sessions and four labs, all on the synthetic data of the case organisation, a fictional water utility. Lab 2.1 has a role-played engineer; the trainer plays the metering engineer from the role card, or participants use the stand-in.</p></aside>
 </section>
 
 <section class="slide" id="review-day1" data-lo="LO1 LO6">
@@ -12,9 +12,9 @@
   <div class="quiz" data-type="single" data-lo="LO1">
     <p class="lead">Four drafts for the metering engineer's logger request. Which one could a peer plan from without asking anything?</p>
     <div class="opts">
-      <div class="opt" data-ok>"Should Ghadeer buy loggers for Al-Rawdah next year? Buy if detection cut non-revenue water by 3 points or more in Al-Wurud against the other districts."</div>
-      <div class="opt" data-why="Names a topic and an activity: leaks found rise with searching, and no number would change a choice">"Analyse how many leaks the loggers found in Al-Wurud."</div>
-      <div class="opt" data-why="A decision with no threshold: 'works' is undefined, so any result can be read either way">"Should Ghadeer buy loggers if detection works?"</div>
+      <div class="opt" data-ok>"Should the utility buy loggers for District D1 next year? Buy if detection cut non-revenue water by 3 points or more in District D2 against the other districts."</div>
+      <div class="opt" data-why="Names a topic and an activity: leaks found rise with searching, and no number would change a choice">"Analyse how many leaks the loggers found in District D2."</div>
+      <div class="opt" data-why="A decision with no threshold: 'works' is undefined, so any result can be read either way">"Should the utility buy loggers if detection works?"</div>
       <div class="opt" data-why="A method in place of a question: a model of leaks does not say what to buy">"Build a model of leak risk by district."</div>
     </div>
     <div class="callout tip why"><b>Why.</b> Only the first names a choice, the outcome that matters and the number at which the choice flips.</div>
@@ -60,15 +60,15 @@
 
 <section class="slide" id="estimated-bills" data-lo="LO3">
   <div class="kicker">Step 3</div>
-  <h2>Al-Hamra estimates one bill in six, and estimates miss the summer</h2>
+  <h2>District D4 estimates one bill in six, and estimates miss the summer</h2>
   <div class="cols cols-2">
     <div class="bars">
-      <div class="row"><span>Al-Hamra</span><div class="bar c-coral" style="--w:82%"></div><span class="val">16.4%</span></div>
-      <div class="row"><span>Al-Rawdah</span><div class="bar c-cyan" style="--w:22%"></div><span class="val">4.3%</span></div>
-      <div class="row"><span>Al-Salam</span><div class="bar c-cyan" style="--w:16%"></div><span class="val">3.2%</span></div>
-      <div class="row"><span>Al-Shifa</span><div class="bar c-cyan" style="--w:15%"></div><span class="val">2.9%</span></div>
-      <div class="row"><span>Al-Wurud</span><div class="bar c-cyan" style="--w:12%"></div><span class="val">2.4%</span></div>
-      <div class="row"><span>Al-Nakheel</span><div class="bar c-cyan" style="--w:12%"></div><span class="val">2.3%</span></div>
+      <div class="row"><span>District D4</span><div class="bar c-coral" style="--w:82%"></div><span class="val">16.4%</span></div>
+      <div class="row"><span>District D1</span><div class="bar c-cyan" style="--w:22%"></div><span class="val">4.3%</span></div>
+      <div class="row"><span>District D5</span><div class="bar c-cyan" style="--w:16%"></div><span class="val">3.2%</span></div>
+      <div class="row"><span>District D6</span><div class="bar c-cyan" style="--w:15%"></div><span class="val">2.9%</span></div>
+      <div class="row"><span>District D2</span><div class="bar c-cyan" style="--w:12%"></div><span class="val">2.4%</span></div>
+      <div class="row"><span>District D3</span><div class="bar c-cyan" style="--w:12%"></div><span class="val">2.3%</span></div>
     </div>
     <ul class="bullets">
       <li>An estimate is the <b>average of the last three actual reads</b></li>
@@ -76,36 +76,36 @@
       <li>The next actual read catches up: the error <b>moves between months</b></li>
     </ul>
   </div>
-  <aside class="notes"><p>Share of bills estimated over the two years, Lab 2.1 exercise 4a. Ask: what does this do to Al-Hamra's non-revenue water in summer? It rises (billed too low), then falls when the catch-up bill arrives. A month-by-month analysis of Al-Hamra reads billing timing as water loss.</p></aside>
+  <aside class="notes"><p>Share of bills estimated over the two years, Lab 2.1 exercise 4a. Ask: what does this do to District D4's non-revenue water in summer? It rises (billed too low), then falls when the catch-up bill arrives. A month-by-month analysis of District D4 reads billing timing as water loss.</p></aside>
 </section>
 
 <section class="slide" id="billing-cycles" data-lo="LO3">
   <div class="kicker">Step 2</div>
   <h2>A "monthly" bill covers 27 to 35 days, and that alone moves the percentage</h2>
   <div class="cols cols-2">
-    <div class="stat center"><div class="big">4.29 → 0.85</div><div class="lbl">standard deviation of monthly non-revenue water in Al-Salam, months 1 to 12, in points: raw, then bills rescaled to 30 days</div></div>
+    <div class="stat center"><div class="big">4.29 → 0.85</div><div class="lbl">standard deviation of monthly non-revenue water in District D5, months 1 to 12, in points: raw, then bills rescaled to 30 days</div></div>
     <ul class="bullets">
       <li>The bulk meter measures a calendar month; the bill measures a reading period</li>
       <li>A 35-day bill in a 30-day month makes the district look tight</li>
       <li>Rescaling each bill to 30 days removes about four fifths of the swing</li>
     </ul>
   </div>
-  <aside class="notes"><p>From Lab 2.1 exercise 4b. Nothing happened in Al-Salam in year 1; all of the raw swing is how the data are made. This number returns in Session 3: with raw bills, a plan cannot detect the 3-point change it needs.</p></aside>
+  <aside class="notes"><p>From Lab 2.1 exercise 4b. Nothing happened in District D5 in year 1; all of the raw swing is how the data are made. This number returns in Session 3: with raw bills, a plan cannot detect the 3-point change it needs.</p></aside>
 </section>
 
 <section class="slide" id="smart-meter-step" data-lo="LO3">
   <div class="kicker">Step 1</div>
-  <h2>Smart meters raised Al-Nakheel's bills by measuring, not by use</h2>
+  <h2>Smart meters raised District D3's bills by measuring, not by use</h2>
   <div class="cols cols-2">
     <table class="t">
       <tr><th>Billed per account per 30 days, year 2 against year 1</th><th class="num">Change</th></tr>
-      <tr class="hl"><td>Al-Nakheel, smart meters from month 13</td><td class="num">+12.1%</td></tr>
+      <tr class="hl"><td>District D3, smart meters from month 13</td><td class="num">+12.1%</td></tr>
       <tr><td>The other five districts</td><td class="num">-1.6%</td></tr>
     </table>
     <ul class="bullets">
       <li>Old mechanical meters miss about <b>1.5% more each year</b></li>
       <li>New meters bill water the old ones missed: <b>apparent losses</b> fall</li>
-      <li>This is why Al-Nakheel had the lowest non-revenue water on Day 1</li>
+      <li>This is why District D3 had the lowest non-revenue water on Day 1</li>
     </ul>
   </div>
   <aside class="notes"><p>Lab 2.1 exercise 4c, actual reads only. This answers yesterday's puzzle and request R5: the smart meters "work" at billing, and say nothing yet about leaks. The other districts drift down slowly as their meters age. Ask: if R5 is framed as "did consumption rise", what does the board conclude? Something false.</p></aside>
@@ -116,7 +116,7 @@
   <h2>The engineer knows what the documents leave out</h2>
   <div class="chat">
     <div class="msg user"><span class="who">You</span>How is the district input measured, and has anything changed with those meters?</div>
-    <div class="msg ai good"><span class="who">Metering engineer</span>The Al-Wurud bulk meter was over-reading for a few months. It was recalibrated in month 13.</div>
+    <div class="msg ai good"><span class="who">Metering engineer</span>The District D2 bulk meter was over-reading for a few months. It was recalibrated in month 13.</div>
     <div class="msg user"><span class="who">You</span>When is a repair job closed?</div>
     <div class="msg ai good"><span class="who">Metering engineer</span>Since the three-day target, crews close the job when they leave the site. If the leak comes back, it is reopened.</div>
   </div>
@@ -129,7 +129,7 @@
   <pre class="code" data-file="out/meter_to_bill.mmd"><code class="language-text">flowchart LR
   S1["1. Water passes the customer meter"] --> S2["2. Reader visits ..."]
   S2 --> S3["3. Read taken, or estimate ..."]
-  M3(["⚠ Estimates: 16.4% of Al-Hamra bills"]) -.- S3
+  M3(["⚠ Estimates: 16.4% of District D4 bills"]) -.- S3
   M2(["⚠ Cycle 27 to 35 days: sd 4.29 raw, 0.85 rescaled"]) -.- S2
   M1(["⚠ Smart meters: billed +12.1% against -1.6%"]) -.- S1</code></pre>
   <p class="small muted">Mermaid text renders in a Mermaid viewer or in draw.io; the lab writes it for you.</p>
@@ -140,9 +140,9 @@
   <div class="kicker">Checkpoint</div>
   <h2>What does the rise in recorded leaks show?</h2>
   <div class="quiz" data-type="single" data-lo="LO3">
-    <p class="lead">From month 13, Al-Wurud's crews search for leaks with acoustic loggers. Recorded leaks in Al-Wurud triple. A manager says "the network there is getting worse".</p>
+    <p class="lead">From month 13, District D2's crews search for leaks with acoustic loggers. Recorded leaks in District D2 triple. A manager says "the network there is getting worse".</p>
     <div class="opts">
-      <div class="opt" data-why="Reads the count as the state of the pipes: the count depends on how hard anyone looks">The network in Al-Wurud is deteriorating</div>
+      <div class="opt" data-why="Reads the count as the state of the pipes: the count depends on how hard anyone looks">The network in District D2 is deteriorating</div>
       <div class="opt" data-why="Assumes recorded leaks measure water saved: finding a leak is a step, the saving shows in the water balance">The loggers have already cut water loss threefold</div>
       <div class="opt" data-why="Blames the data without a mechanism: the records are correct, they count something else">The repair records are unreliable and should be ignored</div>
       <div class="opt" data-ok>The crews are searching; whether less water is lost must be read from non-revenue water</div>
@@ -182,7 +182,7 @@
     <div class="card c-coral"><h4>Adversarial</h4><p class="small mb0">People with other goals game the measure</p></div>
   </div>
   <div class="callout note mt"><b>The original law.</b> An observed regularity tends to collapse once pressure is placed on it for control.</div>
-  <aside class="notes"><p>The four categories are Manheim and Garrabrant's. Ghadeer examples: regressional, Plan A picking the worst month; causal, leaks found rising because crews search; adversarial, the two targets on the next slides. Extremal appears when a target pushes a measure far beyond its usual range.</p><p>Sources: Manheim and Garrabrant (2018), Categorizing Variants of Goodhart's Law.</p></aside>
+  <aside class="notes"><p>The four categories are Manheim and Garrabrant's. Examples from the utility: regressional, Plan A picking the worst month; causal, leaks found rising because crews search; adversarial, the two targets on the next slides. Extremal appears when a target pushes a measure far beyond its usual range.</p><p>Sources: Manheim and Garrabrant (2018), Categorizing Variants of Goodhart's Law.</p></aside>
 </section>
 
 <section class="slide" id="proxy-earns-place" data-lo="LO2">
@@ -278,7 +278,7 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
   <div class="kicker">Checkpoint</div>
   <h2>Which evidence lets a proxy stand in for the outcome?</h2>
   <div class="quiz" data-type="single" data-lo="LO2">
-    <p class="lead">Ghadeer wants to pay leak crews on "leaks repaired within 48 hours", because water lost is known only from the yearly balance. Which evidence best supports using the proxy?</p>
+    <p class="lead">The utility wants to pay leak crews on "leaks repaired within 48 hours", because water lost is known only from the yearly balance. Which evidence best supports using the proxy?</p>
     <div class="opts">
       <div class="opt" data-why="Shows the proxy moves, not that water lost moves with it">Repairs within 48 hours rose by a third last year</div>
       <div class="opt" data-ok>In past years, with nobody paid for speed, districts that repaired faster lost less water</div>
@@ -343,16 +343,16 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
 
 <section class="slide" id="plan-method" data-lo="LO4">
   <div class="kicker">Method</div>
-  <h2>Compare Al-Wurud with the other districts, and skip the months that mix effects</h2>
+  <h2>Compare District D2 with the other districts, and skip the months that mix effects</h2>
   <div class="flow">
-    <div class="step c-teal"><b>Before: months 1 to 9</b>Al-Wurud and five districts</div>
+    <div class="step c-teal"><b>Before: months 1 to 9</b>District D2 and five districts</div>
     <div class="arrow">→</div>
     <div class="step c-amber"><b>Months 10 to 14 left out</b>meter drift, recalibration, detection starting</div>
     <div class="arrow">→</div>
     <div class="step c-cyan"><b>After: months 15 to 24</b>the same districts</div>
   </div>
-  <p class="lead mt">Difference in differences: Al-Wurud's change minus the other districts' change, bills rescaled to 30 days.</p>
-  <aside class="notes"><p>The comparison answers shared history (targets, seasons). The exclusions answer the measurement change only Al-Wurud had. Say clearly: the choice of months is written now, before anyone computes the result; it does not change after.</p></aside>
+  <p class="lead mt">Difference in differences: District D2's change minus the other districts' change, bills rescaled to 30 days.</p>
+  <aside class="notes"><p>The comparison answers shared history (targets, seasons). The exclusions answer the measurement change only District D2 had. Say clearly: the choice of months is written now, before anyone computes the result; it does not change after.</p></aside>
 </section>
 
 <section class="slide" id="detectable-change" data-lo="LO4">
@@ -378,7 +378,7 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
   <h2>Write the result that would change the decision, in numbers</h2>
   <div class="cols cols-2">
     <div class="card c-coral"><h4>Vague</h4><p class="small mb0">"If detection shows a meaningful effect, consider extending it."</p></div>
-    <div class="card c-teal"><h4>Deciding</h4><p class="small mb0">"Below 3 points, or an interval that reaches 0: do not buy. 3 points or more: buy for Al-Rawdah (39.3%) and consider Al-Hamra."</p></div>
+    <div class="card c-teal"><h4>Deciding</h4><p class="small mb0">"Below 3 points, or an interval that reaches 0: do not buy. 3 points or more: buy for District D1 (39.3%) and consider District D4."</p></div>
   </div>
   <aside class="notes"><p>The deciding result is the decision rule of the framing card, plus what to do with uncertainty. Ask the room what they would do with an estimate of 3.5 points and an interval from 0.5 to 6.5. A plan should already say.</p></aside>
 </section>
@@ -398,7 +398,7 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
   <div class="kicker">Checkpoint</div>
   <h2>What is wrong with this plan?</h2>
   <div class="quiz" data-type="single" data-lo="LO4">
-    <p class="lead">An analyst computes non-revenue water for all six districts, sees which districts moved like Al-Wurud before month 13, and then writes into the plan that those two are the comparison.</p>
+    <p class="lead">An analyst computes non-revenue water for all six districts, sees which districts moved like District D2 before month 13, and then writes into the plan that those two are the comparison.</p>
     <div class="opts">
       <div class="opt" data-why="Treats a smaller comparison as the flaw: two well-chosen districts can be a fine comparison if chosen in advance">Two comparison districts are too few</div>
       <div class="opt" data-why="Mistakes looking at the pre-period for the problem: the issue is choosing after seeing outcomes, not seeing data">Pre-period data should never be looked at</div>
@@ -439,15 +439,15 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
     <div class="stat center"><div class="big">-3.42</div><div class="lbl">points: next-month change of the district with the highest non-revenue water, months 1 to 12</div></div>
     <div class="stat center"><div class="big">+0.33</div><div class="lbl">points: next-month change of all districts in the same months</div></div>
   </div>
-  <div class="callout warn mt"><b>Plan A.</b> Al-Wurud was chosen because it was highest in month 12. Part of its fall would have happened with no detection at all.</div>
-  <aside class="notes"><p>Lab 2.4, task 3, raw bills, before any change. Part of an extreme value is noise; the noise does not repeat. Ask the room for a Ghadeer example outside water loss: the agent with the worst month of complaints, put on a coaching plan, "improves".</p></aside>
+  <div class="callout warn mt"><b>Plan A.</b> District D2 was chosen because it was highest in month 12. Part of its fall would have happened with no detection at all.</div>
+  <aside class="notes"><p>Lab 2.4, task 3, raw bills, before any change. Part of an extreme value is noise; the noise does not repeat. Ask the room for an example from the utility outside water loss: the agent with the worst month of complaints, put on a coaching plan, "improves".</p></aside>
 </section>
 
 <section class="slide" id="measurement-change" data-lo="LO4">
   <div class="kicker">Measurement change</div>
   <h2>Plan A's "before" months were inflated by a meter fault</h2>
   <table class="t">
-    <tr><th>Non-revenue water, bills rescaled to 30 days</th><th class="num">Al-Wurud</th><th class="num">Other districts</th></tr>
+    <tr><th>Non-revenue water, bills rescaled to 30 days</th><th class="num">District D2</th><th class="num">Other districts</th></tr>
     <tr><td>Months 1 to 9</td><td class="num">31.5%</td><td class="num">29.0%</td></tr>
     <tr class="hl"><td>Months 10 to 12 (bulk meter over-reading)</td><td class="num">36.2%</td><td class="num">29.1%</td></tr>
     <tr><td>Months 13 to 15</td><td class="num">32.1%</td><td class="num">27.4%</td></tr>
@@ -460,15 +460,15 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
   <h2>Month 13 changed five things at once</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li>Active detection in Al-Wurud</li>
-      <li>Bulk-meter recalibration in Al-Wurud</li>
-      <li>Smart meters in Al-Nakheel</li>
+      <li>Active detection in District D2</li>
+      <li>Bulk-meter recalibration in District D2</li>
+      <li>Smart meters in District D3</li>
       <li>Repair-time and first-contact targets everywhere</li>
       <li>A shorter call script in the contact centre</li>
     </ul>
-    <div class="card c-amber"><h4>What a comparison answers</h4><p class="small mb0">Changes shared by every district cancel out. Changes in one district, such as Al-Nakheel's meters, distort the comparison: run it with and without that district.</p></div>
+    <div class="card c-amber"><h4>What a comparison answers</h4><p class="small mb0">Changes shared by every district cancel out. Changes in one district, such as District D3's meters, distort the comparison: run it with and without that district.</p></div>
   </div>
-  <aside class="notes"><p>This list is why the Lab 2.3 plan runs the comparison with and without Al-Nakheel. Ask which item threatens Plan B (the first-contact target): the shorter call script.</p></aside>
+  <aside class="notes"><p>This list is why the Lab 2.3 plan runs the comparison with and without District D3. Ask which item threatens Plan B (the first-contact target): the shorter call script.</p></aside>
 </section>
 
 <section class="slide" id="construct-threat" data-lo="LO4 LO5">
@@ -497,7 +497,7 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
   <div class="kicker">The swap</div>
   <h2>Give a peer three threats, most dangerous first, with one sentence each</h2>
   <div class="chat">
-    <div class="msg user"><span class="who">Reviewer</span>1. Measurement change: you use months 10 to 12 as "before", and the bulk meter over-read then. 2. History: Al-Nakheel's smart meters change one comparison district. 3. Seasonality: the periods hold different months.</div>
+    <div class="msg user"><span class="who">Reviewer</span>1. Measurement change: you use months 10 to 12 as "before", and the bulk meter over-read then. 2. History: District D3's smart meters change one comparison district. 3. Seasonality: the periods hold different months.</div>
     <div class="msg ai good"><span class="who">Author</span>Agreed on 1 and 2. On 3: both periods compare against districts measured in the same months, so seasonality cancels.</div>
   </div>
   <aside class="notes"><p>Model the exchange: specific, ordered, each with its mechanism, and the author answers with the design. Disagreement about the order is useful. This is the Lab 2.4 task 5 and a rehearsal of the capstone peer review.</p></aside>
@@ -507,16 +507,16 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
   <div class="kicker">Checkpoint</div>
   <h2>What is the main threat to this plan?</h2>
   <div class="quiz" data-type="single" data-lo="LO4">
-    <p class="lead">A plan compares Al-Nakheel's non-revenue water, bills rescaled to 30 days, in year 1 (27.7%) and year 2 (19.0%), after the smart meters, and concludes that the meters cut leakage.</p>
+    <p class="lead">A plan compares District D3's non-revenue water, bills rescaled to 30 days, in year 1 (27.7%) and year 2 (19.0%), after the smart meters, and concludes that the meters cut leakage.</p>
     <div class="opts">
       <div class="opt" data-ok>Measurement change: the new meters bill water the old ones missed</div>
       <div class="opt" data-why="Assumes the fall is noise: nine points is far beyond the monthly swing of rescaled bills">Small sample: twelve months each side are too few</div>
-      <div class="opt" data-why="Applies the threat to the wrong choice: Al-Nakheel was not picked for an extreme month">Regression to the mean: Al-Nakheel was picked for a bad month</div>
+      <div class="opt" data-why="Applies the threat to the wrong choice: District D3 was not picked for an extreme month">Regression to the mean: District D3 was picked for a bad month</div>
       <div class="opt" data-why="Real but secondary: seasons repeat in both years, so they do not explain a step at month 13">Seasonality: summer months differ</div>
     </div>
     <div class="callout tip why"><b>Why.</b> The meters change how consumption is measured; the fall is apparent losses becoming bills, and leakage needs another measure.</div>
   </div>
-  <aside class="notes"><p>Answer: measurement change. It repeats Session 1 (smart-meter step) from the angle of validity. Ask what measure would show leakage in Al-Nakheel: night flow at the bulk meter, which the meters do not touch.</p></aside>
+  <aside class="notes"><p>Answer: measurement change. It repeats Session 1 (smart-meter step) from the angle of validity. Ask what measure would show leakage in District D3: night flow at the bulk meter, which the meters do not touch.</p></aside>
 </section>
 
 <section class="slide lab" id="lab-2-4" data-auto="lab" data-lab="2.4">

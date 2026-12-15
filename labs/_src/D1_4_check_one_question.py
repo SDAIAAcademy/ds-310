@@ -8,7 +8,7 @@
 #
 # Day 1 · Session 4 (Feasibility and scope) · 25 min.
 #
-# The director wants to know whether road works explain the bursts in Al-Rawdah and whether the renewal budget should go to the
+# The director wants to know whether road works explain the bursts in District D1 and whether the renewal budget should go to the
 # oldest mains there. The board meets in ten business days. You check each dataset the question needs: when it can be
 # ready, how it is classified, whether it holds personal data the question does not need. Then you cut the scope until
 # the question is answerable in time, and say what the cut costs.
@@ -37,12 +37,12 @@ if IN_COLAB:
     os.chdir("/content/ds-310/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("ghadeer.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("water.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import pandas as pd
-import ghadeer as U
+import water as U
 
 # %% [markdown]
 # ## 1 · The card and the inventory (3')
@@ -57,7 +57,7 @@ pd.DataFrame(inv["datasets"]).drop(columns=["file"]).set_index("id")
 # %% [markdown]
 # ## 2 · Days until each dataset is ready (7')
 #
-# ✏️ **Exercise** · For a dataset Ghadeer holds, the wait is `access_business_days`. For one held by another government
+# ✏️ **Exercise** · For a dataset the water utility (the case organisation) holds, the wait is `access_business_days`. For one held by another government
 # entity, the National Data Management Office's Data Sharing Policy gives the sharing entity up to 10 business days to
 # assess a request and, once approved, 5 more to share the data (`sharing_assess_business_days`,
 # `sharing_deliver_business_days`). Public open data needs no request. Return a dict: dataset id → business days.
@@ -103,7 +103,7 @@ def decide() -> dict:
         "repair_orders": ("keep", "Ready in 1 day; it records every burst and repair; no personal data"),
         "weather": ("keep", "Public open data, ready now; tests the summer pattern"),
         "pipe_network": ("drop", "Secret, 8 business days: ready after the analysis must start; request it for phase two"),
-        "roadworks": ("drop", "Held by the Roads Office: up to 15 business days under the sharing timeframe; request it now for phase two"),
+        "roadworks": ("drop", "Held by the regional roads office: up to 15 business days under the sharing timeframe; request it now for phase two"),
         "billing_reads": ("drop", "Holds names, mobiles and national IDs that a burst question does not need"),
     }
     # END SOLUTION
@@ -124,13 +124,13 @@ U.check(set(keep) == {"repair_orders", "weather"}, "two datasets survive: repair
 # %% [markdown]
 # ## 4 · Cut the scope (7')
 #
-# What can repairs and temperature answer in time? Look at Al-Rawdah's bursts first.
+# What can repairs and temperature answer in time? Look at District D1's bursts first.
 
 # %%
 rep = U.csv("repairs")
-d1 = rep[rep.district_name == "Al-Rawdah"]
+d1 = rep[rep.district_name == "District D1"]
 per_month = d1.groupby("month").size()
-print("Al-Rawdah repairs per month, year 1:", round(per_month[per_month.index <= 12].mean(), 1),
+print("District D1 repairs per month, year 1:", round(per_month[per_month.index <= 12].mean(), 1),
       " year 2:", round(per_month[per_month.index > 12].mean(), 1))
 print("summer months (6 to 9) against the rest:", round(per_month[per_month.index.map(lambda m: (m - 1) % 12 + 1 in (6, 7, 8, 9))].mean(), 1),
       "against", round(per_month[~per_month.index.map(lambda m: (m - 1) % 12 + 1 in (6, 7, 8, 9))].mean(), 1))
@@ -143,12 +143,12 @@ print("summer months (6 to 9) against the rest:", round(per_month[per_month.inde
 def scoped() -> dict:
     # BEGIN SOLUTION
     return {
-        "question": "Have bursts in Al-Rawdah become more frequent over 24 months, and do they follow summer temperatures, "
+        "question": "Have bursts in District D1 become more frequent over 24 months, and do they follow summer temperatures, "
                     "enough to justify a mains-renewal study next year?",
         "kind": "descriptive",
         "datasets": ["repair_orders", "weather"],
         "left_unanswered": "Whether road works or pipe age cause the bursts: that needs the road-works and pipe-network data",
-        "request_now": ["Road-works permits from the Roads Office, through a data-sharing request",
+        "request_now": ["Road-works permits from the regional roads office, through a data-sharing request",
                         "Pipe-network extract, through the security approval"],
     }
     # END SOLUTION
@@ -168,7 +168,7 @@ U.check(bool(sc["left_unanswered"]), "the card says what the cut leaves unanswer
 # ## 5 · The scoped card (3')
 
 # %%
-lines = ["# Scoped card: bursts in Al-Rawdah", "", f"**Original question.** {card['question']}", "",
+lines = ["# Scoped card: bursts in District D1", "", f"**Original question.** {card['question']}", "",
          f"**Scoped question ({sc['kind']}).** {sc['question']}", "", "**Data and when each is ready**"]
 lines += [f"- {d}: {decision[d][0]}, {ready[d]} business days. {decision[d][1]}" for d in ready]
 lines += ["", f"**Left unanswered.** {sc['left_unanswered']}", "", "**Requested today for phase two**"]

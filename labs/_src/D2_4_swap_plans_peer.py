@@ -38,12 +38,12 @@ if IN_COLAB:
     os.chdir("/content/ds-310/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("ghadeer.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("water.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import pandas as pd
-import ghadeer as U
+import water as U
 
 # %% [markdown]
 # ## 1 · The catalogue (3')
@@ -66,7 +66,7 @@ print(U.text("plans/plan_A.md"))
 def plan_a_threats() -> dict:
     # BEGIN SOLUTION
     return {
-        "regression_to_mean": "Al-Wurud was picked for its highest month: it would fall back next months with no detection at all",
+        "regression_to_mean": "District D2 was picked for its highest month: it would fall back next months with no detection at all",
         "measurement_change": "The bulk meter over-read in months 10 to 12 and was recalibrated in month 13: the 'before' is inflated",
         "history": "Smart meters and both targets started in month 13; with no comparison district, all of it lands on detection",
     }
@@ -87,7 +87,7 @@ U.check(hit_a >= 2, "at least two of your three are the key's")
 # %% [markdown]
 # ## 3 · Regression to the mean, in the data (5')
 #
-# Plan A chose Al-Wurud because it had the highest non-revenue water in month 12. What happens next month to whichever
+# Plan A chose District D2 because it had the highest non-revenue water in month 12. What happens next month to whichever
 # district is highest, when nothing is done? Use months 1 to 12, before any change, and raw bills as Plan A does.
 #
 # ✏️ **Exercise** · For each month 1 to 11, take the district with the highest non-revenue water, and its change in the
@@ -115,14 +115,14 @@ print(f"next-month change: the top district {top_change:+.2f} points, all distri
 U.check(top_change < all_change - 2, "the district picked for being highest falls back by itself")
 
 # %% [markdown]
-# 🔍 Plan A's "before" is months 10 to 12. Look at Al-Wurud with bills rescaled to 30 days: the bulk-meter drift is
+# 🔍 Plan A's "before" is months 10 to 12. Look at District D2 with bills rescaled to 30 days: the bulk-meter drift is
 # visible, and so is how much of Plan A's "fall" it explains.
 
 # %%
 nr = U.nrw(normalise_cycle=True)
 for label, months in (("months 1 to 9", range(1, 10)), ("months 10 to 12 (drift)", range(10, 13)),
                       ("months 13 to 15", range(13, 16)), ("months 15 to 24", range(15, 25))):
-    print(f"Al-Wurud {label:24} {U.period_mean(nr, 'D2', months):5.1f}%   others "
+    print(f"District D2 {label:24} {U.period_mean(nr, 'D2', months):5.1f}%   others "
           f"{nr[(nr.district != 'D2') & nr.month.isin(list(months))].nrw_pct.mean():5.1f}%")
 
 # %% [markdown]
@@ -163,7 +163,7 @@ U.check(len(tb) == 3 and hit_b >= 2, "three threats, at least two of them the ke
 neighbour = {
     # ✏️ replace with your neighbour's three threats
     "measurement_change": "Uses months 10 to 12 as 'before': the bulk-meter drift inflates them",
-    "history": "Smart meters in Al-Nakheel change one comparison district in the same month",
+    "history": "Smart meters in District D3 change one comparison district in the same month",
     "seasonality": "Before and after periods hold different months",
 }
 U.check(len(neighbour) == 3 and all(k in catalogue for k in neighbour), "three threats from the catalogue for your neighbour")
@@ -182,7 +182,7 @@ U.save("threats.md", "\n".join(lines) + "\n")
 # %%
 def plan_a_fixed() -> str:
     # BEGIN SOLUTION
-    return ("Compare Al-Wurud with the other five districts over the whole year before (months 1 to 9) and months 15 to 24 "
+    return ("Compare District D2 with the other five districts over the whole year before (months 1 to 9) and months 15 to 24 "
             "after, bills rescaled to 30 days; a district picked for one high month is judged on its long-run level.")
     # END SOLUTION
 
@@ -200,7 +200,7 @@ except NotImplementedError:
 #    closer to the district's usual level.</details>
 # 2. Which threat would a comparison district answer in Plan A, and which would it not?
 #    <details><summary>Answer</summary>It answers history shared by all districts (the targets); it does not answer the
-#    Al-Wurud bulk-meter drift, which only that district had.</details>
+#    District D2 bulk-meter drift, which only that district had.</details>
 # 3. Why rank threats instead of listing them all?
 #    <details><summary>Answer</summary>Every plan has ten possible threats; a reader acts on the two or three that could
 #    change the decision.</details>

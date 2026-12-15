@@ -67,9 +67,9 @@
       "type": "single",
       "prompt": "Four framing cards answer the billing manager's request about estimated bills. Which one can a colleague plan from without asking anything further?",
       "options": [
-        "Population: Al-Hamra accounts, last 12 months. Metric: share of bills estimated. Rule: book second visits above 10%",
-        "Population: all Ghadeer accounts. Metric: estimated bills. Rule: act if estimates seem too many",
-        "Population: Al-Hamra accounts, last 12 months. Metric: share of bills estimated. Rule: decide after seeing the result",
+        "Population: District D4 accounts, last 12 months. Metric: share of bills estimated. Rule: book second visits above 10%",
+        "Population: all the utility's accounts. Metric: estimated bills. Rule: act if estimates seem too many",
+        "Population: District D4 accounts, last 12 months. Metric: share of bills estimated. Rule: decide after seeing the result",
         "Population: accounts that complained. Metric: complaints about estimated bills. Rule: book visits if complaints rise"
       ],
       "correct": [
@@ -666,7 +666,7 @@
     {
       "id": "q-proxy-03",
       "type": "single",
-      "prompt": "Ghadeer wants a guardrail for its first-contact resolution target. Which measure is the best guardrail?",
+      "prompt": "A water utility wants a guardrail for its first-contact resolution target. Which measure is the best guardrail?",
       "options": [
         "Average handle time per call, in minutes, by agent",
         "The number of calls answered per agent per day",

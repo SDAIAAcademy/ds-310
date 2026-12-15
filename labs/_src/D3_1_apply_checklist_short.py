@@ -36,12 +36,12 @@ if IN_COLAB:
     os.chdir("/content/ds-310/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("ghadeer.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("water.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import pandas as pd
-import ghadeer as U
+import water as U
 
 # %% [markdown]
 # ## 1 · Rerun first (5')
@@ -82,7 +82,7 @@ print(acc.groupby("district").agg(accounts=("account_id", "size"), access_issue_
 def score_part_one() -> dict:
     # BEGIN SOLUTION
     return {"question_fit": (1, "It answers 'where are the most contacts', a nearby question, not 'where is service worst'"),
-            "data_handling": (1, "Raw counts with no rate per account; Al-Hamra's meter-access problems drive billing calls")}
+            "data_handling": (1, "Raw counts with no rate per account; District D4's meter-access problems drive billing calls")}
     # END SOLUTION
 
 
@@ -130,7 +130,7 @@ U.check(all(v[0] in (0, 1, 2) for v in s2.values()), "two more scores")
 # %%
 def score_part_three() -> dict:
     # BEGIN SOLUTION
-    return {"communication": (0, "The text says Al-Hamra has the most contacts; the rerun shows Al-Salam 707, Al-Hamra 705")}
+    return {"communication": (0, "The text says District D4 has the most contacts; the rerun shows District D5 707, District D4 705")}
     # END SOLUTION
 
 
@@ -186,7 +186,7 @@ except NotImplementedError:
 #    flaws only show in the output.</details>
 # 2. Why does a count of contacts score 0 on method here, and what did the rerun catch that reading would not?
 #    <details><summary>Answer</summary>The question is about service; volume depends on district size and on reasons to call
-#    (estimated bills), not on how well calls are handled. The rerun shows Al-Salam above Al-Hamra: the sentence was not
+#    (estimated bills), not on how well calls are handled. The rerun shows District D5 above District D4: the sentence was not
 #    written from the output.</details>
 # 3. What makes two reviewers agree?
 #    <details><summary>Answer</summary>Anchored levels (what a 2, a 1 and a 0 look like) and a sentence of evidence per

@@ -1,4 +1,4 @@
-# Review of variant 0: leak detection in Al-Wurud
+# Review of variant 0: leak detection in District D2
 
 | Rank | Flaw | Cell | Consequence |
 |---|---|---|---|

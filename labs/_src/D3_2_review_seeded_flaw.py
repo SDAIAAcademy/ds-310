@@ -8,7 +8,7 @@
 #
 # Day 3 · Session 2 (Finding the flaws that matter) · 25 min.
 #
-# The junior analyst analysed whether active leak detection in Al-Wurud cut water loss, and recommends buying loggers. Each
+# The junior analyst analysed whether active leak detection in District D2 cut water loss, and recommends buying loggers. Each
 # participant gets a variant of that notebook with four seeded flaws of its own, chosen from seven kinds. You rerun it,
 # find the flaws cell by cell, measure what each does to the answer, and rank them by consequence.
 #
@@ -39,14 +39,14 @@ if IN_COLAB:
     os.chdir("/content/ds-310/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("ghadeer.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("water.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import pandas as pd
-import ghadeer as U
+import water as U
 
-MY_NUMBER = int(os.getenv("GHADEER_PARTICIPANT", "0"))  # ✏️ your participant number
+MY_NUMBER = int(os.getenv("WATER_PARTICIPANT", "0"))  # ✏️ your participant number
 
 # %% [markdown]
 # ## 1 · Load and rerun (5')
@@ -131,7 +131,7 @@ U.check(ranking[:len(flips)] == flips, "every decision-flipping flaw is above ev
 ok = U.flags_correct(MY_NUMBER, list(flags))
 print("flags correct" if ok else "not all flags are right: look again at the cells the checklist points to")
 U.check(ok, "your four flags are the seeded ones")
-md = [f"# Review of variant {MY_NUMBER}: leak detection in Al-Wurud", "", "| Rank | Flaw | Cell | Consequence |", "|---|---|---|---|"]
+md = [f"# Review of variant {MY_NUMBER}: leak detection in District D2", "", "| Rank | Flaw | Cell | Consequence |", "|---|---|---|---|"]
 for i, f in enumerate(ranking, 1):
     r = cons.loc[f]
     what = ("flips the decision to " + str(r.flawed_decision)) if r.flips_decision else (
@@ -155,7 +155,7 @@ for fix in ([ranking[0]], list(flags)):
 # 1. Why rank a flaw that changes no number below one that flips the decision?
 #    <details><summary>Answer</summary>The reader acts on the decision. A flaw that flips it costs a wrong purchase; a
 #    misleading axis costs a misread chart, which the right number can correct.</details>
-# 2. In variant 0, the join drops a third of Al-Wurud's repair rows, yet changes the effect by 0 points. Why?
+# 2. In variant 0, the join drops a third of District D2's repair rows, yet changes the effect by 0 points. Why?
 #    <details><summary>Answer</summary>The effect is computed from the water balance, not from repairs; the join only
 #    feeds the leaks-found count, which matters through the question-fit flaw.</details>
 # 3. Why check flags by hash rather than against a visible key?

@@ -22,7 +22,7 @@ if IN_COLAB:
     os.chdir("/content/ds-310/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("ghadeer.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("water.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
@@ -36,7 +36,7 @@ for lib in ("pandas", "numpy", "matplotlib"):
 print("missing libraries:", missing or "none")
 assert not missing, missing
 
-import ghadeer as U
+import water as U
 
 reads = U.csv("reads")
 print(f"reads.csv: {len(reads):,} bills, {reads.account_id.nunique():,} accounts, {reads.district.nunique()} districts")

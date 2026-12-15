@@ -39,11 +39,11 @@ if IN_COLAB:
     os.chdir("/content/ds-310/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("ghadeer.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("water.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
-import ghadeer as U
+import water as U
 
 # %% [markdown]
 # ## 1 · The request and the stakeholder map (3')
@@ -61,7 +61,7 @@ def stakeholder_map() -> dict:
     return {"decides": ["Customer service operations manager, with the director for the call-centre contract"],
             "uses": ["Contact-centre team leaders", "The outsourced call-centre supplier"],
             "affected": ["Customers who call again", "Agents whose bonus depends on the target",
-                         "Older customers in Al-Hamra who call about estimated bills"]}
+                         "Older customers in District D4 who call about estimated bills"]}
     # END SOLUTION
 
 
@@ -143,7 +143,7 @@ def interview_record() -> dict:
         ],
         "acceptable_evidence": ["Repeat contacts within seven days", "Not the satisfaction survey: too few answers"],
         "heard": ["The call script was shortened in month 13 and handling time fell",
-                  "Billing callers make most repeats; older customers in Al-Hamra call most about estimated bills"],
+                  "Billing callers make most repeats; older customers in District D4 call most about estimated bills"],
         "assumed": ["That repeat contacts rose after month 13: not yet checked in the data"],
     }
     # END SOLUTION

@@ -7,9 +7,9 @@
  },
  {
   "id": "N4",
-  "problem": "Cell c3 compares Al-Wurud's months 10 to 12 with 13 to 15, with no comparison districts",
+  "problem": "Cell c3 compares District D2's months 10 to 12 with 13 to 15, with no comparison districts",
   "consequence": "The bulk-meter drift and regression to the mean add about 1.8 points, enough to cross the 3-point rule and reverse the decision",
-  "fix": "Use months 1 to 9 against 15 to 24, bills rescaled to 30 days, against the other districts without Al-Nakheel"
+  "fix": "Use months 1 to 9 against 15 to 24, bills rescaled to 30 days, against the other districts without District D3"
  },
  {
   "id": "N7",
@@ -25,8 +25,8 @@
  },
  {
   "id": "N1",
-  "problem": "Cell c2 joins repairs on the district name, and rows spelt 'Al Wurud' are dropped",
-  "consequence": "About a third of Al-Wurud's repairs vanish from the leaks-found count, so any count-based claim is wrong",
+  "problem": "Cell c2 joins repairs on the district name, and rows spelt 'District-D2' are dropped",
+  "consequence": "About a third of District D2's repairs vanish from the leaks-found count, so any count-based claim is wrong",
   "fix": "Normalise the spelling or join on a district code, and assert the row count before and after the join"
  },
  {
@@ -43,7 +43,7 @@
  },
  {
   "id": "N5",
-  "problem": "The repairs export spells the district as both 'Al Wurud' and 'Al-Wurud'",
+  "problem": "The repairs export spells the district as both 'District-D2' and 'District D2'",
   "consequence": "Cosmetic in the report itself, but it is the cause of the dropped rows of note N1",
   "fix": "Ask the export owner to use one spelling, and keep the join on the district code"
  }

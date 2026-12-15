@@ -1,4 +1,4 @@
-# Capstone: the permits backlog of Hima Municipality
+# Capstone: the permits backlog of a municipality
 
 Copy this file into your own public repository as `README.md` and fill in every section. Read `BRIEF.md` first. All data
 here is synthetic.

@@ -2,7 +2,7 @@
 
 **Decision maker.** Customer service operations manager, with the director for the call-centre contract
 
-**Decision.** Should Ghadeer keep the first-contact target in the outsourced call-centre contract it renews in four weeks?
+**Decision.** Should the utility keep the first-contact target in the outsourced call-centre contract it renews in four weeks?
 
 **Options**
 - Keep the target as it is

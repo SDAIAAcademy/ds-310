@@ -38,12 +38,12 @@ if IN_COLAB:
     os.chdir("/content/ds-310/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("ghadeer.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("water.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import pandas as pd
-import ghadeer as U
+import water as U
 
 # %% [markdown]
 # ## 1 · The briefing pack (5')
@@ -63,7 +63,7 @@ def my_questions() -> list[str]:
     # BEGIN SOLUTION
     return ["What happens to a bill when the reader cannot reach the meter?",
             "How many days does one billing period cover, and why does it vary?",
-            "How accurate are the old meters compared with the smart meters in Al-Nakheel?"]
+            "How accurate are the old meters compared with the smart meters in District D3?"]
     # END SOLUTION
 
 
@@ -127,11 +127,11 @@ try:
 except NotImplementedError:
     est = pd.Series(U.reference("numbers")["estimated_share"])
 print(est)
-U.check(est.idxmax() == "D4" and est["D4"] > 3 * est.drop("D4").mean(), "Al-Hamra estimates far more bills than the rest")
+U.check(est.idxmax() == "D4" and est["D4"] > 3 * est.drop("D4").mean(), "District D4 estimates far more bills than the rest")
 
 # %% [markdown]
 # ✏️ **4b · Billing cycles.** Monthly non-revenue water swings because a bill covers 27 to 35 days while the bulk meter
-# covers a calendar month. Return the standard deviation of monthly non-revenue water in Al-Salam (D5), months 1 to 12,
+# covers a calendar month. Return the standard deviation of monthly non-revenue water in District D5, months 1 to 12,
 # raw and with bills rescaled to 30 days (`U.nrw(normalise_cycle=True)`).
 
 # %%
@@ -150,11 +150,11 @@ except NotImplementedError:
     raw, norm = U.nrw(), U.nrw(normalise_cycle=True)
     sd_raw = round(float(raw[(raw.district == "D5") & (raw.month <= 12)].nrw_pct.std()), 2)
     sd_norm = round(float(norm[(norm.district == "D5") & (norm.month <= 12)].nrw_pct.std()), 2)
-print(f"Al-Salam monthly non-revenue water, sd: raw {sd_raw} points, rescaled {sd_norm} points")
+print(f"District D5 monthly non-revenue water, sd: raw {sd_raw} points, rescaled {sd_norm} points")
 U.check(sd_raw > 2.5 * sd_norm, "rescaling to 30 days removes most of the monthly swing")
 
 # %% [markdown]
-# ✏️ **4c · Meter swap.** Billed m3 per account per 30 days in Al-Nakheel (D3), year 2 against year 1, in percent; and the
+# ✏️ **4c · Meter swap.** Billed m3 per account per 30 days in District D3, year 2 against year 1, in percent; and the
 # same change in the other five districts. The difference is what the smart meters measure that the old ones missed.
 
 # %%
@@ -174,10 +174,10 @@ try:
     d3_change, rest_change = meter_step()
 except NotImplementedError:
     d3_change, rest_change = 12.1, -1.6  # the reference run
-print(f"billed per account per 30 days, year 2 against year 1: Al-Nakheel {d3_change:+.1f}%, other districts {rest_change:+.1f}%")
-U.check(d3_change - rest_change > 8, "Al-Nakheel's bills jump with the smart meters while use elsewhere is flat")
+print(f"billed per account per 30 days, year 2 against year 1: District D3 {d3_change:+.1f}%, other districts {rest_change:+.1f}%")
+U.check(d3_change - rest_change > 8, "District D3's bills jump with the smart meters while use elsewhere is flat")
 nr = U.nrw(normalise_cycle=True)
-print(f"Al-Nakheel non-revenue water, bills rescaled: year 1 {U.period_mean(nr, 'D3', range(1, 13)):.1f}%, "
+print(f"District D3 non-revenue water, bills rescaled: year 1 {U.period_mean(nr, 'D3', range(1, 13)):.1f}%, "
       f"year 2 {U.period_mean(nr, 'D3', range(13, 25)):.1f}%")
 
 # %% [markdown]
@@ -188,9 +188,9 @@ print(f"Al-Nakheel non-revenue water, bills rescaled: year 1 {U.period_mean(nr, 
 
 # %%
 marks = {
-    3: f"Estimates: {est['D4']}% of Al-Hamra bills, average of past reads, miss the summer rise",
+    3: f"Estimates: {est['D4']}% of District D4 bills, average of past reads, miss the summer rise",
     2: f"Cycle 27 to 35 days: monthly NRW sd {sd_raw} points raw, {sd_norm} rescaled",
-    1: f"Smart meters in Al-Nakheel: billed per account {d3_change:+.1f}% against {rest_change:+.1f}% elsewhere",
+    1: f"Smart meters in District D3: billed per account {d3_change:+.1f}% against {rest_change:+.1f}% elsewhere",
 }
 mmd = U.mermaid_flow(steps, marks)
 U.save("meter_to_bill.mmd", mmd)
@@ -209,7 +209,7 @@ print(U.interview("metering_engineer", "When is a repair job closed, and what ha
 # %% [markdown]
 # ## Checkpoint
 #
-# 1. Al-Nakheel's non-revenue water fell after the smart meters. Did it lose less water?
+# 1. District D3's non-revenue water fell after the smart meters. Did it lose less water?
 #    <details><summary>Answer</summary>Not necessarily: the new meters bill water the old ones missed, so apparent losses
 #    fell. Real losses (leaks) may be unchanged.</details>
 # 2. Why does a "monthly" non-revenue water figure swing even when nothing changes?

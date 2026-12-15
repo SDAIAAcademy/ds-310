@@ -12,12 +12,12 @@
   <div class="quiz" data-type="single" data-lo="LO4">
     <p class="lead">Three plans for the logger decision. Which one answers the bulk-meter drift and the month-13 changes?</p>
     <div class="opts">
-      <div class="opt" data-why="Uses the drift months as the baseline: the recalibration then looks like a saving">Al-Wurud months 10 to 12 against 13 to 15</div>
-      <div class="opt" data-why="Answers seasonality but not history: everything that changed in month 13 still lands on detection">Al-Wurud year 1 against year 2</div>
-      <div class="opt" data-why="Measures an activity: leaks found rise with searching, whatever happens to water lost">Leaks found in Al-Wurud, year 1 against year 2</div>
-      <div class="opt" data-ok>Al-Wurud against the other districts, months 1 to 9 against 15 to 24, without Al-Nakheel</div>
+      <div class="opt" data-why="Uses the drift months as the baseline: the recalibration then looks like a saving">District D2 months 10 to 12 against 13 to 15</div>
+      <div class="opt" data-why="Answers seasonality but not history: everything that changed in month 13 still lands on detection">District D2 year 1 against year 2</div>
+      <div class="opt" data-why="Measures an activity: leaks found rise with searching, whatever happens to water lost">Leaks found in District D2, year 1 against year 2</div>
+      <div class="opt" data-ok>District D2 against the other districts, months 1 to 9 against 15 to 24, without District D3</div>
     </div>
-    <div class="callout tip why"><b>Why.</b> The comparison cancels shared history, the excluded months remove the drift, and leaving out Al-Nakheel removes its meter change.</div>
+    <div class="callout tip why"><b>Why.</b> The comparison cancels shared history, the excluded months remove the drift, and leaving out District D3 removes its meter change.</div>
   </div>
   <aside class="notes"><p>Answer: the last. This plan is the "clean" analysis of Lab 3.2. Ask the room to predict whether it will say buy or not buy; reveal in Session 2.</p></aside>
 </section>
@@ -66,8 +66,8 @@ D6    684
 D1    668
 D2    635</code></pre>
     <div class="stack">
-      <div class="card c-coral"><h4>Cell 3 prints</h4><p class="small mb0">"Al-Hamra (D4) has the most contacts, so it is where service is worst. Move two agents to the Al-Hamra queue."</p></div>
-      <div class="card c-teal"><h4>The output says</h4><p class="small mb0">Al-Salam (D5) has the most contacts, 707 against 705: and a count of contacts is not a measure of service anyway.</p></div>
+      <div class="card c-coral"><h4>Cell 3 prints</h4><p class="small mb0">"District D4 has the most contacts, so it is where service is worst. Move two agents to the District D4 queue."</p></div>
+      <div class="card c-teal"><h4>The output says</h4><p class="small mb0">District D5 has the most contacts, 707 against 705: and a count of contacts is not a measure of service anyway.</p></div>
     </div>
   </div>
   <aside class="notes"><p>From the Lab 3.1 rerun, contacts in months 13 to 24. Two flaws on one slide: the text contradicts the output (communication), and volume is read as quality (method and inference). Ask how many in the room would have caught the first without rerunning.</p></aside>
@@ -78,12 +78,12 @@ D2    635</code></pre>
   <h2>A measure of service ranks the districts differently</h2>
   <div class="cols cols-2">
     <div class="bars">
-      <div class="row"><span>Al-Rawdah</span><div class="bar c-coral" style="--w:84%"></div><span class="val">28.0%</span></div>
-      <div class="row"><span>Al-Shifa</span><div class="bar c-amber" style="--w:82%"></div><span class="val">27.2%</span></div>
-      <div class="row"><span>Al-Salam</span><div class="bar c-cyan" style="--w:80%"></div><span class="val">26.6%</span></div>
-      <div class="row"><span>Al-Hamra</span><div class="bar c-cyan" style="--w:79%"></div><span class="val">26.4%</span></div>
-      <div class="row"><span>Al-Wurud</span><div class="bar c-cyan" style="--w:78%"></div><span class="val">26.0%</span></div>
-      <div class="row"><span>Al-Nakheel</span><div class="bar c-cyan" style="--w:76%"></div><span class="val">25.3%</span></div>
+      <div class="row"><span>District D1</span><div class="bar c-coral" style="--w:84%"></div><span class="val">28.0%</span></div>
+      <div class="row"><span>District D6</span><div class="bar c-amber" style="--w:82%"></div><span class="val">27.2%</span></div>
+      <div class="row"><span>District D5</span><div class="bar c-cyan" style="--w:80%"></div><span class="val">26.6%</span></div>
+      <div class="row"><span>District D4</span><div class="bar c-cyan" style="--w:79%"></div><span class="val">26.4%</span></div>
+      <div class="row"><span>District D2</span><div class="bar c-cyan" style="--w:78%"></div><span class="val">26.0%</span></div>
+      <div class="row"><span>District D3</span><div class="bar c-cyan" style="--w:76%"></div><span class="val">25.3%</span></div>
     </div>
     <ul class="bullets">
       <li>Contacts followed by another within 7 days, months 13 to 24</li>
@@ -91,7 +91,7 @@ D2    635</code></pre>
       <li>A reviewer may run one check of their own; they do not redo the analysis</li>
     </ul>
   </div>
-  <aside class="notes"><p>Lab 3.1, task 3. The differences are small and likely noise: the honest finding is "no district is clearly worse", which also means moving agents to Al-Hamra is unsupported. Keep the reviewer's role clear: one check that tests the claim, then a note.</p></aside>
+  <aside class="notes"><p>Lab 3.1, task 3. The differences are small and likely noise: the honest finding is "no district is clearly worse", which also means moving agents to District D4 is unsupported. Keep the reviewer's role clear: one check that tests the claim, then a note.</p></aside>
 </section>
 
 <section class="slide" id="score-sheet" data-lo="LO5">
@@ -100,10 +100,10 @@ D2    635</code></pre>
   <table class="t small">
     <tr><th>Area</th><th class="num">Score</th><th>Why</th></tr>
     <tr><td>Question fit</td><td class="num">1</td><td>Answers "most contacts", not "worst service"</td></tr>
-    <tr><td>Data handling</td><td class="num">1</td><td>Raw counts; Al-Hamra's access problems drive billing calls</td></tr>
+    <tr><td>Data handling</td><td class="num">1</td><td>Raw counts; District D4's access problems drive billing calls</td></tr>
     <tr><td>Method</td><td class="num">0</td><td>A count of contacts does not measure service</td></tr>
     <tr><td>Inference</td><td class="num">0</td><td>Volume read as quality; staff moved on it</td></tr>
-    <tr><td>Communication</td><td class="num">0</td><td>Names Al-Hamra; the output shows Al-Salam first</td></tr>
+    <tr><td>Communication</td><td class="num">0</td><td>Names District D4; the output shows District D5 first</td></tr>
   </table>
   <aside class="notes"><p>The reference score of Lab 3.1. The lab accepts a score within one point per area. Where a participant is two points away, ask for their sentence: usually they read the text and skipped the output.</p></aside>
 </section>
@@ -124,7 +124,7 @@ D2    635</code></pre>
   <div class="kicker">Checkpoint</div>
   <h2>Which area does this flaw belong to?</h2>
   <div class="quiz" data-type="single" data-lo="LO5">
-    <p class="lead">An analysis of estimated bills prints "estimated share: 16.4%" for Al-Hamra. The summary below says "about one bill in four is estimated in Al-Hamra".</p>
+    <p class="lead">An analysis of estimated bills prints "estimated share: 16.4%" for District D4. The summary below says "about one bill in four is estimated in District D4".</p>
     <div class="opts">
       <div class="opt" data-why="Blames the data step: the data were handled correctly and the right number was printed">Data handling</div>
       <div class="opt" data-ok>Communication: the words misstate the output</div>
@@ -181,18 +181,18 @@ D2    635</code></pre>
   <table class="t">
     <tr><th>Flaw alone</th><th class="num">Effect, points</th><th>Decision</th></tr>
     <tr class="hl"><td>F1 · success measured as leaks found (rose 3.4 times)</td><td class="num">none</td><td>buy</td></tr>
-    <tr class="hl"><td>F3 · months 10 to 12 against 13 to 15, Al-Wurud only</td><td class="num">4.12</td><td>buy</td></tr>
-    <tr><td>F2 · join drops rows spelt "Al Wurud"</td><td class="num">2.34</td><td>do not buy</td></tr>
+    <tr class="hl"><td>F3 · months 10 to 12 against 13 to 15, District D2 only</td><td class="num">4.12</td><td>buy</td></tr>
+    <tr><td>F2 · join drops rows spelt "District-D2"</td><td class="num">2.34</td><td>do not buy</td></tr>
     <tr><td>F6 · chart axis from 20%</td><td class="num">2.34</td><td>do not buy</td></tr>
   </table>
-  <aside class="notes"><p>The Lab 3.2 run of variant 0, the one you demonstrate. F2 drops about a third of Al-Wurud's repair rows and changes the effect by nothing: the effect comes from the water balance. A reviewer who leads with F2 because it was the first found has the order wrong.</p></aside>
+  <aside class="notes"><p>The Lab 3.2 run of variant 0, the one you demonstrate. F2 drops about a third of District D2's repair rows and changes the effect by nothing: the effect comes from the water balance. A reviewer who leads with F2 because it was the first found has the order wrong.</p></aside>
 </section>
 
 <section class="slide" id="clean-answer" data-lo="LO5 LO4">
   <div class="kicker">The answer</div>
   <h2>Without the flaws, detection cut non-revenue water by 2.3 points: do not buy</h2>
   <div class="cols cols-2">
-    <div class="stat center"><div class="big">2.3</div><div class="lbl">points, 95% interval 1.4 to 3.3, against the other districts without Al-Nakheel</div></div>
+    <div class="stat center"><div class="big">2.3</div><div class="lbl">points, 95% interval 1.4 to 3.3, against the other districts without District D3</div></div>
     <ul class="bullets">
       <li>The plan of Lab 2.3 fixed the rule before: below 3 points, do not buy</li>
       <li>The junior analyst's notebook said buy, on leaks found rising 3.4 times</li>
@@ -324,7 +324,7 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
     <li>Do records of the leavers exist: a log, an archive, closed accounts?</li>
   </ol>
   <div class="callout warn mt"><b>No records?</b> Say so in the note, bound the result, or withdraw the claim.</div>
-  <aside class="notes"><p>The fourth question decides the fix. Ghadeer kept a replacement log, so the cohort could be rebuilt. When nothing was kept, the reviewer can still say which way the bias runs and ask for the claim to be limited to the survivors.</p></aside>
+  <aside class="notes"><p>The fourth question decides the fix. The water utility, the case organisation, kept a replacement log, so the cohort could be rebuilt. When nothing was kept, the reviewer can still say which way the bias runs and ask for the claim to be limited to the survivors.</p></aside>
 </section>
 
 <section class="slide" id="selection-note" data-lo="LO5">
@@ -363,7 +363,7 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
   <h2>A note gets acted on when it names the problem, the consequence and the fix</h2>
   <div class="cols cols-2">
     <div class="card c-coral"><h4>Weak</h4><p class="small mb0">"The join looks off."</p></div>
-    <div class="card c-teal"><h4>Acted on</h4><p class="small mb0"><b>Problem:</b> cell c2 joins repairs on the district name; rows spelt "Al Wurud" are dropped. <b>Consequence:</b> about a third of Al-Wurud's repairs vanish from the count. <b>Fix:</b> join on a district code and assert the row count.</p></div>
+    <div class="card c-teal"><h4>Acted on</h4><p class="small mb0"><b>Problem:</b> cell c2 joins repairs on the district name; rows spelt "District-D2" are dropped. <b>Consequence:</b> about a third of District D2's repairs vanish from the count. <b>Fix:</b> join on a district code and assert the row count.</p></div>
   </div>
   <aside class="notes"><p>Note N1 of Lab 3.4, before and after. The weak note is right: it is simply useless to the author, who cannot tell where, how much or what to do.</p></aside>
 </section>
@@ -417,7 +417,7 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
 
 <section class="slide" id="capstone-brief" data-lo="LO1 LO4 LO5 LO6">
   <div class="kicker">Capstone kickoff</div>
-  <h2>Hima Municipality's permits backlog doubled: frame it, plan it, review an analysis of it</h2>
+  <h2>A municipality's permits backlog doubled: frame it, plan it, review an analysis of it</h2>
   <div class="cols cols-2">
     <ul class="bullets">
       <li><b>Sponsor:</b> the director of permits: "Should we hire six more plan reviewers?"</li>
@@ -464,7 +464,7 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
 
 <section class="slide dark" id="next" data-label="Next">
   <div class="kicker">Next</div>
-  <h2>Capstone day: Hima Municipality's permits backlog</h2>
+  <h2>Capstone day: the municipality's permits backlog</h2>
   <p class="lead">Read <code>labs/capstone/BRIEF.md</code>, start your repository from <code>labs/capstone/README.md</code>, and draft the framing card. Bring questions for the sponsor.</p>
   <aside class="notes"><p>The guided self-study hours of the format go here: framing card and first plan draft before the capstone day. The tracked follow-up task after the course is one framing card for a real request at work, with personal data kept out.</p></aside>
 </section>

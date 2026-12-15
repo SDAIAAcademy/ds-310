@@ -1,7 +1,7 @@
 # Problem Framing and Analytical Review: labs
 
 Notebooks for the SDAIA Academy course **DS-310 Problem Framing and Analytical Review**. Every lab works on
-**Ghadeer Water Company**, a fictional water utility with six districts, and starts from files supplied in `data/`, so
+**a fictional water utility with six districts** (the case organisation), and starts from files supplied in `data/`, so
 none depends on an earlier lab. Each lab has a solution in `solutions/`. All data is synthetic and generated with a
 fixed seed by `prepare_data.py`.
 
@@ -38,8 +38,8 @@ The AI-tutor cells ask a question about your work. They use a free hosted open-w
 | `OPENROUTER_API_KEY` | empty | a free key from <https://openrouter.ai/keys>; optional |
 | `ASSISTANT_MODEL` | `google/gemma-4-31b-it:free` | any free model id from <https://openrouter.ai/models?max_price=0> |
 | `ASSISTANT_FALLBACKS` | `google/gemma-4-26b-a4b-it:free` | tried in order when the first is busy |
-| `GHADEER_QUICK` | `0` | `1` shortens the slower cells |
-| `GHADEER_PARTICIPANT` | `0` | your participant number for Lab 3.2, if you prefer not to edit `MY_NUMBER` |
+| `WATER_QUICK` | `0` | `1` shortens the slower cells |
+| `WATER_PARTICIPANT` | `0` | your participant number for Lab 3.2, if you prefer not to edit `MY_NUMBER` |
 
 Without a key, or when a free model does not answer, every lab still runs: the tutor cells print a stand-in question
 and say so. Free model ids change every few weeks: if the default disappears, pick another free model.
@@ -64,7 +64,7 @@ roles.
 | Day 3 | Session 2 · Finding the flaws that matter | [`D3_2_review_seeded_flaw.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_2_review_seeded_flaw.ipynb) |
 | Day 3 | Session 3 · Survivorship and selection traps | [`D3_3_selection_traps.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_3_selection_traps.ipynb) |
 | Day 3 | Session 4 · Review notes people act on | [`D3_4_rewrite_review_notes.ipynb`](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_4_rewrite_review_notes.ipynb) |
-| Capstone | Hima Municipality permits backlog | [`capstone/README.md`](capstone/README.md) |
+| Capstone | A municipality's permits backlog | [`capstone/README.md`](capstone/README.md) |
 
 Your work is saved to `labs/out/`, which is not part of the course.
 

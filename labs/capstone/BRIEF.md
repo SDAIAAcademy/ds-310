@@ -1,4 +1,4 @@
-# Capstone brief: Hima Municipality, Building Permits Department
+# Capstone brief: the building permits department of a municipality
 
 The director of permits wrote:
 
