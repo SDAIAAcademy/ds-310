@@ -53,6 +53,8 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - Draw the meter-to-bill process as a diagram
 - Mark where the data can mislead, with a number from the data
 
+Course map: Day 2 of 3, session 1 of 4
+
 #### [day2#water-balance] Non-revenue water mixes water that leaked with water that was not billed
 
 *The domain*
@@ -179,6 +181,8 @@ Map the meter-to-bill process and mark where the data can mislead: a Mermaid pro
 - Tell the outcome a decision needs from the proxy that stands in for it
 - Check from past data whether a proxy tracks its outcome, and see the link break under a target
 - Write a framing card that names the outcome, the proxy, its check and a guardrail
+
+Course map: Day 2 of 3, session 2 of 4
 
 #### [day2#outcome-or-proxy] The decision needs an outcome; the number at hand is often a proxy
 
@@ -311,6 +315,8 @@ Test whether first-contact resolution and repair time tracked the outcomes custo
 - Compute what change the available data can detect
 - State in advance the result that would change the decision
 
+Course map: Day 2 of 3, session 3 of 4
+
 #### [day2#plan-sections] Seven sections, two pages, written before any result
 
 *An analysis plan*
@@ -424,6 +430,8 @@ Write a plan for a framed question, including the result that would change the d
 - Name the main threats to the validity of a plan
 - Show regression to the mean in data chosen for being extreme
 - Rank threats by how much they could change the decision
+
+Course map: Day 2 of 3, session 4 of 4
 
 #### [day2#threat-catalogue] Ten questions that could make the answer wrong
 

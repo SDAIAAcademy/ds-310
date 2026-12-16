@@ -86,6 +86,8 @@ setup complete
 - State an estimand with population, variable, contrast and summary
 - Write a decision rule a peer can apply without asking you
 
+Course map: Day 1 of 3, session 1 of 4
+
 #### [day1#worry-not-question] A request names a worry; a question names a decision
 
 *The request*
@@ -218,6 +220,8 @@ Reframe two vague requests as decision questions with an estimand (AI-off): two 
 - Match each type to description, an experiment, a causal analysis, a model or no analysis
 - Change the recommendation when a constraint changes
 
+Course map: Day 1 of 3, session 2 of 4
+
 #### [day1#four-labels] Each kind of question needs a different kind of analysis
 
 *Four labels*
@@ -328,6 +332,8 @@ Classify eight requests as descriptive, predictive, causal or unanswerable, name
 - Ask open questions that surface constraints and acceptable evidence
 - Record what was said apart from what was assumed
 
+Course map: Day 1 of 3, session 3 of 4
+
 #### [day1#three-groups] Map who decides, who uses the answer and who is affected
 
 *Who to talk to*
@@ -431,6 +437,8 @@ Interview a role-played operations manager and record constraints and acceptable
 - Estimate when each dataset in a plan can be ready
 - Apply classification, sharing time limits and minimisation to a data request
 - Cut a question's scope until it fits the deadline
+
+Course map: Day 1 of 3, session 4 of 4
 
 #### [day1#three-clocks] Three clocks decide whether a question is answerable in time
 
@@ -581,6 +589,8 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - Draw the meter-to-bill process as a diagram
 - Mark where the data can mislead, with a number from the data
 
+Course map: Day 2 of 3, session 1 of 4
+
 #### [day2#water-balance] Non-revenue water mixes water that leaked with water that was not billed
 
 *The domain*
@@ -707,6 +717,8 @@ Map the meter-to-bill process and mark where the data can mislead: a Mermaid pro
 - Tell the outcome a decision needs from the proxy that stands in for it
 - Check from past data whether a proxy tracks its outcome, and see the link break under a target
 - Write a framing card that names the outcome, the proxy, its check and a guardrail
+
+Course map: Day 2 of 3, session 2 of 4
 
 #### [day2#outcome-or-proxy] The decision needs an outcome; the number at hand is often a proxy
 
@@ -839,6 +851,8 @@ Test whether first-contact resolution and repair time tracked the outcomes custo
 - Compute what change the available data can detect
 - State in advance the result that would change the decision
 
+Course map: Day 2 of 3, session 3 of 4
+
 #### [day2#plan-sections] Seven sections, two pages, written before any result
 
 *An analysis plan*
@@ -952,6 +966,8 @@ Write a plan for a framed question, including the result that would change the d
 - Name the main threats to the validity of a plan
 - Show regression to the mean in data chosen for being extreme
 - Rank threats by how much they could change the decision
+
+Course map: Day 2 of 3, session 4 of 4
 
 #### [day2#threat-catalogue] Ten questions that could make the answer wrong
 
@@ -1103,6 +1119,8 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - Apply a checklist of five areas from question fit to communication
 - Score an analysis so another reviewer would score it alike
 
+Course map: Day 3 of 3, session 1 of 4
+
 #### [day3#rerun-first] A review starts by running the analysis, not by reading it
 
 *The first step*
@@ -1222,6 +1240,8 @@ Apply the checklist to a short notebook and score it in five areas, then compare
 - Measure each flaw's consequence with a recomputed number
 - Rank flaws by their effect on the decision
 
+Course map: Day 3 of 3, session 2 of 4
+
 #### [day3#seven-kinds] Seven kinds of flaw, four in each variant
 
 *The pool*
@@ -1331,6 +1351,8 @@ Review a seeded-flaw notebook, a variant of its own for each participant, and ra
 - Ask of any received analysis which units were in the population and which left before the data were drawn
 - Rebuild the full cohort from the records of the units that left, and recompute the result
 - Name survivorship, self-selection and selection on the outcome in received claims
+
+Course map: Day 3 of 3, session 3 of 4
 
 #### [day3#received-claim] Network planning says cast iron bursts least, so renew PVC first
 
@@ -1445,6 +1467,8 @@ Rerun a mains analysis that reads only the pipes still in service, rebuild the c
 - Rewrite a vague note as problem, consequence and fix
 - Order notes by consequence for the decision
 - Recommend the kind of analysis the request needed
+
+Course map: Day 3 of 3, session 4 of 4
 
 #### [day3#weak-strong-note] A note gets acted on when it names the problem, the consequence and the fix
 

@@ -70,6 +70,8 @@ setup complete
 - State an estimand with population, variable, contrast and summary
 - Write a decision rule a peer can apply without asking you
 
+Course map: Day 1 of 3, session 1 of 4
+
 #### [day1#worry-not-question] A request names a worry; a question names a decision
 
 *The request*
@@ -202,6 +204,8 @@ Reframe two vague requests as decision questions with an estimand (AI-off): two 
 - Match each type to description, an experiment, a causal analysis, a model or no analysis
 - Change the recommendation when a constraint changes
 
+Course map: Day 1 of 3, session 2 of 4
+
 #### [day1#four-labels] Each kind of question needs a different kind of analysis
 
 *Four labels*
@@ -312,6 +316,8 @@ Classify eight requests as descriptive, predictive, causal or unanswerable, name
 - Ask open questions that surface constraints and acceptable evidence
 - Record what was said apart from what was assumed
 
+Course map: Day 1 of 3, session 3 of 4
+
 #### [day1#three-groups] Map who decides, who uses the answer and who is affected
 
 *Who to talk to*
@@ -415,6 +421,8 @@ Interview a role-played operations manager and record constraints and acceptable
 - Estimate when each dataset in a plan can be ready
 - Apply classification, sharing time limits and minimisation to a data request
 - Cut a question's scope until it fits the deadline
+
+Course map: Day 1 of 3, session 4 of 4
 
 #### [day1#three-clocks] Three clocks decide whether a question is answerable in time
 

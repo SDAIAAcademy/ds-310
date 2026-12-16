@@ -53,6 +53,8 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - Apply a checklist of five areas from question fit to communication
 - Score an analysis so another reviewer would score it alike
 
+Course map: Day 3 of 3, session 1 of 4
+
 #### [day3#rerun-first] A review starts by running the analysis, not by reading it
 
 *The first step*
@@ -172,6 +174,8 @@ Apply the checklist to a short notebook and score it in five areas, then compare
 - Measure each flaw's consequence with a recomputed number
 - Rank flaws by their effect on the decision
 
+Course map: Day 3 of 3, session 2 of 4
+
 #### [day3#seven-kinds] Seven kinds of flaw, four in each variant
 
 *The pool*
@@ -281,6 +285,8 @@ Review a seeded-flaw notebook, a variant of its own for each participant, and ra
 - Ask of any received analysis which units were in the population and which left before the data were drawn
 - Rebuild the full cohort from the records of the units that left, and recompute the result
 - Name survivorship, self-selection and selection on the outcome in received claims
+
+Course map: Day 3 of 3, session 3 of 4
 
 #### [day3#received-claim] Network planning says cast iron bursts least, so renew PVC first
 
@@ -395,6 +401,8 @@ Rerun a mains analysis that reads only the pipes still in service, rebuild the c
 - Rewrite a vague note as problem, consequence and fix
 - Order notes by consequence for the decision
 - Recommend the kind of analysis the request needed
+
+Course map: Day 3 of 3, session 4 of 4
 
 #### [day3#weak-strong-note] A note gets acted on when it names the problem, the consequence and the fix
 

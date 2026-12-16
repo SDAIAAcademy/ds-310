@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "engine": "1.0.5",
+  "engine": "1.1.1",
   "build": {
     "at": "2026-12-15T11:42:07Z",
     "version": "2027.2.1",
@@ -51,7 +51,7 @@
       "n": 5,
       "session": 1,
       "title": "Requests are not questions",
-      "text": "Session 1 Requests are not questions Separate the decision behind a request from the topic it names State an estimand with population, variable, contrast and summary Write a decision rule a peer can apply without asking you 01",
+      "text": "Session 1 Requests are not questions Separate the decision behind a request from the topic it names State an estimand with population, variable, contrast and summary Write a decision rule a peer can apply without asking you 01 Day 1 From request to question You are here Day 2 Know the domain, plan the work Day 3 Review others' work Capstone",
       "href": "../slides/day1.html#s1"
     },
     {
@@ -150,7 +150,7 @@
       "n": 16,
       "session": 2,
       "title": "Question types",
-      "text": "Session 2 Question types Classify a request as descriptive, predictive, causal or unanswerable Match each type to description, an experiment, a causal analysis, a model or no analysis Change the recommendation when a constraint changes 02",
+      "text": "Session 2 Question types Classify a request as descriptive, predictive, causal or unanswerable Match each type to description, an experiment, a causal analysis, a model or no analysis Change the recommendation when a constraint changes 02 Day 1 From request to question You are here Day 2 Know the domain, plan the work Day 3 Review others' work Capstone",
       "href": "../slides/day1.html#s2"
     },
     {
@@ -240,7 +240,7 @@
       "n": 26,
       "session": 3,
       "title": "Interviewing a stakeholder",
-      "text": "Session 3 Interviewing a stakeholder Map decision makers, users and affected groups for a request Ask open questions that surface constraints and acceptable evidence Record what was said apart from what was assumed 03",
+      "text": "Session 3 Interviewing a stakeholder Map decision makers, users and affected groups for a request Ask open questions that surface constraints and acceptable evidence Record what was said apart from what was assumed 03 Day 1 From request to question You are here Day 2 Know the domain, plan the work Day 3 Review others' work Capstone",
       "href": "../slides/day1.html#s3"
     },
     {
@@ -330,7 +330,7 @@
       "n": 36,
       "session": 4,
       "title": "Feasibility and scope",
-      "text": "Session 4 Feasibility and scope Estimate when each dataset in a plan can be ready Apply classification, sharing time limits and minimisation to a data request Cut a question's scope until it fits the deadline 04",
+      "text": "Session 4 Feasibility and scope Estimate when each dataset in a plan can be ready Apply classification, sharing time limits and minimisation to a data request Cut a question's scope until it fits the deadline 04 Day 1 From request to question You are here Day 2 Know the domain, plan the work Day 3 Review others' work Capstone",
       "href": "../slides/day1.html#s4"
     },
     {
@@ -465,7 +465,7 @@
       "n": 4,
       "session": 1,
       "title": "How the data are made",
-      "text": "Session 1 How the data are made Read a briefing pack and an expert interview for how a metric is produced Draw the meter-to-bill process as a diagram Mark where the data can mislead, with a number from the data 01",
+      "text": "Session 1 How the data are made Read a briefing pack and an expert interview for how a metric is produced Draw the meter-to-bill process as a diagram Mark where the data can mislead, with a number from the data 01 Day 1 From request to question Day 2 Know the domain, plan the work You are here Day 3 Review others' work Capstone",
       "href": "../slides/day2.html#s1"
     },
     {
@@ -555,7 +555,7 @@
       "n": 14,
       "session": 2,
       "title": "Proxies and the outcome that matters",
-      "text": "Session 2 Proxies and the outcome that matters Tell the outcome a decision needs from the proxy that stands in for it Check from past data whether a proxy tracks its outcome, and see the link break under a target Write a framing card that names the outcome, the proxy, its check and a guardrail 02",
+      "text": "Session 2 Proxies and the outcome that matters Tell the outcome a decision needs from the proxy that stands in for it Check from past data whether a proxy tracks its outcome, and see the link break under a target Write a framing card that names the outcome, the proxy, its check and a guardrail 02 Day 1 From request to question Day 2 Know the domain, plan the work You are here Day 3 Review others' work Capstone",
       "href": "../slides/day2.html#s2"
     },
     {
@@ -663,7 +663,7 @@
       "n": 26,
       "session": 3,
       "title": "Analysis plans for observational questions",
-      "text": "Session 3 Analysis plans for observational questions Write an analysis plan for an observational question with data, comparison and threats to validity Compute what change the available data can detect State in advance the result that would change the decision 03",
+      "text": "Session 3 Analysis plans for observational questions Write an analysis plan for an observational question with data, comparison and threats to validity Compute what change the available data can detect State in advance the result that would change the decision 03 Day 1 From request to question Day 2 Know the domain, plan the work You are here Day 3 Review others' work Capstone",
       "href": "../slides/day2.html#s3"
     },
     {
@@ -753,7 +753,7 @@
       "n": 36,
       "session": 4,
       "title": "Threats to validity",
-      "text": "Session 4 Threats to validity Name the main threats to the validity of a plan Show regression to the mean in data chosen for being extreme Rank threats by how much they could change the decision 04",
+      "text": "Session 4 Threats to validity Name the main threats to the validity of a plan Show regression to the mean in data chosen for being extreme Rank threats by how much they could change the decision 04 Day 1 From request to question Day 2 Know the domain, plan the work You are here Day 3 Review others' work Capstone",
       "href": "../slides/day2.html#s4"
     },
     {
@@ -888,7 +888,7 @@
       "n": 4,
       "session": 1,
       "title": "A review checklist",
-      "text": "Session 1 A review checklist Rerun an analysis before judging it Apply a checklist of five areas from question fit to communication Score an analysis so another reviewer would score it alike 01",
+      "text": "Session 1 A review checklist Rerun an analysis before judging it Apply a checklist of five areas from question fit to communication Score an analysis so another reviewer would score it alike 01 Day 1 From request to question Day 2 Know the domain, plan the work Day 3 Review others' work You are here Capstone",
       "href": "../slides/day3.html#s1"
     },
     {
@@ -969,7 +969,7 @@
       "n": 13,
       "session": 2,
       "title": "Finding the flaws that matter",
-      "text": "Session 2 Finding the flaws that matter Locate seeded flaws cell by cell Measure each flaw's consequence with a recomputed number Rank flaws by their effect on the decision 02",
+      "text": "Session 2 Finding the flaws that matter Locate seeded flaws cell by cell Measure each flaw's consequence with a recomputed number Rank flaws by their effect on the decision 02 Day 1 From request to question Day 2 Know the domain, plan the work Day 3 Review others' work You are here Capstone",
       "href": "../slides/day3.html#s2"
     },
     {
@@ -1050,7 +1050,7 @@
       "n": 22,
       "session": 3,
       "title": "Survivorship and selection traps",
-      "text": "Session 3 Survivorship and selection traps Ask of any received analysis which units were in the population and which left before the data were drawn Rebuild the full cohort from the records of the units that left, and recompute the result Name survivorship, self-selection and selection on the outcome in received claims 03",
+      "text": "Session 3 Survivorship and selection traps Ask of any received analysis which units were in the population and which left before the data were drawn Rebuild the full cohort from the records of the units that left, and recompute the result Name survivorship, self-selection and selection on the outcome in received claims 03 Day 1 From request to question Day 2 Know the domain, plan the work Day 3 Review others' work You are here Capstone",
       "href": "../slides/day3.html#s3"
     },
     {
@@ -1140,7 +1140,7 @@
       "n": 32,
       "session": 4,
       "title": "Review notes people act on",
-      "text": "Session 4 Review notes people act on Rewrite a vague note as problem, consequence and fix Order notes by consequence for the decision Recommend the kind of analysis the request needed 04",
+      "text": "Session 4 Review notes people act on Rewrite a vague note as problem, consequence and fix Order notes by consequence for the decision Recommend the kind of analysis the request needed 04 Day 1 From request to question Day 2 Know the domain, plan the work Day 3 Review others' work You are here Capstone",
       "href": "../slides/day3.html#s4"
     },
     {

@@ -185,4 +185,4 @@ A framing card, analysis plan and peer review for a second synthetic case (a mun
 
 SDAIA Academy · Data Science Track · Problem Framing and Analytical Review
 
-Course version 2027.2.1 · engine 1.0.5 · built 2026-12-15 · commit 8dfe69e
+Course version 2027.2.1 · engine 1.1.1 · built 2026-12-15 · commit 8dfe69e
