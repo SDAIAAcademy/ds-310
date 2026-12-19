@@ -7,7 +7,7 @@
       "type": "single",
       "prompt": "The customer service manager writes: \"We need to know if the new call script is working.\" Her decision is whether to keep the script after the quarter. Which framing gives her a decision rule?",
       "options": [
-        "Report first-contact resolution every month for the next quarter, by district",
+        "Report calls settled at once every month for the next quarter, by district",
         "Keep it if 7-day repeat contacts fall 2 points against the old script",
         "Survey a sample of callers on whether they prefer the new script to the old",
         "Keep the script if agents mark more calls resolved than they did last year"
