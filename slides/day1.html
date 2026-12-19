@@ -162,11 +162,11 @@ setup complete</code></pre>
   <h2>A card is done when a peer can plan from it without asking you</h2>
   <pre class="code" data-file="Lab 1.1"><code class="language-python">U.card_gaps({"decision": "Look into the estimated bills",
              "decision_rule": "Act if the share is high"})</code></pre>
-  <pre class="code mt frag" data-frag="a" data-file="what a peer still asks"><code class="language-text">What is the decision maker?  What are the options?
+  <div class="mt frag" data-frag="a"><pre class="code" data-file="what a peer still asks"><code class="language-text">What is the decision maker?  What are the options?
 Is the decision written as a question that ends in a choice?
 Estimand: what is the population? ... the summary?
 Decision rule: at what number does the choice change?
-What does 'high' mean here, in a number?</code></pre>
+What does 'high' mean here, in a number?</code></pre></div>
   <aside class="notes"><p>Ask: "You receive these two lines. What do you have to ask before you can plan?" Collect three or four questions. Press 1: the helper's list. It is a rule check, not a judge: it lists what a planner would still ask. In the lab, aim for an empty list, then hand the card to a neighbour and ask what data they would fetch first. If they hesitate, the card is not done.</p></aside>
 </section>
 
@@ -238,7 +238,7 @@ What does 'high' mean here, in a number?</code></pre>
   <div class="cols cols-3">
     <div class="card c-cyan"><h4>C4</h4><p class="small">A text message before the reader's visit: an idea so far</p><p class="small mb0 frag" data-frag="a"><b>Yes.</b> Pick the accounts that get it at random</p></div>
     <div class="card c-cyan"><h4>C8</h4><p class="small">Smart meters, in one district since month 13</p><p class="small mb0 frag" data-frag="b"><b>No.</b> A causal analysis against similar districts</p></div>
-    <div class="card c-cyan"><h4>C3</h4><p class="small">A first-contact target, in every team since month 13</p><p class="small mb0 frag" data-frag="c"><b>No.</b> A causal analysis, and the weakest: nobody left to compare with</p></div>
+    <div class="card c-cyan"><h4>C3</h4><p class="small">A target to settle calls at once, everywhere since month 13</p><p class="small mb0 frag" data-frag="c"><b>No.</b> A causal analysis, and the weakest: nobody left to compare with</p></div>
   </div>
   <div class="callout note mt frag" data-frag="d"><b>The rule.</b> An experiment needs a change that can still be assigned at random.</div>
   <aside class="notes"><p>Ask the heading of each card before its press: "Experiment, or something else?" Press 1: C4 can be randomised. Press 2: C8 is done, but other districts were left alone. Press 3: C3 has no untreated group at all; say so in the recommendation. Press 4: the rule. From left to right the analyst has less control, and history often made the choice already. How to design and size the experiment is in DS-205; here the room only decides whether one is possible.</p></aside>
@@ -251,9 +251,9 @@ What does 'high' mean here, in a number?</code></pre>
     <div class="card c-coral"><h4>C6 as asked</h4><p class="small mb0">"Why do customers distrust us?" <span class="frag" data-frag="a">No decision, and no data on trust.</span></p></div>
     <div class="card c-teal frag" data-frag="b"><h4>C6 reframed</h4><p class="small mb0">"Which contact reasons are followed by a repeat contact within seven days most often, so we fix the top two first?"</p></div>
   </div>
-  <ul class="bullets mt">
+  <div class="mt"><ul class="bullets">
     <li class="frag" data-frag="c">Say what data would make it answerable, and what decision it would serve</li>
-  </ul>
+  </ul></div>
   <aside class="notes"><p>Ask: "What stops us from answering C6?" Press 1: two things are missing. Ask: "Reword it so that our contact log could answer it and someone could act." Give pairs a minute. Press 2: one version; it is the stretch of Lab 1.2. Press 3: what to send back with the label. The original would need a survey or interviews, and still has no decision. Do not produce a chart that pretends to answer it.</p></aside>
 </section>
 
@@ -354,7 +354,7 @@ What does 'high' mean here, in a number?</code></pre>
     <tr><th>Heard in the interview</th><th>What it changes</th></tr>
     <tr><td>Contacts linked by mobile number</td><td>Repeats from another phone are missed</td></tr>
     <tr><td>Contract renewal in four weeks</td><td><span class="frag" data-frag="a">The deadline, and the decision</span></td></tr>
-    <tr><td><dfn>First-contact resolution</dfn>, settling a call at once, is a bonus target since month 13</td><td><span class="frag" data-frag="b">"Resolved" is no longer a clean measure</span></td></tr>
+    <tr><td><dfn>First-contact resolution</dfn> (calls settled at once) carries a bonus since month 13</td><td><span class="frag" data-frag="b">"Resolved" is no longer a clean measure</span></td></tr>
     <tr><td>Recordings need the data protection officer</td><td><span class="frag" data-frag="c">No call audio in a two-week plan</span></td></tr>
     <tr><td>Trusts repeats within seven days, not the survey</td><td><span class="frag" data-frag="c">Which measure the answer uses</span></td></tr>
   </table>
@@ -480,7 +480,7 @@ What does 'high' mean here, in a number?</code></pre>
     <div class="card c-coral"><h4>Tempting</h4><p class="small mb0">"Billing reads are ready in two days: take them, we might link bursts to customers later."</p></div>
     <div class="card c-teal frag" data-frag="a"><h4>Better</h4><p class="small mb0">"The burst question needs repairs and temperature. Billing brings names, mobiles and national IDs it does not need."</p></div>
   </div>
-  <div class="callout tip mt frag" data-frag="b"><b><dfn data-term="data minimisation|minimisation">Data minimisation</dfn>:</b> on the card, a reason for every dataset kept.</div>
+  <div class="callout tip mt frag" data-frag="b">This is <dfn data-term="data minimisation|minimisation">data minimisation</dfn>: on the card, a reason for every dataset kept.</div>
   <aside class="notes"><p>Read the tempting line. Ask: "What would linking bursts to customers decide?" Usually nothing on this question. Press 1: the smaller request. Press 2: the name of the habit and its place on the card. "We might need it later" is the phrase to listen for: the purpose sets the minimum, and a later purpose is a later request.</p></aside>
 </section>
 

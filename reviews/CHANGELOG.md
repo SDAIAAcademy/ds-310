@@ -1,5 +1,16 @@
 # Changes
 
+## 2027.3.0 (2026-12-20)
+
+- Pacing: content slides now reveal in presses, and the speaker notes follow the presses. Each new term is marked where it is introduced.
+- Added: `course-map` and `course-assumes` (day 1), the course map and one opening recap.
+- Moved: `clean-answer` (day 3) comes straight after `seven-kinds`, before the consequences are measured.
+- Changed: wording tightened on most content slides of days 1 to 3; headings are a mix of questions and statements.
+- Fixed: the heading of `inventory-days` (day 1) said two datasets arrive in time; three are ready by day 6, and billing reads are left out because the question does not need them.
+- Fixed: the notes of `ranked-notes` (day 3) now match the key of Lab 3.4: three critical, three major, two minor.
+- Practice question `q-framing-01`: option A uses plain words; the answer is unchanged.
+- Capstone: the closing slide names DS-307 and DS-407 as the next courses.
+
 ## 2027.2.1 (2026-12-15)
 
 - Notes: `outcome-or-proxy` (day 2, session 2) recalls DS-207, which checks a proxy label by group at equal need, and says what this session asks instead.
