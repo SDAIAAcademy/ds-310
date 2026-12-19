@@ -26,38 +26,38 @@
 
 <section class="slide section" id="s1" data-auto="section" data-session="1"></section>
 
-<section class="slide" id="rerun-first" data-lo="LO5">
+<section class="slide" id="rerun-first" data-lo="LO5" data-label="The first step">
   <div class="kicker">The first step</div>
   <h2>A review starts by running the analysis, not by reading it</h2>
   <div class="flow">
-    <div class="step c-teal"><b>Rerun</b>does it run, from the supplied data?</div>
-    <div class="arrow">→</div>
-    <div class="step c-cyan"><b>Reconcile</b>does every sentence match the output above it?</div>
-    <div class="arrow">→</div>
-    <div class="step c-purple"><b>Check five areas</b>from question to communication</div>
+    <div class="step c-teal frag" data-frag="a"><b>Rerun</b>does it run, from the supplied data?</div>
+    <div class="arrow frag" data-frag="b">→</div>
+    <div class="step c-cyan frag" data-frag="b"><b>Reconcile</b>does every sentence match the output above it?</div>
+    <div class="arrow frag" data-frag="c">→</div>
+    <div class="step c-purple frag" data-frag="c"><b>Check five areas</b>from question to communication</div>
   </div>
-  <div class="callout warn mt"><b>What goes wrong.</b> The reviewer reads a fluent text, agrees, and never sees that the code prints something else.</div>
-  <aside class="notes"><p>The order matters: rerunning first stops the prose from setting your expectations. In Lab 3.1 the rerun alone catches one of the flaws.</p></aside>
+  <div class="callout warn mt frag" data-frag="d"><b>What goes wrong.</b> The reviewer reads a fluent text, agrees, and never sees that the code prints something else.</div>
+  <aside class="notes"><p>Press 1: rerun. Press 2: compare each sentence with its output. Press 3: only then the checklist. Ask: "Suppose you read the text first. What can happen?" Press 4: the prose sets your expectations, and you stop looking at the output. In Lab 3.1 the rerun alone catches one of the flaws.</p></aside>
 </section>
 
-<section class="slide" id="five-areas" data-lo="LO5">
+<section class="slide" id="five-areas" data-lo="LO5" data-label="The checklist">
   <div class="kicker">The checklist</div>
   <h2>Five areas, from the question to the words, scored 0 to 2</h2>
   <table class="t small">
     <tr><th>Area</th><th>2</th><th>1</th><th>0</th></tr>
-    <tr><td><b>Question fit</b></td><td>Answers the decision asked</td><td>A nearby question</td><td>Another question</td></tr>
-    <tr><td><b>Data handling</b></td><td>Right rows and denominators, checked</td><td>One unchecked step</td><td>A step that changes the answer</td></tr>
-    <tr><td><b>Method</b></td><td>Fits the question type, with a comparison</td><td>Fits, but weak</td><td>Does not fit</td></tr>
-    <tr><td><b>Inference</b></td><td>Claims match evidence, uncertainty stated</td><td>Some overreach</td><td>Claims what the data cannot show</td></tr>
-    <tr><td><b>Communication</b></td><td>The reader acts correctly</td><td>Misleading in part</td><td>Misleads</td></tr>
+    <tr><td><b>Question fit</b></td><td>Answers the decision asked</td><td class="frag" data-frag="a">A nearby question</td><td class="frag" data-frag="a">Another question</td></tr>
+    <tr><td><b>Data handling</b></td><td>Right rows, divided by the right total, checked</td><td class="frag" data-frag="a">One unchecked step</td><td class="frag" data-frag="a">A step that changes the answer</td></tr>
+    <tr><td><b>Method</b></td><td>Fits the question type, with a comparison</td><td class="frag" data-frag="a">Fits, but weak</td><td class="frag" data-frag="a">Does not fit</td></tr>
+    <tr><td><b><dfn>Inference</dfn></b></td><td>Claims match evidence, uncertainty stated</td><td class="frag" data-frag="a">Some overreach</td><td class="frag" data-frag="a">Claims what the data cannot show</td></tr>
+    <tr><td><b>Communication</b></td><td>The reader acts correctly</td><td class="frag" data-frag="a">Misleading in part</td><td class="frag" data-frag="a">Misleads</td></tr>
   </table>
-  <div class="callout note mt"><b>Evidence for each score.</b> Score each area against its anchors, and write one sentence of evidence for it. A score without evidence is an opinion.</div>
-  <aside class="notes"><p>The five areas are those of outcome 5. Anchored levels are what make two reviewers agree: a score without a sentence of evidence is an opinion. DS-407 later turns such a checklist into a team standard; here it is a personal tool.</p></aside>
+  <div class="callout note mt frag" data-frag="b">These written levels are the <dfn data-term="anchor|anchors">anchors</dfn>. Score each area against them, with one sentence of evidence: a score without evidence is an opinion.</div>
+  <aside class="notes"><p>Read the five areas with their "2" column: what good looks like. Press 1: what a 1 and a 0 look like; read one row, not all. Press 2: the name of the levels and the rule for using them. Anchors are what make two reviewers agree. Here the checklist is a personal tool; depth on turning one into a team standard is in DS-407.</p></aside>
 </section>
 
-<section class="slide" id="short-notebook" data-lo="LO5">
-  <div class="kicker">The rerun catches it</div>
-  <h2>The sentence was not written from the output</h2>
+<section class="slide" id="short-notebook" data-lo="LO5" data-label="Two cells">
+  <div class="kicker">Two cells of a short notebook</div>
+  <h2>Read the output, then the sentence. Would you sign it?</h2>
   <div class="cols cols-2">
     <pre class="code" data-file="cell 2 output"><code class="language-text">district
 D5    707
@@ -67,18 +67,18 @@ D6    684
 D1    668
 D2    635</code></pre>
     <div class="stack">
-      <div class="card c-coral"><h4>Cell 3 prints</h4><p class="small mb0">"District D4 has the most contacts, so it is where service is worst. Move two agents to the District D4 queue."</p></div>
-      <div class="card c-teal"><h4>The output says</h4><p class="small mb0">District D5 has the most contacts, 707 against 705: and a count of contacts is not a measure of service anyway.</p></div>
+      <div class="card c-navy"><h4>Cell 3 prints</h4><p class="small mb0">"District D4 has the most contacts, so it is where service is worst. Move two agents to the District D4 queue."</p></div>
+      <div class="card c-teal frag" data-frag="a"><h4>The output says</h4><p class="small mb0">District D5 has the most contacts, 707 against 705. <span class="frag" data-frag="b">And a count of contacts is not a measure of service anyway.</span></p></div>
     </div>
   </div>
-  <aside class="notes"><p>From the Lab 3.1 rerun, contacts in months 13 to 24. Two flaws on one slide: the text contradicts the output (communication), and volume is read as quality (method and inference). Ask how many in the room would have caught the first without rerunning.</p></aside>
+  <aside class="notes"><p>Contacts by district, months 13 to 24. Give the room twenty silent seconds, then ask the heading. Press 1: the text contradicts the output, so the sentence was not written from it. Ask: "Suppose District D4 were first. Would you move the agents?" Press 2: volume is read as quality. The first flaw is communication; the second is method and inference. From the Lab 3.1 rerun. Ask how many would have caught the first one without rerunning.</p></aside>
 </section>
 
-<section class="slide" id="service-measure" data-lo="LO5">
-  <div class="kicker">Method</div>
-  <h2>A measure of service ranks the districts differently</h2>
+<section class="slide" id="service-measure" data-lo="LO5" data-label="One check">
+  <div class="kicker">One check by the reviewer</div>
+  <h2>Is service really worst in District D4?</h2>
   <div class="cols cols-2">
-    <div class="bars">
+    <div class="bars frag" data-frag="a">
       <div class="row"><span>District D1</span><div class="bar c-coral" style="--w:84%"></div><span class="val">28.0%</span></div>
       <div class="row"><span>District D6</span><div class="bar c-amber" style="--w:82%"></div><span class="val">27.2%</span></div>
       <div class="row"><span>District D5</span><div class="bar c-cyan" style="--w:80%"></div><span class="val">26.6%</span></div>
@@ -87,39 +87,38 @@ D2    635</code></pre>
       <div class="row"><span>District D3</span><div class="bar c-cyan" style="--w:76%"></div><span class="val">25.3%</span></div>
     </div>
     <ul class="bullets">
-      <li>Contacts followed by another within 7 days, months 13 to 24</li>
-      <li>The districts sit within three points of each other: no district stands out</li>
-      <li>A reviewer may run one check of their own; they do not redo the analysis</li>
+      <li>A measure of service: contacts followed by another within 7 days, months 13 to 24</li>
+      <li class="frag" data-frag="b">All districts sit within three points: <b>none stands out</b></li>
+      <li class="frag" data-frag="c">A reviewer may run one check of their own; they do not redo the analysis</li>
     </ul>
   </div>
-  <aside class="notes"><p>Lab 3.1, task 3. The differences are small and likely noise: the honest finding is "no district is clearly worse", which also means moving agents to District D4 is unsupported. Keep the reviewer's role clear: one check that tests the claim, then a note.</p></aside>
+  <aside class="notes"><p>Read the measure. Ask: "Where will District D4 come: first, middle, last?" Press 1: fourth of six, a different order. Ask: "So should the agents go to District D1?" Press 2: no; the differences are small and likely noise. The honest finding is "no district is clearly worse", which also means that moving agents to District D4 is unsupported. Press 3: the limit of the reviewer's role: one check that tests the claim, then a note. Lab 3.1, task 3.</p></aside>
 </section>
 
-<section class="slide" id="score-sheet" data-lo="LO5">
+<section class="slide" id="score-sheet" data-lo="LO5" data-label="The score">
   <div class="kicker">The score</div>
-  <h2>Two points out of ten, each with its sentence</h2>
+  <h2>How would you score the short notebook?</h2>
   <table class="t small">
     <tr><th>Area</th><th class="num">Score</th><th>Why</th></tr>
-    <tr><td>Question fit</td><td class="num">1</td><td>Answers "most contacts", not "worst service"</td></tr>
-    <tr><td>Data handling</td><td class="num">1</td><td>Raw counts; District D4's access problems drive billing calls</td></tr>
-    <tr><td>Method</td><td class="num">0</td><td>A count of contacts does not measure service</td></tr>
-    <tr><td>Inference</td><td class="num">0</td><td>Volume read as quality; staff moved on it</td></tr>
-    <tr><td>Communication</td><td class="num">0</td><td>Names District D4; the output shows District D5 first</td></tr>
+    <tr><td>Question fit</td><td class="num"><span class="frag" data-frag="a">1</span></td><td><span class="frag" data-frag="a">Answers "most contacts", not "worst service"</span></td></tr>
+    <tr><td>Data handling</td><td class="num"><span class="frag" data-frag="a">1</span></td><td><span class="frag" data-frag="a">Raw counts; District D4's access problems drive billing calls</span></td></tr>
+    <tr><td>Method</td><td class="num"><span class="frag" data-frag="b">0</span></td><td><span class="frag" data-frag="b">A count of contacts does not measure service</span></td></tr>
+    <tr><td>Inference</td><td class="num"><span class="frag" data-frag="b">0</span></td><td><span class="frag" data-frag="b">Volume read as quality; staff moved on it</span></td></tr>
+    <tr><td>Communication</td><td class="num"><span class="frag" data-frag="c">0</span></td><td><span class="frag" data-frag="c">Names District D4; the output shows District D5 first</span></td></tr>
   </table>
-  <div class="callout note mt"><b>Read the low scores together.</b> The analysis answered another question, so its method and its claim fail with it.</div>
-  <aside class="notes"><p>The reference score of Lab 3.1. The lab accepts a score within one point per area. Where a participant is two points away, ask for their sentence: usually they read the text and skipped the output.</p></aside>
+  <div class="callout note mt frag" data-frag="d"><b>Two points out of ten.</b> The analysis answered another question, so its method and its claim fail with it.</div>
+  <aside class="notes"><p>Ask for a show of fingers, 0 to 2, area by area, with one sentence of evidence. Press 1: question fit and data handling. Press 2: method and inference. Press 3: communication. Press 4: the total, and how to read the low scores together.</p><p>This is the reference score of Lab 3.1, which accepts a score within one point per area. Where a participant is two points away, ask for their sentence: usually they read the text and skipped the output.</p></aside>
 </section>
 
-<section class="slide" id="reviewer-agreement" data-lo="LO5">
-  <div class="kicker">Calibration</div>
+<section class="slide" id="reviewer-agreement" data-lo="LO5" data-label="Two reviewers">
+  <div class="kicker">Two reviewers</div>
   <h2>A checklist is useful when two reviewers land within a point</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>Anchors</h4><p class="small mb0">What a 2, a 1 and a 0 look like, written down before scoring</p></div>
-    <div class="card c-cyan"><h4>Evidence</h4><p class="small mb0">One sentence per score that points at a cell or a number</p></div>
-    <div class="card c-purple"><h4>Compare</h4><p class="small mb0">Two reviewers score alone, then discuss only the gaps of two points</p></div>
+    <div class="card c-teal frag" data-frag="a"><h4>Anchors</h4><p class="small mb0">What a 2, a 1 and a 0 look like, written down before scoring</p></div>
+    <div class="card c-cyan frag" data-frag="a"><h4>Evidence</h4><p class="small mb0">One sentence per score that points at a cell or a number</p></div>
+    <div class="card c-purple frag" data-frag="b"><h4>Compare</h4><p class="small mb0">Two reviewers score alone, then discuss only the gaps of two points</p></div>
   </div>
-  <div class="callout note mt"><b>Pointer.</b> Team review standards (who reviews what, sign-off rules) are DS-407.</div>
-  <aside class="notes"><p>Calibration is cheap: ten minutes on a shared notebook once a quarter. The pointer marks the boundary set by the catalog: this course is about the individual reviewer's judgement.</p></aside>
+  <aside class="notes"><p>Press 1: the two things the room already has. Ask: "You gave the method 2 and your colleague gave it 0. What now?" Most say: take the average. Press 2: compare the evidence, and only where the gap is two points. It is cheap: ten minutes on a shared notebook once a quarter.</p><p>This course is about the individual reviewer's judgement. Team review standards (who reviews what, sign-off rules) are in DS-407.</p></aside>
 </section>
 
 <section class="slide" id="check-checklist" data-lo="LO5">
@@ -146,91 +145,91 @@ D2    635</code></pre>
 
 <section class="slide section" id="s2" data-auto="section" data-session="2"></section>
 
-<section class="slide" id="seven-kinds" data-lo="LO5">
-  <div class="kicker">The pool</div>
-  <h2>Seven kinds of flaw, four in each variant</h2>
+<section class="slide" id="seven-kinds" data-lo="LO5" data-label="The pool">
+  <div class="kicker">The junior analyst's notebook</div>
+  <h2>Seven kinds of <dfn data-term="seeded flaw|seeded flaws">seeded flaw</dfn>, planted for practice: four in each copy</h2>
   <table class="t small">
     <tr><th></th><th>Kind of flaw</th><th>Area</th></tr>
-    <tr><td>F1</td><td>Success measured by an activity, not the outcome</td><td>Question fit</td></tr>
-    <tr><td>F2</td><td>A join on a text key silently drops rows</td><td>Data handling</td></tr>
-    <tr><td>F3</td><td>Before-after in one unit, no comparison, months that mix changes</td><td>Method</td></tr>
-    <tr><td>F4</td><td>Significance or certainty claimed with no interval</td><td>Inference</td></tr>
-    <tr><td>F5</td><td>Volumes not adjusted for the billing period</td><td>Data handling</td></tr>
-    <tr><td>F6</td><td>A chart axis that does not start at zero</td><td>Communication</td></tr>
-    <tr><td>F7</td><td>Estimated bills dropped from billed volume</td><td>Data handling</td></tr>
+    <tr><td>F1</td><td>Success measured by an activity, not the outcome</td><td><span class="frag" data-frag="a">Question fit</span></td></tr>
+    <tr><td>F2</td><td>Two tables joined on a name: rows spelt differently vanish</td><td><span class="frag" data-frag="a">Data handling</span></td></tr>
+    <tr><td>F3</td><td>Before-after in one unit, no comparison, months that mix changes</td><td><span class="frag" data-frag="a">Method</span></td></tr>
+    <tr><td>F4</td><td>Significance or certainty claimed with no interval</td><td><span class="frag" data-frag="b">Inference</span></td></tr>
+    <tr><td>F5</td><td>Volumes not adjusted for the billing period</td><td><span class="frag" data-frag="b">Data handling</span></td></tr>
+    <tr><td>F6</td><td>A chart axis that does not start at zero</td><td><span class="frag" data-frag="b">Communication</span></td></tr>
+    <tr><td>F7</td><td>Estimated bills dropped from billed volume</td><td><span class="frag" data-frag="b">Data handling</span></td></tr>
   </table>
-  <div class="callout note mt"><b>Quiet flaws.</b> Three of the seven are in data handling. They are hard to see: the code runs and the numbers look normal.</div>
-  <aside class="notes"><p>Every participant's variant of the junior analyst's analysis holds four of these, always with at least one of F1 or F3. F7 also flips the decision on its own (2.34 to 4.16 points in the Lab 3.2 run), so a participant who holds it has more than one decision-flipping flaw to rank first. The pool is public; which four you have is not. Each kind was met on Days 1 and 2: the review uses that domain knowledge.</p></aside>
+  <div class="callout note mt frag" data-frag="c"><b>Quiet flaws.</b> Three of the seven are in data handling. They are hard to see: the code runs and the numbers look normal.</div>
+  <aside class="notes"><p>The notebook says "buy the loggers". Read F1 to F3 and ask: "Which of the five areas does each belong to?" Press 1: the three areas. Do the same with F4 to F7. Press 2: the rest. Press 3: the group that reviewers miss most.</p><p>Every participant's copy, or variant, holds four of these, always with at least one of F1 or F3. F7 also flips the decision on its own (2.34 to 4.16 points in the Lab 3.2 run), so a participant who holds it has more than one decision-flipping flaw to rank first. The pool is public; which four you have is not. Each kind was met on Days 1 and 2.</p></aside>
 </section>
 
-<section class="slide" id="consequence-defined" data-lo="LO5">
-  <div class="kicker">Consequence</div>
-  <h2>The consequence of a flaw is what it does to the answer, measured</h2>
-  <div class="flow">
-    <div class="step c-teal"><b>The analysis with no flaw</b>the reference answer</div>
-    <div class="arrow">→</div>
-    <div class="step c-coral"><b>The analysis with only this flaw</b>the flawed answer</div>
-    <div class="arrow">→</div>
-    <div class="step c-navy"><b>The difference</b>points moved, and does the decision flip?</div>
-  </div>
-  <pre class="code mt" data-file="Lab 3.2"><code class="language-python">U.consequence(MY_NUMBER, "F3")
-# clean 2.34 → flawed 4.12 points; decision: do not buy → buy</code></pre>
-  <div class="callout note mt"><b>One flaw at a time.</b> With several flaws present, one flaw can hide what another does to the answer.</div>
-  <aside class="notes"><p>Isolating one flaw at a time keeps flaws from masking each other: with F1 present, no flaw changes the printed number, because the headline is about leaks. In real reviews you rarely have the clean version; you estimate the consequence by fixing the flaw and rerunning, as the stretch does.</p></aside>
-</section>
-
-<section class="slide" id="variant-zero" data-lo="LO5">
-  <div class="kicker">Variant 0</div>
-  <h2>Two of four flaws reverse the recommendation; two change nothing</h2>
-  <table class="t">
-    <tr><th>Flaw alone</th><th class="num">Effect, points</th><th>Decision</th></tr>
-    <tr class="hl"><td>F1 · success measured as leaks found (rose 3.4 times)</td><td class="num">none</td><td>buy</td></tr>
-    <tr class="hl"><td>F3 · months 10 to 12 against 13 to 15, District D2 only</td><td class="num">4.12</td><td>buy</td></tr>
-    <tr><td>F2 · join drops rows spelt "District-D2"</td><td class="num">2.34</td><td>do not buy</td></tr>
-    <tr><td>F6 · chart axis from 20%</td><td class="num">2.34</td><td>do not buy</td></tr>
-  </table>
-  <div class="callout note mt"><b>The order.</b> Rank flaws by what each does to the decision, not by the order you found them or the work to fix them.</div>
-  <aside class="notes"><p>The Lab 3.2 run of variant 0, the one you demonstrate. F2 drops about a third of District D2's repair rows and changes the effect by nothing: the effect comes from the water balance. A reviewer who leads with F2 because it was the first found has the order wrong.</p></aside>
-</section>
-
-<section class="slide" id="clean-answer" data-lo="LO5 LO4">
-  <div class="kicker">The answer</div>
-  <h2>Without the flaws, detection cut non-revenue water by 2.3 points: do not buy</h2>
+<section class="slide" id="clean-answer" data-lo="LO5 LO4" data-label="The clean analysis">
+  <div class="kicker">The clean analysis</div>
+  <h2>With no flaw in it, what does the analysis say: buy, or not?</h2>
   <div class="cols cols-2">
-    <div class="stat center"><div class="big">2.3</div><div class="lbl">points, 95% interval 1.4 to 3.3, against the other districts without District D3</div></div>
+    <div class="stat center frag" data-frag="a"><div class="big">2.3</div><div class="lbl">points less non-revenue water, 95% interval 1.4 to 3.3, against the other districts without District D3</div></div>
     <ul class="bullets">
-      <li>The plan of Lab 2.3 fixed the rule before: below 3 points, do not buy</li>
       <li>The junior analyst's notebook said buy, on leaks found rising 3.4 times</li>
-      <li>The fall is real but small: worth knowing, not worth the loggers at this price</li>
+      <li>The plan of Lab 2.3 fixed the rule before: below 3 points, do not buy</li>
+      <li class="frag" data-frag="b"><b>Do not buy.</b> The fall is real but small: worth knowing, not worth the loggers at this price</li>
     </ul>
   </div>
-  <aside class="notes"><p>Reveal the prediction from the Day 2 review checkpoint. The interval reaches above 3, so say it plainly: the data are consistent with a benefit up to 3.3 points, and the rule written in advance says do not buy. That is what pre-commitment is for.</p></aside>
+  <aside class="notes"><p>This settles the prediction made in this morning's review of Day 2. Ask for a last show of hands. Press 1: the effect. Press 2: the decision. The interval reaches above 3, so say it plainly: the data are consistent with a benefit of up to 3.3 points, and the rule written in advance says do not buy. That is what fixing the rule first is for.</p></aside>
 </section>
 
-<section class="slide" id="rank-rule" data-lo="LO5">
-  <div class="kicker">Ranking</div>
+<section class="slide" id="consequence-defined" data-lo="LO5" data-label="One flaw alone">
+  <div class="kicker">One flaw alone</div>
+  <h2>The <dfn data-term="consequence|consequences">consequence</dfn> of a flaw is what it does to the answer, measured</h2>
+  <div class="flow">
+    <div class="step c-teal frag" data-frag="a"><b>The analysis with no flaw</b>the reference answer</div>
+    <div class="arrow frag" data-frag="a">→</div>
+    <div class="step c-coral frag" data-frag="a"><b>The analysis with only this flaw</b>the flawed answer</div>
+    <div class="arrow frag" data-frag="b">→</div>
+    <div class="step c-navy frag" data-frag="b"><b>The difference</b>points moved, and does the decision flip?</div>
+  </div>
+  <pre class="code mt frag" data-frag="c" data-file="Lab 3.2"><code class="language-python">U.consequence(MY_NUMBER, "F3")
+# clean 2.34 → flawed 4.12 points; decision: do not buy → buy</code></pre>
+  <div class="callout note mt frag" data-frag="d"><b>One flaw at a time.</b> With several flaws present, one can hide what another does to the answer.</div>
+  <aside class="notes"><p>Press 1: run it twice, clean and with one flaw. Press 2: compare. Say: "F3 is the before-after in one district." Ask: "Guess: does it move the answer past the 3-point rule?" Press 3: 4.12, so the decision flips. Press 4: why one at a time: with F1 present no flaw changes the printed number, because the headline is about leaks.</p><p>In real reviews you rarely have the clean version; you estimate the consequence by fixing the flaw and rerunning, as the stretch of Lab 3.2 does.</p></aside>
+</section>
+
+<section class="slide" id="variant-zero" data-lo="LO5" data-label="Variant 0">
+  <div class="kicker">Variant 0, the shared example</div>
+  <h2>Which of these four flaws change the decision?</h2>
+  <table class="t">
+    <tr><th>Flaw alone</th><th class="num">Effect, points</th><th>Decision</th></tr>
+    <tr><td>F3 · months 10 to 12 against 13 to 15, District D2 only</td><td class="num">4.12</td><td>buy</td></tr>
+    <tr><td>F1 · success measured as leaks found (rose 3.4 times)</td><td class="num"><span class="frag" data-frag="a">none</span></td><td><span class="frag" data-frag="a">buy</span></td></tr>
+    <tr><td>F2 · join drops rows spelt "District-D2"</td><td class="num"><span class="frag" data-frag="b">2.34</span></td><td><span class="frag" data-frag="b">do not buy</span></td></tr>
+    <tr><td>F6 · chart axis from 20%</td><td class="num"><span class="frag" data-frag="b">2.34</span></td><td><span class="frag" data-frag="b">do not buy</span></td></tr>
+  </table>
+  <div class="callout note mt frag" data-frag="c"><b>Two reverse the recommendation, two change nothing.</b> Rank them by that, not by the work to fix them.</div>
+  <aside class="notes"><p>F3 is filled in from the slide before. The clean answer is 2.34, do not buy. Ask about F1: "What does the reader decide?" Press 1: there is no effect in points at all, and the reader buys. Ask about F2 and F6: "Does the answer move?" Press 2: it does not. F2 drops about a third of District D2's repair rows, but the effect comes from the water balance. Press 3: the split. A reviewer who leads with F2 because it was found first has the order wrong.</p><p>This is the Lab 3.2 run of variant 0, the one you demonstrate.</p></aside>
+</section>
+
+<section class="slide" id="rank-rule" data-lo="LO5" data-label="The ranking">
+  <div class="kicker">The ranking</div>
   <h2>Rank by consequence, not by the order you found the flaws</h2>
   <ol class="bullets">
-    <li><b>Flips the decision</b>: F1 and F3 in variant 0; F7 too where it appears (+1.8 points, past the rule)</li>
-    <li><b>Moves the number</b>, by how many points: none here; F5 moves it by 0.02 in other variants</li>
-    <li><b>Misleads without moving a number</b>: an axis, an unstated uncertainty</li>
-    <li><b>No effect on this answer</b>: still worth a note if it can bite elsewhere (the join)</li>
+    <li class="frag" data-frag="a"><b>Flips the decision</b>: F1 and F3 in variant 0; F7 too where it appears (+1.8 points, past the rule)</li>
+    <li class="frag" data-frag="b"><b>Moves the number</b>, by how many points: none here; F5 moves it by 0.02 in other variants</li>
+    <li class="frag" data-frag="c"><b>Misleads without moving a number</b>: an axis, an unstated uncertainty</li>
+    <li class="frag" data-frag="d"><b>No effect on this answer</b>: still worth a note if it can bite elsewhere (the join)</li>
   </ol>
-  <aside class="notes"><p>This is the ranking rule the lab checks. Flaws found first are usually the easiest to see (a chart, a spelling), which is exactly why the order of finding is a poor order of reporting.</p></aside>
+  <aside class="notes"><p>Press 1: the top group. Press 2: the flaws that move the number but not the decision. Ask: "The chart axis and the join both leave the answer at 2.34. Which note goes higher?" Press 3: the axis, because it misleads a reader of this report. Press 4: the join, which can bite the next analysis. This is the rule the lab checks. Flaws found first are usually the easiest to see, which is why the order of finding is a poor order of reporting.</p></aside>
 </section>
 
-<section class="slide" id="own-variant" data-lo="LO5">
-  <div class="kicker">Authenticity</div>
+<section class="slide" id="own-variant" data-lo="LO5" data-label="Your own copy">
+  <div class="kicker">Your own copy</div>
   <h2>Each participant reviews a variant of their own, checked without a visible key</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li>Your participant number picks four flaws from the pool</li>
-      <li><code>U.flags_correct</code> compares a hash of your flags with the variant's</li>
-      <li>Right or wrong, without revealing which flaws you missed</li>
+      <li class="frag" data-frag="a">Your participant number picks four flaws from the pool</li>
+      <li class="frag" data-frag="b"><code>U.flags_correct</code> compares a hash (a scrambled copy) of your flags with the variant's</li>
+      <li class="frag" data-frag="b">Right or wrong, without revealing which flaws you missed</li>
     </ul>
-    <div class="card tint c-navy"><h4>In the capstone</h4><p class="small mb0">The assessed review uses unseen variants made for each participant; review notes are matched against your own seeded flaws.</p></div>
+    <div class="card tint c-navy frag" data-frag="c"><h4>In the capstone</h4><p class="small mb0">The assessed review uses unseen variants made for each participant; review notes are matched against your own seeded flaws.</p></div>
   </div>
-  <aside class="notes"><p>The lab's variants are practice: their generator is in the public repository. The capstone variants are prepared by the trainer outside the repository and are never published. Tell participants this openly; it removes the temptation and explains the design.</p></aside>
+  <aside class="notes"><p>Press 1: where the variant comes from. Press 2: how the check works without giving the key away. Press 3: the capstone. The lab's variants are practice: their generator is in the public repository. The capstone variants are prepared by the trainer outside the repository and are never published. Tell participants this openly; it removes the temptation and explains the design.</p></aside>
 </section>
 
 <section class="slide" id="check-consequence" data-lo="LO5">
@@ -257,7 +256,7 @@ D2    635</code></pre>
 
 <section class="slide section" id="s3" data-auto="section" data-session="3"></section>
 
-<section class="slide" id="received-claim" data-lo="LO5">
+<section class="slide" id="received-claim" data-lo="LO5" data-label="The mains analysis">
   <div class="kicker">The received analysis</div>
   <h2>Network planning says cast iron bursts least, so renew PVC first</h2>
   <table class="t">
@@ -266,80 +265,85 @@ D2    635</code></pre>
     <tr><td>Ductile iron, laid 1990 to 2004</td><td class="num">7.8</td></tr>
     <tr><td>PVC, laid 2005 to 2016</td><td class="num">10.4</td></tr>
   </table>
-  <div class="callout note mt"><b>It reruns exactly.</b> The question is which rows went in.</div>
-  <aside class="notes"><p>Lab 3.3, task 2. The analysis is short, clean and reproducible: the Session 1 checklist finds little. Ask the room whether they would forward it to the capital committee. Then ask what an asset register is: a list of the assets in service today.</p></aside>
+  <div class="callout note mt frag" data-frag="a"><b>It reruns exactly.</b> But the register lists only the mains in service today.</div>
+  <aside class="notes"><p>Read the claim and the table. The analysis is short, clean and reproducible: the Session 1 checklist finds little. Ask: "Would you forward it to the capital committee? What exactly is in an asset register?" The oldest pipes burst least, which should surprise the room. Press 1: the numbers are right for the rows that went in, and the rows are today's mains. Lab 3.3, task 2.</p></aside>
 </section>
 
-<section class="slide" id="who-is-missing" data-lo="LO5">
-  <div class="kicker">Who left</div>
-  <h2>The register lists survivors: mains replaced after two bursts left it</h2>
+<section class="slide" id="who-is-missing" data-lo="LO5" data-label="600 mains">
+  <div class="kicker">600 mains</div>
+  <h2>Which mains left the register, and why?</h2>
   <div class="flow">
     <div class="step c-navy"><b>600 mains</b>in the ground, start of 2022</div>
-    <div class="arrow">→</div>
-    <div class="step c-coral"><b>165 replaced</b>after a second burst, moved to a log</div>
-    <div class="arrow">→</div>
-    <div class="step c-teal"><b>435 in the register</b>what the analysis read</div>
+    <div class="arrow frag" data-frag="a">→</div>
+    <div class="step c-coral frag" data-frag="a"><b>165 replaced</b>after a second burst, moved to a log</div>
+    <div class="arrow frag" data-frag="b">→</div>
+    <div class="step c-teal frag" data-frag="b"><b>435 in the register</b>what the analysis read</div>
   </div>
-  <p class="lead mt">The rule that removed mains is the outcome being measured, so the mains that burst most are the ones missing.</p>
-  <aside class="notes"><p>This is survivorship: units leave the data because of the outcome, before anyone draws the data. Wald's advice to armour aircraft where the returning planes showed no hits is the classic case: the planes hit elsewhere did not return.</p><p>Sources: Mangel and Samaniego (1984), Abraham Wald's work on aircraft survivability.</p></aside>
+  <p class="lead mt frag" data-frag="c">The mains that burst most are the ones missing. The outcome being measured removed them, and only survivors were counted.</p>
+  <div class="callout note mt frag" data-frag="d"><b><dfn data-term="survivorship bias|survivorship">Survivorship bias</dfn>:</b> units leave because of the outcome, before anyone draws the data, so those left look better than the whole group.</div>
+  <aside class="notes"><p>Ask: "In five years, which mains does a utility take out of the ground?" Press 1: those that burst twice; they moved to a replacement log. Press 2: what the analysis read. Ask: "So which mains does the burst rate not see?" Press 3: exactly the worst ones. Press 4: the name and its definition; read it twice, it is the main idea of this session.</p><p>The classic case is Wald's advice to armour aircraft where the returning planes showed no hits: the planes hit there did not return.</p><p>Sources: Mangel and Samaniego (1984), Abraham Wald's work on aircraft survivability.</p></aside>
 </section>
 
-<section class="slide" id="rebuild-cohort" data-lo="LO5">
+<section class="slide" id="rebuild-cohort" data-lo="LO5" data-label="The fix">
   <div class="kicker">The fix</div>
-  <h2>Rebuild the cohort, and count each main only while it was in service</h2>
-  <pre class="code s" data-file="labs/D3_3_selection_traps.ipynb"><code class="language-python">reg = register.assign(km_years=register.length_km * 5)
+  <h2>Rebuild the <dfn data-term="cohort|cohorts">cohort</dfn>: every main in service at the start of 2022</h2>
+  <p class="lead">The register and the replacement log together hold all 600, each main once.</p>
+  <pre class="code s frag" data-frag="a" data-file="labs/D3_3_selection_traps.ipynb"><code class="language-python">reg = register.assign(km_years=register.length_km * 5)
 rep = replaced.assign(km_years=replaced.length_km
                       * (replaced.replaced_year - 2021))
 full = pd.concat([reg, rep])
 g = full.groupby("material")
 rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
-  <div class="callout note mt"><b>The cohort.</b> Every main in service at the start of 2022 counts once. A replaced main counts only for its years in service.</div>
-  <aside class="notes"><p>Lab 3.3, task 3. Two details matter. A replaced main counts only for its years in service, so the denominator is km-years, not length times five. And the cohort is defined at the start of the window: mains laid after 2022 would need their own start year. Check that every main appears once.</p></aside>
+  <div class="callout note mt frag" data-frag="b"><b>Km-years.</b> A replaced main counts only for its years in service: length times years, not length times five.</div>
+  <aside class="notes"><p>Ask: "A main was replaced in 2023. For how many of the five years, 2022 to 2026, does it count?" Press 1: two, the year 2022 and the year 2023: see the third line of the code. Press 2: the reason. Counting it for five years would hide part of the effect.</p><p>The cohort is defined at the start of the window: mains laid after 2022 would need their own start year. Check that every main appears once. Lab 3.3, task 3.</p></aside>
 </section>
 
-<section class="slide" id="ranking-reverses" data-lo="LO5">
+<section class="slide" id="ranking-reverses" data-lo="LO5" data-label="Two columns">
   <div class="kicker">The result</div>
-  <h2>Counted with the mains that left, cast iron bursts most</h2>
+  <h2>What happens to the order when all 600 mains count?</h2>
   <table class="t">
     <tr><th>Bursts per 100 km a year</th><th class="num">Register only</th><th class="num">Whole cohort</th><th class="num">Share replaced</th></tr>
-    <tr class="hl"><td>Cast iron</td><td class="num">6.7</td><td class="num">24.8</td><td class="num">32.0%</td></tr>
-    <tr><td>Ductile iron</td><td class="num">7.8</td><td class="num">16.0</td><td class="num">19.4%</td></tr>
-    <tr><td>PVC</td><td class="num">10.4</td><td class="num">21.8</td><td class="num">29.2%</td></tr>
+    <tr><td>Cast iron</td><td class="num">6.7</td><td class="num"><span class="frag" data-frag="a">24.8</span></td><td class="num"><span class="frag" data-frag="b">32.0%</span></td></tr>
+    <tr><td>Ductile iron</td><td class="num">7.8</td><td class="num"><span class="frag" data-frag="a">16.0</span></td><td class="num"><span class="frag" data-frag="b">19.4%</span></td></tr>
+    <tr><td>PVC</td><td class="num">10.4</td><td class="num"><span class="frag" data-frag="a">21.8</span></td><td class="num"><span class="frag" data-frag="b">29.2%</span></td></tr>
   </table>
-  <div class="callout note mt"><b>The reversal.</b> Cast iron moves from the lowest burst rate to the highest. The register alone would have sent the renewal budget to PVC first.</div>
-  <aside class="notes"><p>The group that lost most to the outcome looks best among its survivors. Cast iron and PVC have overlapping intervals (the lab's stretch), so the settled finding is that cast iron is not the soundest, not that it is certainly the worst. Pipe age would be the next question.</p></aside>
+  <div class="callout note mt frag" data-frag="c"><b>The reversal.</b> Cast iron moves from the lowest burst rate to the highest. The register alone would have sent the renewal budget to PVC first.</div>
+  <aside class="notes"><p>Ask: "Which material will climb the most?" Press 1: cast iron, from last to first. Ask: "Why that one?" Press 2: it lost the largest share of its mains. The group that lost most to the outcome looks best among its survivors. Press 3: what the decision would have been.</p><p>Cast iron and PVC have overlapping intervals (the lab's stretch), so the settled finding is that cast iron is not the soundest, not that it is certainly the worst. Pipe age would be the next question.</p></aside>
 </section>
 
-<section class="slide" id="selection-family" data-lo="LO5">
+<section class="slide" id="selection-family" data-lo="LO5" data-label="The family">
   <div class="kicker">The family</div>
   <h2>Three ways the outcome chooses the rows you receive</h2>
   <div class="cols cols-3">
-    <div class="card c-coral"><h4>Survivorship</h4><p class="small mb0">Units removed by the outcome before the data were drawn: mains replaced after bursts</p></div>
-    <div class="card c-amber"><h4>Self-selection</h4><p class="small mb0">Units chose the group compared: households that joined a water-saving programme</p></div>
-    <div class="card c-purple"><h4>Selection on the outcome</h4><p class="small mb0">Only units with one result were measured: a survey of closed complaints only</p></div>
+    <div class="card c-coral frag" data-frag="a"><h4>Survivorship</h4><p class="small mb0">Units removed by the outcome before the data were drawn: mains replaced after bursts</p></div>
+    <div class="card c-amber frag" data-frag="b"><h4><dfn>Self-selection</dfn></h4><p class="small mb0">Units chose the group compared: households that joined a water-saving programme</p></div>
+    <div class="card c-purple frag" data-frag="c"><h4><dfn>Selection on the outcome</dfn></h4><p class="small mb0">Only units with one result were measured: a survey of closed complaints only</p></div>
   </div>
-  <div class="callout note mt"><b>One structure.</b> In all three, whether a row is in the data depends on the outcome, or on something that drives it.</div>
-  <aside class="notes"><p>All three are the same structure: whether a unit is in the data depends on the outcome, or on something that drives it. The survey of closed complaints never hears from the customers whose complaints are still open or who gave up. Session 4 of Day 2 listed selection among the ten threats; here it is met in received work.</p><p>Sources: Hernán, Hernández-Díaz and Robins (2004), A structural approach to selection bias.</p></aside>
+  <div class="callout note mt frag" data-frag="d"><b>One structure.</b> In all three, whether a row is in the data depends on the outcome, or on something that drives it.</div>
+  <aside class="notes"><p>Press 1: the case just seen. Say: "Households that joined a water-saving programme use less water than the others." Ask: "Did the programme do that?" Press 2: they chose to join, and people who join may already save. Say: "Customers whose complaint was closed rate us 4.5 out of 5." Ask: "Whom did the survey not hear from?" Press 3: those whose complaints are still open or who gave up. Press 4: what the three share.</p><p>Day 2 listed selection among the ten threats; here it is met in received work.</p><p>Sources: Hernán, Hernández-Díaz and Robins (2004), A structural approach to selection bias.</p></aside>
 </section>
 
-<section class="slide" id="questions-to-ask" data-lo="LO5">
+<section class="slide" id="questions-to-ask" data-lo="LO5" data-label="Four questions">
   <div class="kicker">The reviewer's questions</div>
   <h2>Ask four questions of any received analysis before its numbers</h2>
   <ol class="bullets">
-    <li>Which units were in the population at the start?</li>
-    <li>Which left before the data were drawn, and when?</li>
-    <li>Is leaving linked to the outcome?</li>
-    <li>Do records of the leavers exist: a log, an archive, closed accounts?</li>
+    <li class="frag" data-frag="a">Which units were in the population at the start?</li>
+    <li class="frag" data-frag="a">Which left before the data were drawn, and when?</li>
+    <li class="frag" data-frag="b">Is leaving linked to the outcome?</li>
+    <li class="frag" data-frag="b">Do records of the leavers exist: a log, an archive, closed accounts?</li>
   </ol>
-  <div class="callout warn mt"><b>No records?</b> Say so in the note, bound the result, or withdraw the claim.</div>
-  <aside class="notes"><p>The fourth question decides the fix. The water utility, the case organisation, kept a replacement log, so the cohort could be rebuilt. When nothing was kept, the reviewer can still say which way the bias runs and ask for the claim to be limited to the survivors.</p></aside>
+  <div class="callout warn mt frag" data-frag="c"><b>No records?</b> Say so in the note, bound the result, or withdraw the claim.</div>
+  <aside class="notes"><p>Press 1: the two questions that find the leavers. Ask: "Some units left. What do you still need to know before you worry?" Press 2: whether leaving is linked to the outcome, and whether records exist; the utility kept a replacement log, so the cohort could be rebuilt. Ask: "And if nothing was kept?" Press 3: the reviewer can still say which way the bias runs and ask for the claim to be limited to the survivors.</p></aside>
 </section>
 
-<section class="slide" id="selection-note" data-lo="LO5">
+<section class="slide" id="selection-note" data-lo="LO5" data-label="Note M1">
   <div class="kicker">The note</div>
   <h2>The review note names the missing units, the reversal and the fix</h2>
-  <div class="card c-teal"><h4>Note M1 · critical</h4><p class="small mb0">Cell m2 reads the register only, so the mains replaced after two bursts are missing. Cast iron looks soundest at 6.7 bursts per 100 km a year; with the replaced mains it is 24.8, the highest, and the renewal order reverses. <i>Fix:</i> rebuild the cohort from the register and the replacement log, divide bursts by km-years, and rank the materials again with an interval for each.</p></div>
-  <aside class="notes"><p>The note follows the three parts of Session 4: problem with its location, consequence for the decision with numbers, an action as the fix. Lab 3.4 ranks it among the critical notes.</p></aside>
+  <div class="card c-teal"><h4>Note M1 · critical</h4>
+    <p class="small frag" data-frag="a">Cell m2 reads the register only, so the mains replaced after two bursts are missing.</p>
+    <p class="small frag" data-frag="b">Cast iron looks soundest at 6.7 bursts per 100 km a year; with the replaced mains it is 24.8, the highest, and the renewal order reverses.</p>
+    <p class="small mb0 frag" data-frag="c"><i>Fix:</i> rebuild the cohort from the register and the replacement log, divide bursts by km-years, and rank the materials again with an interval for each.</p></div>
+  <aside class="notes"><p>Press 1: what is missing, with its location. Press 2: what that does to the decision, with numbers. Press 3: an action the author can take. Session 4 builds every note from these three parts, and Lab 3.4 ranks this one among the critical notes.</p></aside>
 </section>
 
 <section class="slide" id="check-selection" data-lo="LO5">
@@ -366,78 +370,82 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
 
 <section class="slide section" id="s4" data-auto="section" data-session="4"></section>
 
-<section class="slide" id="weak-strong-note" data-lo="LO5">
+<section class="slide" id="weak-strong-note" data-lo="LO5" data-label="One note, twice">
   <div class="kicker">One note, twice</div>
-  <h2>A note gets acted on when it names the problem, the consequence and the fix</h2>
+  <h2>You wrote the analysis, and this note arrives. What do you do?</h2>
   <div class="cols cols-2">
-    <div class="card c-coral"><h4>Weak</h4><p class="small mb0">"The join looks off."</p></div>
-    <div class="card c-teal"><h4>Acted on</h4><p class="small mb0"><b>Problem:</b> cell c2 joins repairs on the district name; rows spelt "District-D2" are dropped. <b>Consequence:</b> about a third of District D2's repairs vanish from the count. <b>Fix:</b> join on a district code and assert the row count.</p></div>
+    <div class="card c-navy"><h4>First version</h4><p class="small mb0">"The join looks off."</p></div>
+    <div class="card c-teal frag" data-frag="a"><h4>Second version</h4><p class="small mb0"><b>Problem:</b> cell c2 joins repairs on the district name; rows spelt "District-D2" are dropped. <b>Consequence:</b> about a third of District D2's repairs vanish from the count. <b>Fix:</b> join on a district code and assert the row count.</p></div>
   </div>
-  <aside class="notes"><p>Note N1 of Lab 3.4, before and after. The weak note is right: it is simply useless to the author, who cannot tell where, how much or what to do.</p></aside>
+  <p class="lead mt frag" data-frag="b">A note gets acted on when it names the problem, the consequence and the fix.</p>
+  <aside class="notes"><p>Read the first version and ask the heading. Most authors would write back "which join?" or do nothing. The note is right and still useless: the author cannot tell where, how much or what to do. Press 1: the same finding, written to be acted on. Press 2: the three parts. This is note N1 of Lab 3.4, before and after.</p></aside>
 </section>
 
-<section class="slide" id="note-parts" data-lo="LO5">
+<section class="slide" id="note-parts" data-lo="LO5" data-label="The parts">
   <div class="kicker">The parts</div>
   <h2>Three parts, each a full sentence</h2>
   <div class="cols cols-3">
-    <div class="card c-navy"><h4>Problem</h4><p class="small mb0">Where, and exactly what: the cell, the line, the number</p></div>
-    <div class="card c-coral"><h4>Consequence</h4><p class="small mb0">What it does to the number or the decision, in points or in the choice</p></div>
-    <div class="card c-teal"><h4>Fix</h4><p class="small mb0">An action: "join on the code", not "consider the join"</p></div>
+    <div class="card c-navy frag" data-frag="a"><h4>Problem</h4><p class="small mb0">Where, and exactly what: the cell, the line, the number</p></div>
+    <div class="card c-coral frag" data-frag="b"><h4>Consequence</h4><p class="small mb0">What it does to the number or the decision, in points or in the choice</p></div>
+    <div class="card c-teal frag" data-frag="c"><h4>Fix</h4><p class="small mb0">An action: "join on the code", not "consider the join"</p></div>
   </div>
-  <div class="callout tip mt"><b>Tone.</b> Write about the analysis, not the analyst: "cell c3 compares" rather than "you compared".</div>
-  <aside class="notes"><p>The lab's helper flags a note whose consequence names neither a number nor the decision, and a fix that starts with "consider" or "maybe". Tone matters because notes are read by the author first: a defensive author fixes less.</p></aside>
+  <div class="callout tip mt frag" data-frag="d"><b>Tone.</b> Write about the analysis, not the analyst: "cell c3 compares" rather than "you compared".</div>
+  <aside class="notes"><p>Press 1: the problem. Press 2: the consequence. Say: "A reviewer writes: consider the join." Ask: "Is that a fix?" Press 3: no, an action is. Press 4: the tone. Notes are read by the author first, and a defensive author fixes less. The lab's helper flags a note whose consequence names neither a number nor the decision, and a fix that starts with "consider" or "maybe".</p></aside>
 </section>
 
-<section class="slide" id="ranked-notes" data-lo="LO5">
+<section class="slide" id="ranked-notes" data-lo="LO5" data-label="Eight notes">
   <div class="kicker">The order</div>
   <h2>Eight notes, ranked by what they do to the decision</h2>
   <table class="t small">
     <tr><th>Rank</th><th>Note</th><th>Consequence</th></tr>
-    <tr class="hl"><td>1</td><td>Success measured as leaks found</td><td>Reverses the decision</td></tr>
-    <tr class="hl"><td>2</td><td>Before-after with no comparison</td><td>Adds about 1.8 points, past the rule</td></tr>
-    <tr class="hl"><td>3</td><td>Mains register read without the replaced mains</td><td>Reverses the renewal order</td></tr>
-    <tr><td>4 to 6</td><td>The unsourced norm of 15; the join; no interval</td><td>A wrong or unverifiable number</td></tr>
-    <tr><td>7, 8</td><td>Chart axis; the spelling in the export</td><td>Cosmetic, or a cause handled elsewhere</td></tr>
+    <tr class="frag" data-frag="a"><td>1</td><td>Success measured as leaks found</td><td>Reverses the decision</td></tr>
+    <tr class="frag" data-frag="a"><td>2</td><td>Before-after with no comparison</td><td>Adds about 1.8 points, past the rule</td></tr>
+    <tr class="frag" data-frag="a"><td>3</td><td>Mains register read without the replaced mains</td><td>Reverses the renewal order</td></tr>
+    <tr class="frag" data-frag="b"><td>4 to 6</td><td>The unsourced norm of 15; the join; no interval</td><td>A wrong or unverifiable number</td></tr>
+    <tr class="frag" data-frag="b"><td>7, 8</td><td>Chart axis; the spelling in the export</td><td>Cosmetic, or a cause handled elsewhere</td></tr>
   </table>
-  <div class="callout note mt"><b>Critical first.</b> Each of the first three notes changes what the director should decide. The cosmetic notes still go in, last.</div>
-  <aside class="notes"><p>The order of the Lab 3.4 solution, which the check accepts when the three critical notes come first and the two cosmetic ones last. The middle four can be argued; ask two participants to defend different orders.</p></aside>
+  <div class="callout note mt frag" data-frag="c"><b>Critical first.</b> Each of the first three notes changes what the director should decide. The cosmetic notes still go in, last.</div>
+  <aside class="notes"><p>The eight notes cover both analyses of today. Ask: "Which three findings of today must the director read first?" Press 1: the three that change a decision. Press 2: the rest. Press 3: the rule. This is the order of the Lab 3.4 solution; the check accepts any order with the three critical notes first and the two cosmetic ones last. The middle three can be argued: ask two participants to defend different orders.</p></aside>
 </section>
 
-<section class="slide" id="verdict-first" data-lo="LO5 LO6">
+<section class="slide" id="verdict-first" data-lo="LO5 LO6" data-label="The first lines">
   <div class="kicker">The first lines</div>
   <h2>A review opens with its verdict on the decision</h2>
-  <div class="card c-teal"><h4>For the director</h4><p class="small mb0">The recommendation to buy loggers does not hold. Measured on water lost against the other districts, detection cut non-revenue water by 2.3 points, below the 3-point rule; the analysis counted leaks found and compared the wrong months. The junior analyst will rerun it with the fixes below before the capital committee meets.</p></div>
-  <aside class="notes"><p>The Lab 3.4 stretch. Three sentences: verdict, main reason with its number, what happens next. Everything else is the numbered notes below it.</p></aside>
+  <div class="card c-teal"><h4>For the director</h4>
+    <p class="small frag" data-frag="a">The recommendation to buy loggers does not hold.</p>
+    <p class="small frag" data-frag="b">Measured on water lost against the other districts, detection cut non-revenue water by 2.3 points, below the 3-point rule; the analysis counted leaks found and compared the wrong months.</p>
+    <p class="small mb0 frag" data-frag="c">The junior analyst will rerun it with the fixes below before the capital committee meets.</p></div>
+  <aside class="notes"><p>Three sentences, three presses. Press 1: the verdict. Press 2: the main reason with its number. Press 3: what happens next. Everything else is the numbered notes below it. This is the stretch of Lab 3.4.</p></aside>
 </section>
 
-<section class="slide" id="recommend-kind" data-lo="LO6">
+<section class="slide" id="recommend-kind" data-lo="LO6" data-label="After the review">
   <div class="kicker">After the review</div>
   <h2>A review can conclude that the request needed another kind of analysis</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li>The logger request needs a causal analysis against the other districts, not a count of leaks found</li>
-      <li>The mains request needs a description of the whole cohort, not a model: a rate per km-year answers it</li>
-      <li>Sometimes the right recommendation is <b>no analysis yet</b>: the data cannot reach the question by the date</li>
+      <li class="frag" data-frag="a">The logger request needs a causal analysis against the other districts, not a count of leaks found</li>
+      <li class="frag" data-frag="b">The mains request needs a description of the whole cohort, not a model: a rate per km-year answers it</li>
+      <li class="frag" data-frag="c">Sometimes the right recommendation is <b>no analysis yet</b>: the data cannot reach the question by the date</li>
     </ul>
-    <div class="card tint c-navy"><h4>In the capstone defence</h4><p class="small mb0">You recommend the kind of analysis, and defend it when the sponsor changes a constraint.</p></div>
+    <div class="card tint c-navy frag" data-frag="d"><h4>In the capstone defence</h4><p class="small mb0">You recommend the kind of analysis, and defend it when the sponsor changes a constraint.</p></div>
   </div>
-  <aside class="notes"><p>Outcome 6 closes the loop with Day 1, Session 2. The capstone rubric gives this recommendation its own criterion. A changed constraint (a frozen budget, a shorter deadline) often moves it from "experiment" to "causal analysis" or to "no analysis now".</p></aside>
+  <aside class="notes"><p>Press 1: the logger request. Ask: "Which of the four labels fits the mains request: which material should the renewal budget go to first?" Press 2: descriptive; many expect a model. Press 3: the fourth label. Press 4: the capstone, where this recommendation has its own criterion. A changed constraint (a frozen budget, a shorter deadline) often moves it from "experiment" to "causal analysis" or to "no analysis now".</p></aside>
 </section>
 
-<section class="slide" id="capstone-brief" data-lo="LO1 LO4 LO5 LO6">
+<section class="slide" id="capstone-brief" data-lo="LO1 LO4 LO5 LO6" data-label="Capstone kickoff">
   <div class="kicker">Capstone kickoff</div>
   <h2>A municipality's permits backlog doubled: frame it, plan it, review an analysis of it</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li><b>Sponsor:</b> the director of permits: "Should we hire six more plan reviewers?"</li>
-      <li><b>Data:</b> 3,600 synthetic applications, an inventory, and a colleague's analysis to review</li>
-      <li><b>Hand in:</b> a framing card, a two-page plan, ranked review notes, in a public repository</li>
+      <li class="frag" data-frag="a"><b>Sponsor:</b> the director of permits: "Should we hire six more plan reviewers?"</li>
+      <li class="frag" data-frag="b"><b>Data:</b> 3,600 synthetic applications, an inventory, and a colleague's analysis to review</li>
+      <li class="frag" data-frag="c"><b>Hand in:</b> a framing card, a two-page plan, ranked review notes, in a public repository</li>
     </ul>
-    <div class="stack dense">
+    <div class="stack dense frag" data-frag="d">
       <div class="stat center"><div class="big">8 + 10</div><div class="lbl">minutes: the talk, during which the sponsor changes a constraint, then the defence</div></div>
     </div>
   </div>
-  <aside class="notes"><p>The brief is labs/capstone/BRIEF.md. Point out the trap the head of plan review hints at: incomplete online applications, returned to applicants. The practice constraint change is in the repository; the one used in the defence is unseen. Individual work; AI-full is allowed, with the AI-use section of the README filled in. The colleague's analysis averages decided applications only: ask Session 3's questions of it.</p></aside>
+  <aside class="notes"><p>Press 1: the sponsor's request. Press 2: the materials. Press 3: what to hand in. Press 4: the talk and the defence. The brief is labs/capstone/BRIEF.md. Point out the trap the head of plan review hints at: incomplete online applications, returned to applicants. The practice constraint change is in the repository; the one used in the defence is unseen.</p><p>Individual work; AI-full is allowed, with the AI-use section of the README filled in. The colleague's analysis averages decided applications only: ask Session 3's questions of it.</p></aside>
 </section>
 
 <section class="slide" id="check-notes" data-lo="LO5">
@@ -464,11 +472,11 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
   <div class="kicker">Day 3 · wrap-up</div>
   <h2>Three things to keep</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>Rerun, then read</h4><p class="small mb0">Run the analysis, reconcile every sentence with its output, then score five areas.</p></div>
-    <div class="card c-coral"><h4>Rank by consequence</h4><p class="small mb0">A flaw that flips the decision goes first, whatever order you found it in.</p></div>
-    <div class="card c-purple"><h4>Ask who left</h4><p class="small mb0">Before the numbers, ask which units left the data and whether the outcome made them leave.</p></div>
+    <div class="card c-teal frag"><h4>Rerun, then read</h4><p class="small mb0">Run the analysis, reconcile every sentence with its output, then score five areas.</p></div>
+    <div class="card c-coral frag"><h4>Rank by consequence</h4><p class="small mb0">A flaw that flips the decision goes first, whatever order you found it in.</p></div>
+    <div class="card c-purple frag"><h4>Ask who left</h4><p class="small mb0">Before the numbers, ask which units left the data and whether the outcome made them leave.</p></div>
   </div>
-  <aside class="notes"><p>Close the teaching days by returning to the opening question of Day 1: an analysis nobody used. Now participants can frame it so it is usable, plan it so it is sound, and review it so it is trusted.</p></aside>
+  <aside class="notes"><p>One press a card. Close the teaching days by returning to the opening question of Day 1: an analysis nobody used. Now participants can frame it so it is usable, plan it so it is sound, and review it so it is trusted.</p></aside>
 </section>
 
 <section class="slide dark" id="next" data-label="Next">
