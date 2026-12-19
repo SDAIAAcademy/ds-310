@@ -210,14 +210,14 @@ What does 'high' mean here, in a number?</code></pre></div>
 <section class="slide" id="mistaken-type" data-lo="LO6" data-label="Mistaken type">
   <div class="kicker">The commonest error</div>
   <h2>Most analysis errors start by mistaking the type of question</h2>
-  <p class="lead">Leek and Peng's finer list adds two types: <b>exploratory</b>, a search for patterns, and <b>inferential</b>, from a sample to everyone.</p>
+  <p class="lead">A finer list adds two types: <b><dfn>exploratory</dfn></b>, a search for patterns, and <b><dfn>inferential</dfn></b>, from a sample to everyone.</p>
   <table class="t small">
     <tr><th>Real type</th><th>Taken for</th><th>The error</th></tr>
     <tr class="frag" data-frag="a"><td>Inferential</td><td>Causal</td><td>Correlation read as causation</td></tr>
     <tr class="frag" data-frag="b"><td>Exploratory</td><td>Inferential</td><td>Data dredging: a pattern found by searching, claimed for everyone</td></tr>
     <tr class="frag" data-frag="b"><td>Exploratory</td><td>Predictive</td><td><dfn data-term="overfitting|overfit">Overfitting</dfn>: a rule that fits only the data it came from</td></tr>
   </table>
-  <aside class="notes"><p>Say: "Districts with more loggers have fewer leaks." Ask: "What will the newspaper write?" Press 1: "loggers prevent leaks", when loggers may have gone where crews already were. Press 2: the two errors that start from a search: the pattern is claimed for everyone, or used as a forecast.</p><p>The table is from a one-page article in Science, which calls mistaking the type the most common error in data analysis. Its full list has six types: descriptive, exploratory, inferential, predictive, causal and mechanistic (how exactly a change works). It has a fourth row too: a description of one case taken for a finding about everyone, an "n of 1" analysis.</p><p>Sources: Leek and Peng (2015), What is the question? Science 347(6228).</p></aside>
+  <aside class="notes"><p>Say: "Districts with more loggers have fewer leaks." Ask: "What will the newspaper write?" Press 1: "loggers prevent leaks", when loggers may have gone where crews already were. Press 2: the two errors that start from a search: the pattern is claimed for everyone, or used as a forecast.</p><p>The list and the table are from a one-page article by Leek and Peng in Science, which calls mistaking the type the most common error in data analysis. Its full list has six types: descriptive, exploratory, inferential, predictive, causal and mechanistic (how exactly a change works). It has a fourth row too: a description of one case taken for a finding about everyone, an "n of 1" analysis.</p><p>Sources: Leek and Peng (2015), What is the question? Science 347(6228).</p></aside>
 </section>
 
 <section class="slide" id="which-misleads" data-lo="LO6" data-label="Three requests">
@@ -236,7 +236,7 @@ What does 'high' mean here, in a number?</code></pre></div>
   <div class="kicker">Causal questions</div>
   <h2>Can this change still be tested by an experiment?</h2>
   <div class="cols cols-3">
-    <div class="card c-cyan"><h4>C4</h4><p class="small">A text message before the reader's visit: an idea so far</p><p class="small mb0 frag" data-frag="a"><b>Yes.</b> Pick the accounts that get it at random</p></div>
+    <div class="card c-cyan"><h4>C4</h4><p class="small">A text message before the reader's visit: an idea so far</p><p class="small mb0 frag" data-frag="a"><b>Yes.</b> Pick accounts at random</p></div>
     <div class="card c-cyan"><h4>C8</h4><p class="small">Smart meters, in one district since month 13</p><p class="small mb0 frag" data-frag="b"><b>No.</b> A causal analysis against similar districts</p></div>
     <div class="card c-cyan"><h4>C3</h4><p class="small">A target to settle calls at once, everywhere since month 13</p><p class="small mb0 frag" data-frag="c"><b>No.</b> A causal analysis, and the weakest: nobody left to compare with</p></div>
   </div>
@@ -254,7 +254,7 @@ What does 'high' mean here, in a number?</code></pre></div>
   <div class="mt"><ul class="bullets">
     <li class="frag" data-frag="c">Say what data would make it answerable, and what decision it would serve</li>
   </ul></div>
-  <aside class="notes"><p>Ask: "What stops us from answering C6?" Press 1: two things are missing. Ask: "Reword it so that our contact log could answer it and someone could act." Give pairs a minute. Press 2: one version; it is the stretch of Lab 1.2. Press 3: what to send back with the label. The original would need a survey or interviews, and still has no decision. Do not produce a chart that pretends to answer it.</p></aside>
+  <aside class="notes"><p>Ask, as a recall of the fourth label: "What stops us from answering C6?" Press 1: two things are missing. Ask: "Reword it so that our contact log could answer it and someone could act." Give pairs a minute. Press 2: one version; it is the stretch of Lab 1.2. Press 3: what to send back with the label. The original would need a survey or interviews, and still has no decision. Do not produce a chart that pretends to answer it.</p></aside>
 </section>
 
 <section class="slide" id="constraint-changes" data-lo="LO6" data-label="C4 again">
@@ -278,7 +278,7 @@ What does 'high' mean here, in a number?</code></pre></div>
       <div class="step c-cyan frag" data-frag="b"><b>Data understanding, preparation, modeling, evaluation, deployment</b>five phases about the data and the model</div>
     </div>
     <ul class="bullets">
-      <li class="frag" data-frag="c">These six phases are <dfn>CRISP-DM</dfn>, the cross-industry standard process for data mining: a checklist of stages</li>
+      <li class="frag" data-frag="c">These six phases are <dfn>CRISP-DM</dfn>, the cross-industry standard process for data mining</li>
       <li class="frag" data-frag="d">It assumes a model will be built: no place for "no analysis"</li>
     </ul>
   </div>
@@ -329,8 +329,8 @@ What does 'high' mean here, in a number?</code></pre></div>
     <div class="msg user frag" data-frag="b"><span class="who">Question 2</span>How do you know that a repeat contact is the same customer?</div>
     <div class="msg ai good frag" data-frag="c"><span class="who">Service manager</span>The system links contacts by mobile number. When a customer calls from another phone, it is a new customer to us.</div>
   </div>
-  <p class="lead mt frag" data-frag="d">A <dfn data-term="leading question|leading questions">leading question</dfn> finds agreement. An <dfn data-term="open question|open questions">open question</dfn> finds constraints.</p>
-  <aside class="notes"><p>Ask: "What will the manager answer?" Press 1: agreement, and no information. Press 2: the second question. Ask: "What do we learn from this one?" Press 3: the answer changes the analysis, because repeat rates become a lower bound. Press 4: the two names; a closed question, answered by yes or no, does little better than a leading one. Then ask the room to turn "Is it the billing calls?" into an open question; one answer is "Which reasons do repeat callers give?" Both answers on the slide come from the Lab 1.3 stand-in.</p></aside>
+  <p class="lead mt frag" data-frag="d">A <dfn data-term="leading question|leading questions">leading question</dfn> finds agreement; a closed one gets yes or no. An <dfn data-term="open question|open questions">open question</dfn> finds constraints.</p>
+  <aside class="notes"><p>Ask: "What will the manager answer?" Press 1: agreement, and no information. Press 2: the second question. Ask: "What do we learn from this one?" Press 3: the answer changes the analysis, because repeat rates become a lower bound. Press 4: the names; a closed question does little better than a leading one. Then ask the room to turn "Is it the billing calls?" into an open question; one answer is "Which reasons do repeat callers give?" Both answers on the slide come from the Lab 1.3 stand-in.</p></aside>
 </section>
 
 <section class="slide" id="six-topics" data-lo="LO3" data-label="What to cover">
@@ -452,12 +452,12 @@ What does 'high' mean here, in a number?</code></pre></div>
   <div class="kicker">Road-works permits</div>
   <h2>Where do the 15 business days come from?</h2>
   <div class="cols cols-2">
-    <div class="stat center frag" data-frag="a"><div class="big">10 + 5</div><div class="lbl">business days: assess, then share once approved</div></div>
+    <div class="stat center frag" data-frag="a"><div class="big">10 + 5</div><div class="lbl">business days at most: assess, then share once approved</div></div>
     <ul class="bullets">
       <li class="frag" data-frag="b">Another entity holds the data: the Data Sharing Policy of the National Data Management Office (NDMO) sets the limits</li>
     </ul>
   </div>
-  <aside class="notes"><p>Take two or three guesses. Press 1: ten days for the other entity to assess the request, five to share after approval. Press 2: where the limits are written. Three weeks in all, by policy. The upper bound is the planning number: you cannot count on a faster answer.</p><p>Paraphrased from the clause on the data sharing timeframe. The policy lets the entity extend the time for an extraordinary effort, and the request must also respect data minimisation. These limits can change: check them against the current policy before each run.</p><p>Sources: NDMO Data Sharing Policy.</p></aside>
+  <aside class="notes"><p>Take two or three guesses. Press 1: up to ten days for the other entity to assess the request, up to five to share after approval: three weeks at most. Press 2: where the limits are written. Plan with the upper bound: the answer may come sooner, but you cannot count on it.</p><p>Paraphrased from the clause on the data sharing timeframe. The policy lets the entity extend the time for an extraordinary effort, and the request must also respect data minimisation. These limits can change: check them against the current policy before each run.</p><p>Sources: NDMO Data Sharing Policy.</p></aside>
 </section>
 
 <section class="slide" id="classification-levels" data-lo="LO1 LO4" data-label="Four levels">

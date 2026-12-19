@@ -8,6 +8,8 @@
 - Changed: wording tightened on most content slides of days 1 to 3; headings are a mix of questions and statements.
 - Fixed: the heading of `inventory-days` (day 1) said two datasets arrive in time; three are ready by day 6, and billing reads are left out because the question does not need them.
 - Fixed: the notes of `ranked-notes` (day 3) now match the key of Lab 3.4: three critical, three major, two minor.
+- Fixed: `outcome-arrives-late` (day 2) shows the contract decision (day 28) before the day the outcome is known (day 30).
+- Fixed: `sharing-timeframe` (day 1) says that the 10 and 5 business days are upper limits; `variant-zero` (day 3) says that 3.4 times is the figure the notebook prints.
 - Practice question `q-framing-01`: option A uses plain words; the answer is unchanged.
 - Capstone: the closing slide names DS-307 and DS-407 as the next courses.
 

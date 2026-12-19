@@ -159,7 +159,7 @@ D2    635</code></pre>
     <tr><td>F7</td><td>Estimated bills dropped from billed volume</td><td><span class="frag" data-frag="b">Data handling</span></td></tr>
   </table>
   <div class="callout note mt frag" data-frag="c"><b>Quiet flaws.</b> Three of the seven are in data handling. They are hard to see: the code runs and the numbers look normal.</div>
-  <aside class="notes"><p>The notebook says "buy the loggers". Read F1 to F3 and ask: "Which of the five areas does each belong to?" Press 1: the three areas. Do the same with F4 to F7. Press 2: the rest. Press 3: the group that reviewers miss most.</p><p>Every participant's copy, or variant, holds four of these, always with at least one of F1 or F3. F7 also flips the decision on its own (2.34 to 4.16 points in the Lab 3.2 run), so a participant who holds it has more than one decision-flipping flaw to rank first. The pool is public; which four you have is not. Each kind was met on Days 1 and 2.</p></aside>
+  <aside class="notes"><p>The notebook says "buy the loggers". Read F1 to F3 and ask: "Which of the five areas does each belong to?" Press 1: the three areas. Do the same with F4 to F7. Press 2: the rest. Press 3: the group that reviewers miss most.</p><p>Every participant's copy, or variant, holds four of these, always with at least one of F1 or F3. For you, not for the room before the next slide: F7 also flips the decision on its own (2.34 to 4.16 points in the Lab 3.2 run), so a participant who holds it has more than one decision-flipping flaw to rank first. The pool is public; which four you have is not. Each kind was met on Days 1 and 2.</p></aside>
 </section>
 
 <section class="slide" id="clean-answer" data-lo="LO5 LO4" data-label="The clean analysis">
@@ -169,7 +169,7 @@ D2    635</code></pre>
     <div class="stat center frag" data-frag="a"><div class="big">2.3</div><div class="lbl">points less non-revenue water, 95% interval 1.4 to 3.3, against the other districts without District D3</div></div>
     <ul class="bullets">
       <li>The junior analyst's notebook said buy, on leaks found rising 3.4 times</li>
-      <li>The plan of Lab 2.3 fixed the rule before: below 3 points, do not buy</li>
+      <li>The plan of Lab 2.3 fixed the rule before: buy at 3 points or more</li>
       <li class="frag" data-frag="b"><b>Do not buy.</b> The fall is real but small: worth knowing, not worth the loggers at this price</li>
     </ul>
   </div>
@@ -189,7 +189,7 @@ D2    635</code></pre>
   <div class="mt frag" data-frag="c"><pre class="code" data-file="Lab 3.2"><code class="language-python">U.consequence(MY_NUMBER, "F3")
 # clean 2.34 → flawed 4.12 points; decision: do not buy → buy</code></pre></div>
   <div class="callout note mt frag" data-frag="d"><b>One flaw at a time.</b> With several flaws present, one can hide what another does to the answer.</div>
-  <aside class="notes"><p>Press 1: run it twice, clean and with one flaw. Press 2: compare. Say: "F3 is the before-after in one district." Ask: "Guess: does it move the answer past the 3-point rule?" Press 3: 4.12, so the decision flips. Press 4: why one at a time: with F1 present no flaw changes the printed number, because the headline is about leaks.</p><p>In real reviews you rarely have the clean version; you estimate the consequence by fixing the flaw and rerunning, as the stretch of Lab 3.2 does.</p></aside>
+  <aside class="notes"><p>Press 1: run it twice, clean and with one flaw. Press 2: compare. Say: "F3 is the before-after in one district: yesterday's Plan A." Ask, as recall: "What did District D2's two rows give, and what does that do to the decision?" Press 3: 4.12 points, past the rule, so do not buy becomes buy. Press 4: why one at a time: with F1 present no flaw changes the printed number, because the headline is about leaks.</p><p>In real reviews you rarely have the clean version; you estimate the consequence by fixing the flaw and rerunning, as the stretch of Lab 3.2 does.</p></aside>
 </section>
 
 <section class="slide" id="variant-zero" data-lo="LO5" data-label="Variant 0">
@@ -198,7 +198,7 @@ D2    635</code></pre>
   <table class="t">
     <tr><th>Flaw alone</th><th class="num">Effect, points</th><th>Decision</th></tr>
     <tr><td>F3 · months 10 to 12 against 13 to 15, District D2 only</td><td class="num">4.12</td><td>buy</td></tr>
-    <tr><td>F1 · success measured as leaks found (rose 3.4 times)</td><td class="num"><span class="frag" data-frag="a">none</span></td><td><span class="frag" data-frag="a">buy</span></td></tr>
+    <tr><td>F1 · success measured as leaks found (the notebook prints 3.4 times)</td><td class="num"><span class="frag" data-frag="a">none</span></td><td><span class="frag" data-frag="a">buy</span></td></tr>
     <tr><td>F2 · join drops rows spelt "District-D2"</td><td class="num"><span class="frag" data-frag="b">2.34</span></td><td><span class="frag" data-frag="b">do not buy</span></td></tr>
     <tr><td>F6 · chart axis from 20%</td><td class="num"><span class="frag" data-frag="b">2.34</span></td><td><span class="frag" data-frag="b">do not buy</span></td></tr>
   </table>
@@ -266,7 +266,7 @@ D2    635</code></pre>
     <tr><td>PVC, laid 2005 to 2016</td><td class="num">10.4</td></tr>
   </table>
   <div class="callout note mt frag" data-frag="a"><b>It reruns exactly.</b> But the register lists only the mains in service today.</div>
-  <aside class="notes"><p>Read the claim and the table. The analysis is short, clean and reproducible: the Session 1 checklist finds little. Ask: "Would you forward it to the capital committee? What exactly is in an asset register?" The oldest pipes burst least, which should surprise the room. Press 1: the numbers are right for the rows that went in, and the rows are today's mains. Lab 3.3, task 2.</p></aside>
+  <aside class="notes"><p>Read the claim and the table. The analysis is short, clean and reproducible: the Session 1 checklist finds little. Ask: "The oldest pipes burst least. Does that surprise you?" Take a show of hands and one or two reasons; do not confirm any. Press 1: the numbers are right for the rows that went in, and the rows are today's mains. Lab 3.3, task 2.</p></aside>
 </section>
 
 <section class="slide" id="who-is-missing" data-lo="LO5" data-label="600 mains">
@@ -279,9 +279,9 @@ D2    635</code></pre>
     <div class="arrow frag" data-frag="b">→</div>
     <div class="step c-teal frag" data-frag="b"><b>435 in the register</b>what the analysis read</div>
   </div>
-  <p class="lead mt frag" data-frag="c">The mains that burst most are the ones missing. The outcome being measured removed them, and only survivors were counted.</p>
+  <p class="lead mt frag" data-frag="c">The register's rate comes out too low: the mains that burst most are missing, removed by the outcome being measured.</p>
   <div class="callout note mt frag" data-frag="d"><b><dfn data-term="survivorship bias|survivorship">Survivorship bias</dfn>:</b> units leave because of the outcome, before anyone draws the data, so those left look better than the whole group.</div>
-  <aside class="notes"><p>Ask: "In five years, which mains does a utility take out of the ground?" Press 1: those that burst twice; they moved to a replacement log. Press 2: what the analysis read. Ask: "So which mains does the burst rate not see?" Press 3: exactly the worst ones. Press 4: the name and its definition; read it twice, it is the main idea of this session.</p><p>The classic case is Wald's advice to armour aircraft where the returning planes showed no hits: the planes hit there did not return.</p><p>Sources: Mangel and Samaniego (1984), Abraham Wald's work on aircraft survivability.</p></aside>
+  <aside class="notes"><p>Ask: "In five years, which mains does a utility take out of the ground?" Press 1: those that burst twice; they moved to a replacement log. Press 2: what the analysis read. Ask: "Does that make the register's burst rate too high or too low?" Press 3: too low; the mains missing are exactly the worst ones. Press 4: the name and its definition; read it twice, it is the main idea of this session.</p><p>The classic case is Wald's advice to armour aircraft where the returning planes showed no hits: the planes hit there did not return.</p><p>Sources: Mangel and Samaniego (1984), Abraham Wald's work on aircraft survivability.</p></aside>
 </section>
 
 <section class="slide" id="rebuild-cohort" data-lo="LO5" data-label="The fix">
@@ -308,7 +308,7 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
     <tr><td>PVC</td><td class="num">10.4</td><td class="num"><span class="frag" data-frag="a">21.8</span></td><td class="num"><span class="frag" data-frag="b">29.2%</span></td></tr>
   </table>
   <div class="callout note mt frag" data-frag="c"><b>The reversal.</b> Cast iron moves from the lowest burst rate to the highest. The register alone would have sent the renewal budget to PVC first.</div>
-  <aside class="notes"><p>Ask: "Which material will climb the most?" Press 1: cast iron, from last to first. Ask: "Why that one?" Press 2: it lost the largest share of its mains. The group that lost most to the outcome looks best among its survivors. Press 3: what the decision would have been.</p><p>Cast iron and PVC have overlapping intervals (the lab's stretch), so the settled finding is that cast iron is not the soundest, not that it is certainly the worst. Pipe age would be the next question.</p></aside>
+  <aside class="notes"><p>Ask: "Which material will climb the most?" Press 1: cast iron, from last to first. Ask: "Which material lost the smallest share of its mains, and which the largest?" Press 2: ductile iron the smallest, cast iron the largest, the same order as the climbs. The group that lost most to the outcome looks best among its survivors. Press 3: what the decision would have been.</p><p>Cast iron and PVC have overlapping intervals (the lab's stretch), so the settled finding is that cast iron is not the soundest, not that it is certainly the worst. Pipe age would be the next question.</p></aside>
 </section>
 
 <section class="slide" id="selection-family" data-lo="LO5" data-label="The family">

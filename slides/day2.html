@@ -50,7 +50,7 @@
   <ol class="bullets">
     <li class="frag" data-frag="a">Water passes the customer meter</li>
     <li class="frag" data-frag="a">A reader visits on a route, every 27 to 35 days</li>
-    <li class="frag" data-frag="b">A read is taken, or the bill is estimated from the last three reads</li>
+    <li class="frag" data-frag="b">A read is taken, or the bill is estimated</li>
     <li class="frag" data-frag="b">A bill is issued for the period ending this month</li>
     <li class="frag" data-frag="c">Bills are summed by district and month</li>
     <li class="frag" data-frag="c">The bulk meter gives district input for the calendar month</li>
@@ -91,7 +91,7 @@
     </ul>
     <div class="stat center frag" data-frag="b"><div class="big">4.29 → 0.85</div><div class="lbl"><dfn data-term="standard deviation|standard deviations">standard deviation</dfn> (usual distance from the average) of monthly non-revenue water, District D5, months 1 to 12, in points: raw, then rescaled</div></div>
   </div>
-  <aside class="notes"><p>Ask: "A bill covers 35 days, the month has 30. Does the district look leakier or tighter?" Press 1: tighter, because more water is billed than entered that month. Ask: "Nothing happened in District D5 in year 1. How much of its monthly swing is the calendar?" Press 2: about four fifths. From Lab 2.1 exercise 4b. This number returns in Session 3: with raw bills, a plan cannot detect the change it needs.</p></aside>
+  <aside class="notes"><p>Ask: "A bill covers 35 days, the month has 30. Does the district look leakier or tighter?" Press 1: tighter, because more water is billed than entered that month. Ask: "Nothing happened in District D5 in year 1. How much of its monthly swing is the calendar?" Press 2: about four fifths. From Lab 2.1 exercise 4b. The swing returns in Session 3, when the plan asks what it can detect; do not say more now.</p></aside>
 </section>
 
 <section class="slide" id="smart-meter-step" data-lo="LO3" data-label="District D3">
@@ -165,12 +165,12 @@
   <h2>Each decision needs an outcome. Which number is at hand?</h2>
   <table class="t">
     <tr><th>Decision</th><th>Outcome it needs</th><th>Number at hand</th><th>Outcome known</th></tr>
-    <tr><td>Call-centre contract</td><td>No further contact within 30 days</td><td><span class="frag" data-frag="a">Call marked resolved</span></td><td><span class="frag" data-frag="b">30 days later</span></td></tr>
+    <tr><td>Call-centre contract</td><td>No further contact within 30 days</td><td>Call marked resolved</td><td>30 days later</td></tr>
     <tr><td>Repair crews</td><td>Days from report to final fix</td><td><span class="frag" data-frag="a">Days from job created to closed</span></td><td><span class="frag" data-frag="b">When no reopening follows</span></td></tr>
     <tr><td>Leak detection</td><td>Water lost</td><td><span class="frag" data-frag="a">Leaks found</span></td><td><span class="frag" data-frag="b">Months later</span></td></tr>
   </table>
   <div class="callout note mt frag" data-frag="c">A number that stands in for an outcome is a <dfn data-term="proxy|proxies">proxy</dfn>: known early, easy to move.</div>
-  <aside class="notes"><p>Ask row by row: "Which number does the utility already have?" Press 1: the three numbers at hand. Ask: "And when would we know the outcome itself?" Press 2: late, each time. Press 3: the name. Ask the room for a fourth row from their own work.</p><p>Depth elsewhere: DS-307 builds a full metric tree and defines each metric; DS-207 checks whom a proxy label misses, group by group. Here we take one decision at a time and ask whether its number tracks a late outcome and survives being made a target.</p></aside>
+  <aside class="notes"><p>Read the first row as the worked example: the contract needs the customer settled for 30 days; the utility has the mark on the day, and the outcome 30 days later. Ask of the repair crews and of leak detection: "Which number does the utility already have?" Leaks found is recall. Press 1: both numbers. Ask: "When do you know that a fix is final? When do you know the water lost?" Press 2: late, both times. Press 3: the name. Ask the room for a fourth row from their own work.</p><p>Depth elsewhere: DS-307 builds a full metric tree and defines each metric; DS-207 checks whom a proxy label misses, group by group. Here we take one decision at a time and ask whether its number tracks a late outcome and survives being made a target.</p></aside>
 </section>
 
 <section class="slide" id="goodhart-four" data-lo="LO2" data-label="Under pressure">
@@ -183,7 +183,7 @@
     <div class="card c-amber frag" data-frag="b"><h4>Causal</h4><p class="small mb0">The action taken on the proxy breaks its link to the goal</p></div>
     <div class="card c-coral frag" data-frag="b"><h4><dfn>Adversarial</dfn></h4><p class="small mb0">People with other goals game the measure</p></div>
   </div>
-  <aside class="notes"><p>Read the law. Ask: "We pay crews on leaks found. How could that number rise while water lost stays the same?" Collect two or three ways before any press. Press 1: two failures that need nobody's bad will: the month picked for its worst value was partly noise; a target pushes repair time below any value seen before. Press 2: two that come from acting on the number: leaks found rise because crews search; people game the target. Place the room's answers in the four boxes.</p><p>The law in its first form: an observed regularity tends to collapse once pressure is placed on it for control. The four categories are Manheim and Garrabrant's.</p><p>Sources: Manheim and Garrabrant (2018), Categorizing Variants of Goodhart's Law.</p></aside>
+  <aside class="notes"><p>Read the law. Ask: "Suppose we pay meter readers for each visit. How could visits rise while actual reads do not?" Collect two or three ways before any press (short visits, easy streets first, the same house twice). Press 1: two failures that need nobody's bad will: the month picked for its worst value was partly noise; a target pushes repair time below any value seen before. Press 2: two that come from acting on the number: leaks found rise because crews search; people game the target. Place the room's answers in the four boxes.</p><p>The law in its first form: an observed regularity tends to collapse once pressure is placed on it for control. The four categories are Manheim and Garrabrant's.</p><p>Sources: Manheim and Garrabrant (2018), Categorizing Variants of Goodhart's Law.</p></aside>
 </section>
 
 <section class="slide" id="proxy-earns-place" data-lo="LO2" data-label="Year 1">
@@ -211,7 +211,7 @@
     <tr class="frag" data-frag="c"><td>Correlation of the target with the customer's wait, per job</td><td class="num">0.67</td><td class="num">0.27</td></tr>
   </table>
   <p class="lead mt frag" data-frag="d">The customer's wait did not halve: it grew.</p>
-  <aside class="notes"><p>The target came in month 13 and was met. Ask the heading: "Which other numbers do you want before you congratulate the crews?" Press 1: reopened jobs, more than fourfold. Press 2: the customer's clock, slightly worse on average. Press 3: the proxy's link to the outcome, strong before the target and weak after. Press 4: the answer in one line.</p><p>The median time from report to final fix fell from 5 to 4 days, while reopened jobs add a long tail that raises the mean. Two behaviours: crews close at the first visit, and dispatchers start the clock later (mean days from report to job created rose from 0.25 to 1.81). Both are adversarial in the four-way sense, though nobody needs to be dishonest: the target rewards it. From Lab 2.2, task 4.</p></aside>
+  <aside class="notes"><p>The target came in month 13 and was met. Ask the heading as recall: the engineer told us about reopened jobs, and the table of three decisions named report to final fix. Then ask for figures: "In year 1, about 6 closed jobs in 100 were reopened. How many in year 2?" Press 1: about 26, more than fourfold. Ask: "Customers waited 4.85 days on average. And now?" Press 2: 5.17, slightly worse. Press 3: the proxy's link to the outcome, strong before the target and weak after. Press 4: the answer in one line.</p><p>The median time from report to final fix fell from 5 to 4 days, while reopened jobs add a long tail that raises the mean. Two behaviours: crews close at the first visit, and dispatchers start the clock later (mean days from report to job created rose from 0.25 to 1.81). Both are adversarial in the four-way sense, though nobody needs to be dishonest: the target rewards it. From Lab 2.2, task 4.</p></aside>
 </section>
 
 <section class="slide" id="fcr-gamed" data-lo="LO2" data-label="Contacts">
@@ -228,18 +228,19 @@
 
 <section class="slide" id="outcome-arrives-late" data-lo="LO2" data-label="Time">
   <div class="kicker">Time</div>
-  <h2>The outcome arrives late: the card says when, and what to watch until then</h2>
+  <h2>Can the contract decision use today's calls?</h2>
   <div class="flow">
     <div class="step c-coral"><b>Day 0</b>Call ends: the proxy is known</div>
     <div class="arrow">→</div>
-    <div class="step c-amber"><b>Day 30</b>Repeat or not: the outcome is known</div>
-    <div class="arrow">→</div>
-    <div class="step c-navy"><b>Week 4</b>Contract decision</div>
+    <div class="step c-navy"><b>Day 28</b>Contract decision</div>
+    <div class="arrow frag" data-frag="a">→</div>
+    <div class="step c-amber frag" data-frag="a"><b>Day 30</b>Repeat or not: the outcome is known</div>
   </div>
   <div class="mt"><ul class="bullets">
-    <li class="frag" data-frag="a">Contacts of the last 30 days are <b>not yet scored</b>: unknown, not settled</li>
+    <li class="frag" data-frag="b">Contacts of the last 30 days are <b>not yet scored</b>: unknown, not settled</li>
+    <li class="frag" data-frag="c">The card says when the outcome is known, and what to watch until then</li>
   </ul></div>
-  <aside class="notes"><p>Read the flow. Ask: "The contract is decided in four weeks. This week's calls: can the decision use them?" Press 1: no. On the day they are neither settled nor failed, so they stay out; counting them as settled would flatter the target. The decision uses the outcome of earlier months, and the card names what to watch until then. Water lost needs months of balances, so a leak card names the date it will be read. Holding a group back from a change to measure its long-term effect is an experiment design; depth is in DS-302.</p></aside>
+  <aside class="notes"><p>Read the two steps: a call ends today, and the contract is decided in four weeks, on day 28. Ask the heading. Press 1: no; the outcome is known on day 30, two days after the decision. Press 2: on the day of the decision these calls are neither settled nor failed, so they stay out; counting them as settled would flatter the target. The decision uses the outcome of earlier months. Press 3: what the card has to say. Water lost needs months of balances, so a leak card names the date it will be read. Holding a group back from a change to measure its long-term effect is an experiment design; depth is in DS-302.</p></aside>
 </section>
 
 <section class="slide" id="guardrails" data-lo="LO2" data-label="A second metric">
@@ -289,7 +290,7 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
     </div>
     <div class="callout tip why"><b>Why.</b> A proxy earns its place by tracking the outcome in data from before anyone was paid on it.</div>
   </div>
-  <aside class="notes"><p>Answer: the second. Then ask what could still break: once paid, crews may rush repairs that leak again, so the card adds reopenings as the guardrail and names the date the water balance is read.</p></aside>
+  <aside class="notes"><p>Answer: the second. Then ask, as a recall of the repair jobs, what could still break: once paid, crews may rush repairs that leak again, so the card adds reopenings as the guardrail and names the date the water balance is read.</p></aside>
 </section>
 
 <section class="slide lab" id="lab-2-2" data-auto="lab" data-lab="2.2">
@@ -303,7 +304,7 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
 <section class="slide" id="plan-sections" data-lo="LO4" data-label="An analysis plan">
   <div class="kicker">An analysis plan</div>
   <h2>Seven sections, two pages, written before any result</h2>
-  <p class="lead">The logger pilot is <b>observational</b>: the change has happened, and nobody assigned it at random.</p>
+  <p class="lead">The logger pilot is <b><dfn>observational</dfn></b>: the change has happened, and nobody assigned it at random.</p>
   <div class="cols cols-2">
     <ol class="bullets">
       <li class="frag" data-frag="a"><b>Question</b>: the framed decision</li>
@@ -312,12 +313,12 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
       <li class="frag" data-frag="b"><b><dfn>Detectable change</dfn></b>: the smallest effect the data can show</li>
     </ol>
     <ol class="bullets" start="5">
-      <li class="frag" data-frag="c"><b><dfn data-term="threat to validity|threats to validity|threat|threats">Threats</dfn></b>: at least three ways the answer could be wrong</li>
+      <li class="frag" data-frag="c"><b><dfn data-term="threat to validity|threats to validity|threat|threats">Threats</dfn></b>: at least three ways the answer could be wrong, each with what the plan does about it</li>
       <li class="frag" data-frag="d"><b>The result that changes the decision</b>, in numbers</li>
       <li class="frag" data-frag="d"><b>Timeline</b>: in business days, back from the decision</li>
     </ol>
   </div>
-  <aside class="notes"><p>Start with the lead: no random draw protects this analysis, so the plan has to. Press 1: question and data. Press 2: method, and whether the data can see the effect at all. Press 3: threats to validity, each with its answer. Press 4: the deciding result and the timeline. Then ask: "Which of the seven do the plans you have seen leave out?" Usually sections 4 and 6.</p><p>These are the sections that the lab's rubric (U.score_plan) and the capstone rubric score. Everyone plans the supplied logger card in Lab 2.3, whatever their Day 1 card looked like.</p></aside>
+  <aside class="notes"><p>Start with the lead: no random draw protects this analysis, so the plan has to. Press 1: question and data. Press 2: method, and whether the data can see the effect at all. Press 3: threats to validity; a threat without its answer is a common fault in Lab 2.3. Press 4: the deciding result and the timeline. Then ask: "Which of the seven do the plans you have seen leave out?" Usually sections 4 and 6.</p><p>These are the sections that the lab's rubric (U.score_plan) and the capstone rubric score. Everyone plans the supplied logger card in Lab 2.3, whatever their Day 1 card looked like.</p></aside>
 </section>
 
 <section class="slide" id="fixed-before" data-lo="LO4" data-label="Choices">
@@ -329,7 +330,7 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
     <li class="frag" data-frag="c">Gelman and Loken: it happens even with <b>one analysis and no conscious fishing</b></li>
   </ul>
   <div class="callout recap mt frag" data-frag="d"><b>Recap.</b> <dfn data-term="pre-registration|pre-registered|pre-registers">Pre-registration</dfn> fixes an experiment's choices before its data. An observational plan does the same, and must also choose its comparison.</div>
-  <aside class="notes"><p>Ask: "To measure what detection did in District D2, what do you have to choose?" Press 1: at least four choices. Ask: "Suppose you choose the months after seeing the numbers. What happens?" Press 2: months 10 to 12 make a tempting "before", because they make the fall look large. Press 3: nobody needs bad intentions. Press 4: the cure. In Lab 2.3 nobody computes the effect of detection: the method, the threshold and the exclusions are written first.</p><p>The authors describe it as a multiple-comparisons problem without multiple tests. Depth on pre-registering an experiment is in DS-205.</p><p>Sources: Gelman and Loken (2013), The garden of forking paths.</p></aside>
+  <aside class="notes"><p>Ask: "To measure what detection did in District D2, what do you have to choose?" Press 1: at least four choices. Ask: "Suppose you choose the months after seeing the numbers. What happens?" Press 2: the months with the highest figures make a tempting "before", because they make the fall look large. Press 3: nobody needs bad intentions. Press 4: the cure. In Lab 2.3 nobody computes the effect of detection: the method, the threshold and the exclusions are written first.</p><p>The authors describe it as a multiple-comparisons problem without multiple tests. Depth on pre-registering an experiment is in DS-205.</p><p>Sources: Gelman and Loken (2013), The garden of forking paths.</p></aside>
 </section>
 
 <section class="slide" id="plan-data-grain" data-lo="LO4" data-label="The data section">
@@ -341,7 +342,7 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
     <tr><td>Bulk supply</td><td><span class="frag" data-frag="b">Input by district and month</span></td><td class="num"><span class="frag" data-frag="b">1 day</span></td></tr>
     <tr><td>Pipe network, road works</td><td><span class="frag" data-frag="b">Not needed for this question</span></td><td class="num"><span class="frag" data-frag="b">8 and 15 days</span></td></tr>
   </table>
-  <aside class="notes"><p>Say: "The system holds one row per bill, with the customer's name." Ask: "What exactly do you request from the billing team?" Press 1: totals, which the billing team can produce inside their system, so the personal fields never leave it. Billing days are there because bills must be rescaled. That is minimisation applied at the grain, and it also makes the extract faster to approve. Press 2: the other two rows.</p></aside>
+  <aside class="notes"><p>Say: "The system holds one row per bill, with the customer's name." Ask: "Yesterday we said a district total is enough. Which two totals do you request from the billing team, and for what period?" Press 1: the volume and the billing days, by month: totals, which the billing team can produce inside their system, so the personal fields never leave it. Billing days are there because bills must be rescaled. That is minimisation applied at the grain, and it also makes the extract faster to approve. Press 2: the other two rows.</p></aside>
 </section>
 
 <section class="slide" id="plan-method" data-lo="LO4" data-label="The method section">
@@ -355,7 +356,7 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
     <div class="step c-cyan frag" data-frag="a"><b>After: months 15 to 24</b>the same districts</div>
   </div>
   <p class="lead mt frag" data-frag="b">Difference in differences: District D2's change minus the other districts' change, bills rescaled to 30 days.</p>
-  <aside class="notes"><p>Ask: "Which months would you skip, and why?" The engineer's answer of Session 1 helps. Press 1: five months go, for three reasons. Press 2: the number the plan will compute. The comparison answers shared history such as targets and seasons; the exclusions answer the measurement change that only District D2 had. Say clearly: the months are written now, before anyone computes the result, and do not change after. Depth on the method is in DS-303.</p></aside>
+  <aside class="notes"><p>Ask: "Which months would you skip, and why?" The engineer's answer of Session 1 helps. Press 1: five months go, for three reasons. Press 2: the number the plan will compute. The exclusions answer the measurement change that only District D2 had; what the comparison answers is a question for Session 4. Say clearly: the months are written now, before anyone computes the result, and do not change after. Depth on the method is in DS-303.</p></aside>
 </section>
 
 <section class="slide" id="detectable-change" data-lo="LO4" data-label="Detectable change">
@@ -372,7 +373,7 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
       <li class="frag" data-frag="c">Knowing this <b>before</b> the analysis changes the method</li>
     </ul>
   </div>
-  <aside class="notes"><p>Ask: "With raw bills, is the smallest change we can detect above or below 3 points?" Press 1: 6.45, so a true 3-point fall would be lost in the swing. Ask: "And with bills rescaled to 30 days?" Press 2: 1.27, well under the rule. Press 3: why the sum belongs in the plan: the plan now says "rescaled".</p><p>Lab 2.3, task 3: 9 months before and 10 after; noise from the five comparison districts in year 1, pooled monthly standard deviation 5.01 points raw and 0.99 rescaled. The 2.8 stands for 80% power at 5%, two-sided; depth is in DS-205.</p></aside>
+  <aside class="notes"><p>Ask: "Suppose the plan had kept raw bills. Is the smallest change we can detect above or below 3 points?" Press 1: 6.45, so a true 3-point fall would be lost in the swing. Ask: "And with bills rescaled to 30 days?" Press 2: 1.27, well under the rule. Press 3: why the sum belongs in the plan: the plan now says "rescaled".</p><p>Lab 2.3, task 3: 9 months before and 10 after; noise from the five comparison districts in year 1, pooled monthly standard deviation 5.01 points raw and 0.99 rescaled. The 2.8 stands for 80% power at 5%, two-sided; depth is in DS-205.</p></aside>
 </section>
 
 <section class="slide" id="would-change" data-lo="LO4" data-label="The deciding result">
@@ -393,8 +394,8 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
 {'complete': 2, 'data_feasible': 2, 'method_has_comparison': 2,
  'threats': 2, 'would_change_numeric': 2, 'fits_two_pages': 2,
  'total': 12, 'max': 12}</code></pre>
-  <div class="callout warn mt frag" data-frag="a"><b>Necessary, not sufficient.</b> A plan can score 12 and pick the wrong comparison. A peer swap is the second check.</div>
-  <aside class="notes"><p>The output is the Lab 2.3 solution run. Ask: "Full marks. Which mistake could still be in this plan?" Press 1: the wrong comparison, for one; only a reader sees it. A person scores the capstone plan, a fifth of the grade; the rule check is a self-test before submission.</p></aside>
+  <div class="callout warn mt frag" data-frag="a"><b>Necessary, not sufficient.</b> A plan can score 12 and pick the wrong comparison.</div>
+  <aside class="notes"><p>The output is the Lab 2.3 solution run. Ask: "Full marks. Which mistake could still be in this plan?" Press 1: the wrong comparison, for one; only a reader sees it, so the peer swap of Session 4 is the second check. A person scores the capstone plan, a fifth of the grade; the rule check is a self-test before submission.</p></aside>
 </section>
 
 <section class="slide" id="check-plans" data-lo="LO4">
@@ -456,7 +457,7 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
     <tr><td>Months 13 to 15, its "after"</td><td class="num">32.1%</td><td class="num">27.4%</td></tr>
   </table>
   <div class="callout warn mt frag" data-frag="b"><b>Measurement change.</b> The bulk meter was over-reading, which inflated the "before" months.</div>
-  <aside class="notes"><p>Read Plan A's two rows. Ask the heading, and let the room ask for another row. Press 1: the nine months before. District D2 stood near 31.5%, not 36.2%. Ask: "What happened to District D2 in months 10 to 12?" Press 2: the over-reading bulk meter of the engineer's interview; most of the 4 points is its recalibration.</p><p>Lab 2.4 prints these. Do not show the later months or a final effect: plans in this session are still fixed before outcomes. Day 3 shows what the full comparison says.</p></aside>
+  <aside class="notes"><p>Read Plan A's two rows. Ask the heading, then: "Which months would you want to see beside these?" Press 1: the nine months before. District D2 stood near 31.5%, not 36.2%. Ask, as recall: "What happened to District D2 in months 10 to 12?" Press 2: the over-reading bulk meter of the engineer's interview; most of the 4 points is its recalibration.</p><p>Lab 2.4 prints these. Do not show the later months or a final effect: plans in this session are still fixed before outcomes. Day 3 shows what the full comparison says.</p></aside>
 </section>
 
 <section class="slide" id="history-month-13" data-lo="LO4" data-label="Month 13">
@@ -480,9 +481,9 @@ Guardrail: repeats within 30 days, reported monthly</code></pre>
   <h2>"First-contact resolution rose by 12 points: keep the target"</h2>
   <div class="cols cols-2">
     <div class="card c-coral frag" data-frag="a"><h4>A construct threat</h4><p class="small mb0">The target corrupted the metric that measures it: the mark is set by the agents whose bonus depends on it.</p></div>
-    <div class="card c-teal frag" data-frag="b"><h4>Better</h4><p class="small mb0">Judge the target by repeat contacts within seven days, which the customer produces, and state that mobile-number linking undercounts them.</p></div>
+    <div class="card c-teal frag" data-frag="b"><h4>Better</h4><p class="small mb0">Judge it by repeat contacts within seven days, which the customer produces; state that mobile-number linking undercounts them.</p></div>
   </div>
-  <aside class="notes"><p>The heading is the conclusion of Plan B, the second plan of Lab 2.4. Ask: "Which of the ten threats hits this plan first?" Press 1: construct; a gamed proxy is a construct threat when the plan uses it as the outcome. Ask: "Which measure would you use instead?" Press 2: repeat contacts. The records threat, linking by mobile number, remains even with the better measure: say it, bound it, do not hide it. The shorter call script of month 13 is this plan's history threat.</p></aside>
+  <aside class="notes"><p>The heading is the conclusion of Plan B, the second plan of Lab 2.4. Ask: "Which of the ten threats hits this plan first?" Press 1: construct; a gamed proxy is a construct threat when the plan uses it as the outcome. Ask, as a recall of the Day 1 interview: "Which measure does the service manager trust instead?" Press 2: repeat contacts within seven days. The records threat, linking by mobile number, remains even with the better measure: say it, bound it, do not hide it. The shorter call script of month 13 is this plan's history threat.</p></aside>
 </section>
 
 <section class="slide" id="rank-threats" data-lo="LO4 LO5" data-label="The order">
