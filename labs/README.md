@@ -68,8 +68,8 @@ roles.
 
 Your work is saved to `labs/out/`, which is not part of the course.
 
-The variants of Lab 3.2 are for practice: the code that makes them is in this repository. The variants used in the
-capstone review are prepared by the trainer and are not published.
+The variants of Lab 3.2 are for practice: the code that makes them and their key (`solutions/flaw_variants.json`) are in
+this repository. The variants used in the capstone review are prepared by the trainer and are not published.
 
 ## For maintainers
 

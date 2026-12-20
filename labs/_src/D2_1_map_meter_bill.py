@@ -216,7 +216,7 @@ print(U.interview("metering_engineer", "When is a repair job closed, and what ha
 #    <details><summary>Answer</summary>The bill covers 27 to 35 days and the bulk meter a calendar month; a long billing
 #    period inflates billed volume and deflates non-revenue water.</details>
 # 3. Why do estimated bills hurt most in summer?
-#    <details><summary>Answer</summary>They average past reads and miss the seasonal rise; the next actual read catches
-#    up, so the error moves between months.</details>
+#    <details><summary>Answer</summary>They average past reads and miss the seasonal rise; with a real
+#    meter the next actual read catches up, so the error moves between months. The case data leave that catch-up out.</details>
 #
 # **Carry forward.** `out/meter_to_bill.mmd`. Lab 2.2 starts from the supplied card `data/card_2_2.json`.

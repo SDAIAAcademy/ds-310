@@ -182,7 +182,7 @@ U.save("threats.md", "\n".join(lines) + "\n")
 # %%
 def plan_a_fixed() -> str:
     # BEGIN SOLUTION
-    return ("Compare District D2 with the other five districts over the whole year before (months 1 to 9) and months 15 to 24 "
+    return ("Compare District D2 with the other five districts over the nine months before (1 to 9) and months 15 to 24 "
             "after, bills rescaled to 30 days; a district picked for one high month is judged on its long-run level.")
     # END SOLUTION
 

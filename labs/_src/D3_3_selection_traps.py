@@ -143,7 +143,7 @@ print(table)
 U.check(abs(rates["cast_iron"] - REF["cohort_rate"]["cast_iron"]) < 0.05, "the cohort rate for cast iron matches the reference")
 U.check(rates.idxmax() == "cast_iron", "counted with the replaced mains, cast iron bursts most")
 print(f"\nCast iron: {received['cast_iron']} on the register, {rates['cast_iron']} on the cohort: "
-      f"{rates['cast_iron'] / received['cast_iron']:.1f} times the received figure. The renewal order reverses.")
+      f"{rates['cast_iron'] / received['cast_iron']:.1f} times the received figure. It moves from last to first in the renewal order.")
 
 # %% [markdown]
 # 🔍 The register is a list of survivors. The rule that removed mains (two bursts) is the outcome the analysis measures,
@@ -192,7 +192,7 @@ def review_note() -> dict:
     return {"id": "M1",
             "problem": "Cell m2 reads the register only, so the mains replaced after two bursts in 2022 to 2026 are missing",
             "consequence": (f"Cast iron looks soundest at {received['cast_iron']} bursts per 100 km a year; with the replaced mains "
-                            f"it is {rates['cast_iron']}, the highest, so the renewal order reverses"),
+                            f"it is {rates['cast_iron']}, the highest, so it moves from last to first in the renewal order"),
             "fix": "Rebuild the cohort from the register and the replacement log, divide bursts by km-years, and rank the materials again with an interval for each"}
     # END SOLUTION
 
@@ -202,7 +202,7 @@ try:
     note = review_note()
 except NotImplementedError:
     note = {"id": "M1", "problem": "The analysis reads the register only and misses the replaced mains",
-            "consequence": "The renewal order reverses once the replaced mains are counted",
+            "consequence": "The renewal decision changes: cast iron moves from last to first once the replaced mains are counted",
             "fix": "Rebuild the cohort from the register and the replacement log before ranking materials"}
 print(U.note_problems(note) or "the note has a full problem, consequence and fix")
 U.check(not U.note_problems(note), "the note can be acted on")

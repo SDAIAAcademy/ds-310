@@ -185,7 +185,7 @@ except NotImplementedError:
 #    <details><summary>Answer</summary>Prose tells you what the author believes; a rerun tells you what the code does. Many
 #    flaws only show in the output.</details>
 # 2. Why does a count of contacts score 0 on method here, and what did the rerun catch that reading would not?
-#    <details><summary>Answer</summary>The question is about service; volume depends on district size and on reasons to call
+#    <details><summary>Answer</summary>The question is about service; volume depends on reasons to call
 #    (estimated bills), not on how well calls are handled. The rerun shows District D5 above District D4: the sentence was not
 #    written from the output.</details>
 # 3. What makes two reviewers agree?

@@ -130,11 +130,11 @@ D2    635</code></pre>
       <div class="opt" data-why="Blames the data step: the data were handled correctly and the right number was printed">Data handling</div>
       <div class="opt" data-ok>Communication: the words misstate the output</div>
       <div class="opt" data-why="Confuses a wrong sentence with a wrong method: the computation is the right one for the question">Method</div>
-      <div class="opt" data-why="Inference is about claims beyond the evidence; here the claim contradicts the evidence printed above it">Inference</div>
+      <div class="opt" data-why="Inference is about claims beyond the evidence; here the claim contradicts the evidence printed above it">Inference: the claim is too certain for the evidence</div>
     </div>
     <div class="callout tip why"><b>Why.</b> The number is right and the sentence is wrong: one in six, not one in four. Only a reviewer who reads the output against the words catches it.</div>
   </div>
-  <aside class="notes"><p>Answer: communication. A borderline case: some will say inference. Accept the discussion, and point to the anchors: inference is overreach from evidence; communication is the reader being misled about what the evidence is.</p></aside>
+  <aside class="notes"><p>Answer: communication. Some will say inference. Point to the anchors: inference is overreach from evidence; communication is the reader being misled about what the evidence is.</p></aside>
 </section>
 
 <section class="slide lab" id="lab-3-1" data-auto="lab" data-lab="3.1">
@@ -189,7 +189,7 @@ D2    635</code></pre>
   <div class="mt frag" data-frag="c"><pre class="code" data-file="Lab 3.2"><code class="language-python">U.consequence(MY_NUMBER, "F3")
 # clean 2.34 → flawed 4.12 points; decision: do not buy → buy</code></pre></div>
   <div class="callout note mt frag" data-frag="d"><b>One flaw at a time.</b> With several flaws present, one can hide what another does to the answer.</div>
-  <aside class="notes"><p>Press 1: run it twice, clean and with one flaw. Press 2: compare. Say: "F3 is the before-after in one district: yesterday's Plan A." Ask, as recall: "What did District D2's two rows give, and what does that do to the decision?" Press 3: 4.12 points, past the rule, so do not buy becomes buy. Press 4: why one at a time: with F1 present no flaw changes the printed number, because the headline is about leaks.</p><p>In real reviews you rarely have the clean version; you estimate the consequence by fixing the flaw and rerunning, as the stretch of Lab 3.2 does.</p></aside>
+  <aside class="notes"><p>Press 1: run it twice, clean and with one flaw. Press 2: compare. Say: "F3 is the before-after in one district: yesterday's Plan A." Ask, as recall: "What did District D2's two rows give, and what does that do to the decision?" Press 3: 4.12 points, past the rule, so do not buy becomes buy. Press 4: why one at a time: with F1 present the headline is about leaks, so F3, worth 1.8 points alone, leaves no trace in it.</p><p>In real reviews you rarely have the clean version; you estimate the consequence by fixing the flaw and rerunning, as the stretch of Lab 3.2 does.</p></aside>
 </section>
 
 <section class="slide" id="variant-zero" data-lo="LO5" data-label="Variant 0">
@@ -212,10 +212,10 @@ D2    635</code></pre>
   <ol class="bullets">
     <li class="frag" data-frag="a"><b>Flips the decision</b>: F1 and F3 in variant 0; F7 too where it appears (+1.8 points, past the rule)</li>
     <li class="frag" data-frag="b"><b>Moves the number</b>, by how many points: none here; F5 moves it by 0.02 in other variants</li>
-    <li class="frag" data-frag="c"><b>Misleads without moving a number</b>: an axis, an unstated uncertainty</li>
-    <li class="frag" data-frag="d"><b>No effect on this answer</b>: still worth a note if it can bite elsewhere (the join)</li>
+    <li class="frag" data-frag="c"><b>Leaves another figure wrong or unverifiable</b>: the join (the count of leaks), an unstated uncertainty</li>
+    <li class="frag" data-frag="d"><b>Misleads the eye only</b>: an axis, when the number printed beside it is right</li>
   </ol>
-  <aside class="notes"><p>Press 1: the top group. Press 2: the flaws that move the number but not the decision. Ask: "The chart axis and the join both leave the answer at 2.34. Which note goes higher?" Press 3: the axis, because it misleads a reader of this report. Press 4: the join, which can bite the next analysis. This is the rule the lab checks. Flaws found first are usually the easiest to see, which is why the order of finding is a poor order of reporting.</p></aside>
+  <aside class="notes"><p>Press 1: the top group. Press 2: the flaws that move the number but not the decision. Ask: "The chart axis and the join both leave the answer at 2.34. Which note goes higher?" Press 3: the join, because it makes the leaks-found count in the report wrong: 3.4 times, where all the rows give 3.6. Press 4: the axis, because the right number beside it can correct the picture. Lab 3.2 checks that the flaws that flip the decision come first; Lab 3.4 checks the whole order. Flaws found first are usually the easiest to see, which is why the order of finding is a poor order of reporting.</p></aside>
 </section>
 
 <section class="slide" id="own-variant" data-lo="LO5" data-label="Your own copy">
@@ -229,7 +229,7 @@ D2    635</code></pre>
     </ul>
     <div class="card tint c-navy frag" data-frag="c"><h4>In the capstone</h4><p class="small mb0">The assessed review uses unseen variants made for each participant; review notes are matched against your own seeded flaws.</p></div>
   </div>
-  <aside class="notes"><p>Press 1: where the variant comes from. Press 2: how the check works without giving the key away. Press 3: the capstone. The lab's variants are practice: their generator is in the public repository. The capstone variants are prepared by the trainer outside the repository and are never published. Tell participants this openly; it removes the temptation and explains the design.</p></aside>
+  <aside class="notes"><p>Press 1: where the variant comes from. Press 2: how the check works without giving the key away. Press 3: the capstone. The lab's variants are practice: their generator and their key (labs/solutions/flaw_variants.json) are in the public repository. The capstone variants are prepared by the trainer outside the repository and are never published. Tell participants this openly; it removes the temptation and explains the design.</p></aside>
 </section>
 
 <section class="slide" id="check-consequence" data-lo="LO5">
@@ -307,7 +307,7 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
     <tr><td>Ductile iron</td><td class="num">7.8</td><td class="num"><span class="frag" data-frag="a">16.0</span></td><td class="num"><span class="frag" data-frag="b">19.4%</span></td></tr>
     <tr><td>PVC</td><td class="num">10.4</td><td class="num"><span class="frag" data-frag="a">21.8</span></td><td class="num"><span class="frag" data-frag="b">29.2%</span></td></tr>
   </table>
-  <div class="callout note mt frag" data-frag="c"><b>The reversal.</b> Cast iron moves from the lowest burst rate to the highest. The register alone would have sent the renewal budget to PVC first.</div>
+  <div class="callout note mt frag" data-frag="c"><b>The new order.</b> Cast iron moves from the lowest burst rate to the highest. The register alone would have sent the renewal budget to PVC first.</div>
   <aside class="notes"><p>Ask: "Which material will climb the most?" Press 1: cast iron, from last to first. Ask: "Which material lost the smallest share of its mains, and which the largest?" Press 2: ductile iron the smallest, cast iron the largest, the same order as the climbs. The group that lost most to the outcome looks best among its survivors. Press 3: what the decision would have been.</p><p>Cast iron and PVC have overlapping intervals (the lab's stretch), so the settled finding is that cast iron is not the soundest, not that it is certainly the worst. Pipe age would be the next question.</p></aside>
 </section>
 
@@ -338,10 +338,10 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
 
 <section class="slide" id="selection-note" data-lo="LO5" data-label="Note M1">
   <div class="kicker">The note</div>
-  <h2>The review note names the missing units, the reversal and the fix</h2>
+  <h2>The review note names the missing units, the new order and the fix</h2>
   <div class="card c-teal"><h4>Note M1 · critical</h4>
     <p class="small frag" data-frag="a">Cell m2 reads the register only, so the mains replaced after two bursts are missing.</p>
-    <p class="small frag" data-frag="b">Cast iron looks soundest at 6.7 bursts per 100 km a year; with the replaced mains it is 24.8, the highest, and the renewal order reverses.</p>
+    <p class="small frag" data-frag="b">Cast iron looks soundest at 6.7 bursts per 100 km a year; with the replaced mains it is 24.8, the highest: it moves from last to first in the renewal order.</p>
     <p class="small mb0 frag" data-frag="c"><i>Fix:</i> rebuild the cohort from the register and the replacement log, divide bursts by km-years, and rank the materials again with an interval for each.</p></div>
   <aside class="notes"><p>Press 1: what is missing, with its location. Press 2: what that does to the decision, with numbers. Press 3: an action the author can take. Session 4 builds every note from these three parts, and Lab 3.4 ranks this one among the critical notes.</p></aside>
 </section>
@@ -400,7 +400,7 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
     <tr><th>Rank</th><th>Note</th><th>Consequence</th></tr>
     <tr class="frag" data-frag="a"><td>1</td><td>Success measured as leaks found</td><td>Reverses the decision</td></tr>
     <tr class="frag" data-frag="a"><td>2</td><td>Before-after with no comparison</td><td>Adds about 1.8 points, past the rule</td></tr>
-    <tr class="frag" data-frag="a"><td>3</td><td>Mains register read without the replaced mains</td><td>Reverses the renewal order</td></tr>
+    <tr class="frag" data-frag="a"><td>3</td><td>Mains register read without the replaced mains</td><td>Moves cast iron from last to first for renewal</td></tr>
     <tr class="frag" data-frag="b"><td>4 to 6</td><td>The unsourced norm of 15; the join; no interval</td><td>A wrong or unverifiable number</td></tr>
     <tr class="frag" data-frag="b"><td>7, 8</td><td>Chart axis; the spelling in the export</td><td>Cosmetic, or a cause handled elsewhere</td></tr>
   </table>
@@ -434,7 +434,7 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
 
 <section class="slide" id="capstone-brief" data-lo="LO1 LO4 LO5 LO6" data-label="Capstone kickoff">
   <div class="kicker">Capstone kickoff</div>
-  <h2>A municipality's permits backlog doubled: frame it, plan it, review an analysis of it</h2>
+  <h2>A municipality says its permits backlog doubled: frame it, plan it, review an analysis of it</h2>
   <div class="cols cols-2">
     <ul class="bullets">
       <li class="frag" data-frag="a"><b>Sponsor:</b> the director of permits: "Should we hire six more plan reviewers?"</li>
@@ -457,7 +457,7 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()</code></pre>
       <div class="opt" data-why="Names the topic only: the author cannot tell where or why it matters">"What about the mains that were replaced?"</div>
       <div class="opt" data-why="Has a fix but no consequence: the author cannot judge whether it is worth doing first">"Add the replacement log."</div>
       <div class="opt" data-why="States a consequence with no location or fix, and about the author rather than the analysis">"You have made cast iron look too good."</div>
-      <div class="opt" data-ok>"Cell m2 reads the register only, so replaced mains are missing and the renewal order reverses; rebuild the cohort with the replacement log."</div>
+      <div class="opt" data-ok>"Cell m2 reads the register only, so replaced mains are missing and cast iron comes last for renewal, not first; rebuild the cohort with the replacement log."</div>
     </div>
     <div class="callout tip why"><b>Why.</b> Only the last says where, what it does to the result, and what to do, in words about the analysis.</div>
   </div>

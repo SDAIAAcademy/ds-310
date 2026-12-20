@@ -70,7 +70,7 @@ def rewrite() -> list[dict]:
          "consequence": "The bulk-meter drift and regression to the mean add about 1.8 points, enough to cross the 3-point rule and reverse the decision",
          "fix": "Use months 1 to 9 against 15 to 24, bills rescaled to 30 days, against the other districts without District D3"},
         {"id": "N7", "problem": "Cell m2 of the mains analysis reads the register only, so the mains replaced after two bursts are missing",
-         "consequence": "Cast iron looks the soundest material; with the replaced mains counted it bursts most, and the renewal order reverses",
+         "consequence": "Cast iron looks the soundest material; with the replaced mains counted it bursts most, so it moves from last to first in the renewal decision",
          "fix": "Rebuild the cohort from the register and the replacement log, and divide bursts by km-years in service"},
         {"id": "N6", "problem": "The mains analysis calls 15 bursts per 100 km a year the usual norm, with no source",
          "consequence": "A number nobody can verify is used to call cast iron sound, and the renewal decision would rest on it",

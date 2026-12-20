@@ -1,5 +1,17 @@
 # Changes
 
+## 2027.3.1 (2026-12-20)
+
+- Fixed: `rank-rule` (day 3) ranks the dropped join above the chart axis, as `ranked-notes` and the check of Lab 3.4 do.
+- Fixed: the notes of `consequence-defined` (day 3) no longer say that no flaw changes the printed number; the dropped join does (3.4 times, 3.6 without it).
+- Fixed: "the renewal order reverses" now says that cast iron moves from last to first: `selection-note`, `ranking-reverses`, `ranked-notes`, `check-notes` (day 3), Labs 3.3 and 3.4.
+- Fixed: `estimated-bills` (day 2), the billing briefing, the engineer's answer and Labs 1.1 and 2.1 say that the case data leave out the catch-up at the next actual read.
+- Fixed: `capstone-brief` (day 3) and `the-brief` (capstone) give the doubled backlog as the municipality's claim.
+- Fixed: the notes of `plan-rubric` (day 2) give the capstone plan 20 of the rubric's 100 points, not a fifth of the grade.
+- Fixed: Lab 2.4 says nine months, not a year, for months 1 to 9; Lab 3.1 no longer says that districts differ in their number of accounts.
+- Fixed: the notes of `own-variant` (day 3), the labs' README and `prepare_data.py` say where the key of the practice variants is.
+- Checkpoint `check-checklist` (day 3) and practice questions `q-threats-03`, `q-checklist-01` and `q-plan-02`: clearer wording; the answers are unchanged.
+
 ## 2027.3.0 (2026-12-20)
 
 - Pacing: content slides now reveal in presses, and the speaker notes follow the presses. Each new term is marked where it is introduced.

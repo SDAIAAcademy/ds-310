@@ -165,10 +165,10 @@ def card2() -> dict:
                     "Move hard-to-reach meters to the property boundary", "Do nothing: keep estimating, as now"],
         "estimand": {
             "population": "District D4 accounts billed in months 13 to 24",
-            "variable": "Whether a bill is estimated, and the correction at the next actual read in m3",
+            "variable": "Whether a bill is estimated, and its gap to the account's usual actual read in m3",
             "contrast": "Accounts with a meter-access problem against accounts without one",
             "intercurrent": "Accounts that closed or changed meter in the period are left out and counted",
-            "summary": "Share of bills estimated, in percent, and the mean correction per estimated bill",
+            "summary": "Share of bills estimated, in percent, and the mean gap per estimated bill",
         },
         "decision_rule": "Book second visits if more than 10% of District D4 bills are estimated",
         "affected": ["Customers who receive estimated bills, often older residents", "Meter readers", "The billing team"],
