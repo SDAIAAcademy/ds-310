@@ -51,8 +51,8 @@ A link to a public GitHub repository holding:
 
 ## Rules
 
-- Individual work. Assistants are allowed (AI-full); label what they produced and verify it. The supervised framing
-  check and the defence are unaided.
+- Individual work. Assistants are allowed (AI-full); label what they produced and verify it. The defence is
+  unaided.
 - Synthetic data only; no personal data, no real municipal data.
 - Passing the course needs 70% overall and at least 60% on the live defence. The rubric is on the capstone slides and
   the course page.

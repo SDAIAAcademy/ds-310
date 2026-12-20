@@ -3,7 +3,7 @@
   "engine": "1",
   "id": "ds-310",
   "code": "DS-310",
-  "version": "2027.3.1",
+  "version": "2027.4.0",
   "lang": "en",
   "title": {
     "en": "Problem Framing and Analytical Review",
@@ -73,7 +73,7 @@
     "summary": "The case organisation has six districts whose managers send vague requests about water loss, leak repair, billing and complaints. Participants frame those requests with an estimand and a decision rule, interview a role-played operations manager and metering engineer, map how meter reads become bills, test whether the utility's targets still track the outcomes customers live with, write and attack analysis plans, and review three received analyses with seeded flaws, one of them a mains analysis that reads only the pipes still in service. The capstone moves to a second case, the building permits department of a municipality and its permits backlog. All data is synthetic and generated with a fixed seed."
   },
   "format": "intensive",
-  "format_note": "Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task",
+  "format_note": "Intensive: 3 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task",
   "hours": {
     "instruction": 5,
     "lab": 5,

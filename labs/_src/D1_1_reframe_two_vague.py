@@ -12,7 +12,7 @@
 # which options, the estimand (population, variable, contrast, intercurrent events, summary), the decision rule, who is
 # affected and whether personal data are needed at all. A peer must be able to plan from the card without asking you.
 #
-# **AI policy: AI-off.** Do this lab without an assistant. The supervised framing check of the assessment is AI-off too.
+# **AI policy: AI-off.** Do this lab without an assistant. The live defence of the capstone is unaided too.
 #
 # **Reference state.** `data/requests.json`, `data/reads.csv`, `data/supply.csv`. Nothing from another lab.
 #

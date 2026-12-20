@@ -1,5 +1,15 @@
 # Changes
 
+## 2027.4.0 (2026-12-20)
+
+The course now promises only what it holds.
+
+- Assessment: the supervised framing check is no longer promised, because the course holds no requests for it. Its 20% is shared between the other two parts: the framing card, plan and review notes count for 60% and the live defence for 40%. Passing stays at 70% overall and at least 60% on the live defence. Changed in the README, the capstone brief, `agenda` and `weights` (capstone day).
+- Capstone day: the slide `framing-check` is removed. Its 40 minutes go to finishing the repositories.
+- Pre-work: the README and the format line promised guided pre-work that the course does not hold. They now give a short revision list before Day 1.
+- AI policy: AI stays off in Lab 1.1 and in the live defence.
+- No other slide id, checkpoint key, outcome, practice question, data file or lab code changed.
+
 ## 2027.3.1 (2026-12-20)
 
 - Fixed: `rank-rule` (day 3) ranks the dropped join above the chart axis, as `ranked-notes` and the check of Lab 3.4 do.
