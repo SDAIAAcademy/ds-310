@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.3.1"
+version: "2027.4.0"
 deck: "capstone"
 day: 4
 language: "en"
@@ -23,22 +23,13 @@ Capstone: An 8-minute talk while the sponsor changes a constraint, then 10 minut
 
 Data Science Track · 3 teaching days + capstone day · 8 min talk and demo · 10 min Q&A · DS-310
 
-#### [capstone#agenda] Frame alone, finish, then present and defend
+#### [capstone#agenda] Finish, then present and defend
 
 *Capstone day*
 
-- **Supervised framing check**: three requests framed without AI assistance, on paper or offline
 - **Finish and publish**: framing card, plan and ranked review notes, in a public repository by the deadline
 - **Present and defend**: the talk, during which the sponsor changes a constraint, then the defence
 - **Review and closing**: what the room learned, the follow-up task
-
-#### [capstone#framing-check] The supervised framing check: three requests, 40 minutes, no AI
-
-*20% of the result*
-
-- Three short requests you have not seen, from three managers
-- One framing card each: decision, estimand (population, variable, comparison, summary), metric, decision rule, what would change it
-- Marked on whether a peer could plan from it without further questions
 
 #### [capstone#the-brief] A municipality says its permits backlog doubled after applications moved online
 
@@ -84,15 +75,14 @@ Data Science Track · 3 teaching days + capstone day · 8 min talk and demo · 1
 | The kind of analysis recommended | 10% |
 | Defence under the changed constraint | 30% |
 
-#### [capstone#weights] Three parts make the result; the defence has its own floor
+#### [capstone#weights] Two parts make the result; the defence has its own floor
 
 *The result*
 
 | Part | Weight |
 | --- | --- |
-| Supervised framing check, without AI | 20% |
-| Framing card, plan and review notes, on the rubric | 50% |
-| Live defence with an unseen change of constraint | 30% |
+| Framing card, plan and review notes, on the rubric | 60% |
+| Live defence with an unseen change of constraint | 40% |
 
 > **To pass:** 70% overall, and at least 60% on the live defence.
 

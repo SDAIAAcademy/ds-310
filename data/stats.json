@@ -2,17 +2,17 @@
   "v": 1,
   "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T07:47:12Z",
-    "version": "2027.3.1",
-    "commit": "5b1b83a"
+    "at": "2026-12-20T13:35:44Z",
+    "version": "2027.4.0",
+    "commit": "35a4a70"
   },
   "lang": "en",
   "dir": "ltr",
   "totals": {
     "decks": 4,
-    "slides": 154,
-    "words": 10382,
-    "notes": 141,
+    "slides": 153,
+    "words": 10308,
+    "notes": 140,
     "notes_ratio": 0.92,
     "activities": 14,
     "styles": 26,
@@ -38,11 +38,11 @@
       "ladders": 0,
       "figures": 0,
       "matrices": 0,
-      "timers": 4,
-      "columns": 62,
+      "timers": 3,
+      "columns": 61,
       "images": 0,
       "drawings": 12,
-      "fragments": 360
+      "fragments": 357
     },
     "minutes": 600
   },
@@ -673,10 +673,10 @@
       "kind": "capstone",
       "label": "Capstone",
       "title": "Capstone: the permits backlog, framed and defended",
-      "slides": 16,
-      "words": 808,
-      "notes": 15,
-      "notes_ratio": 0.94,
+      "slides": 15,
+      "words": 734,
+      "notes": 14,
+      "notes_ratio": 0.93,
       "activities": 0,
       "styles": 5,
       "slide_minutes": null,
@@ -701,11 +701,11 @@
         "ladders": 0,
         "figures": 0,
         "matrices": 0,
-        "timers": 4,
-        "columns": 6,
+        "timers": 3,
+        "columns": 5,
         "images": 0,
         "drawings": 0,
-        "fragments": 24
+        "fragments": 21
       },
       "minutes": null,
       "sessions": []
@@ -739,7 +739,6 @@
         "day1#check-feasibility",
         "day2#review-day1",
         "day3#capstone-brief",
-        "capstone#framing-check",
         "capstone#the-brief",
         "capstone#hand-in",
         "capstone#rubric"

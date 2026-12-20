@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.3.1"
+version: "2027.4.0"
 language: "en"
 view: "trainee"
 source: "https://sdaiaacademy.github.io/ds-310/index.html"
@@ -19,7 +19,7 @@ Participants practise the work before and after an analysis, using requests from
 
 **Who it is for:** Practitioners. Data scientists and analysts who have completed the level 200 set or can show equivalent work: an analysis they framed, carried out and explained to a stakeholder.
 
-**Format:** Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task
+**Format:** Intensive: 3 teaching days of four sessions and a capstone day, with a short revision list before Day 1 and a tracked follow-up task
 
 ## The case study
 
@@ -185,4 +185,4 @@ A framing card, analysis plan and peer review for a second synthetic case (a mun
 
 SDAIA Academy · Data Science Track · Problem Framing and Analytical Review
 
-Course version 2027.3.1 · engine 1.1.2 · built 2026-12-20 · commit 5b1b83a
+Course version 2027.4.0 · engine 1.1.2 · built 2026-12-20 · commit 35a4a70

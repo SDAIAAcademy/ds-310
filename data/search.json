@@ -2,9 +2,9 @@
   "v": 1,
   "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T07:47:12Z",
-    "version": "2027.3.1",
-    "commit": "5b1b83a"
+    "at": "2026-12-20T13:35:44Z",
+    "version": "2027.4.0",
+    "commit": "35a4a70"
   },
   "lang": "en",
   "dir": "ltr",
@@ -1265,23 +1265,14 @@
       "id": "agenda",
       "n": 2,
       "session": 0,
-      "title": "Frame alone, finish, then present and defend",
-      "text": "Capstone day Frame alone, finish, then present and defend Supervised framing check three requests framed without AI assistance, on paper or offline Finish and publish framing card, plan and ranked review notes, in a public repository by the deadline Present and defend the talk, during which the sponsor changes a constraint, then the defence Review and closing what the room learned, the follow-up task",
+      "title": "Finish, then present and defend",
+      "text": "Capstone day Finish, then present and defend Finish and publish framing card, plan and ranked review notes, in a public repository by the deadline Present and defend the talk, during which the sponsor changes a constraint, then the defence Review and closing what the room learned, the follow-up task",
       "href": "../slides/capstone.html#agenda"
     },
     {
       "deck": "capstone",
-      "id": "framing-check",
-      "n": 3,
-      "session": 0,
-      "title": "The supervised framing check: three requests, 40 minutes, no AI",
-      "text": "20% of the result The supervised framing check: three requests, 40 minutes, no AI Three short requests you have not seen, from three managers One framing card each: decision, estimand (population, variable, comparison, summary), metric, decision rule, what would change it Marked on whether a peer could plan from it without further questions",
-      "href": "../slides/capstone.html#framing-check"
-    },
-    {
-      "deck": "capstone",
       "id": "the-brief",
-      "n": 4,
+      "n": 3,
       "session": 0,
       "title": "A municipality says its permits backlog doubled after applications moved online",
       "text": "The case A municipality says its permits backlog doubled after applications moved online Director of permitsShould we hire six more plan reviewers? Tell me what to do. Head of plan reviewMany online applications arrive without the documents we need, and files go back to applicants, sometimes twice. permits.csv: 3,600 synthetic applications of one year inventory.json: what data exist, who holds them, how long they take review/backlog_analysis.py: a colleague's analysis, to review",
@@ -1290,7 +1281,7 @@
     {
       "deck": "capstone",
       "id": "hand-in",
-      "n": 5,
+      "n": 4,
       "session": 0,
       "title": "Three files and a README, in a public repository",
       "text": "The repository Three files and a README, in a public repository framing_card.md The decision, the estimand, the metric, the rule, and the guardrail you watch analysis_plan.md At most two pages: data, method, threats, the result that would change the decision, feasibility by the date review_notes.md Notes on your variant of the backlog analysis: problem, consequence, fix, ranked by consequence Start from labs/capstone/README.md: copy it to your repository and fill it in. No personal data, and the synthetic data only.",
@@ -1299,7 +1290,7 @@
     {
       "deck": "capstone",
       "id": "own-variant",
-      "n": 6,
+      "n": 5,
       "session": 0,
       "title": "Each participant reviews a variant of the backlog analysis of their own",
       "text": "Your own copy Each participant reviews a variant of the backlog analysis of their own The repository holds one version, for practice The trainer gives you your own variant this morning, with its seeded flaws Your review notes are matched against your variant's flaws As in Lab 3.2 The same pool of kinds of flaw, the same ranking rule: what the flaw does to the decision comes first.",
@@ -1308,7 +1299,7 @@
     {
       "deck": "capstone",
       "id": "rubric",
-      "n": 7,
+      "n": 6,
       "session": 0,
       "title": "Five criteria, 100 points",
       "text": "The capstone and its defence Five criteria, 100 points Framing card a peer can plan from 20% Analysis plan, threats and the deciding result 20% Review notes ranked by consequence 20% The kind of analysis recommended 10% Defence under the changed constraint 30%",
@@ -1317,16 +1308,16 @@
     {
       "deck": "capstone",
       "id": "weights",
-      "n": 8,
+      "n": 7,
       "session": 0,
-      "title": "Three parts make the result; the defence has its own floor",
-      "text": "The result Three parts make the result; the defence has its own floor Part Weight Supervised framing check, without AI 20% Framing card, plan and review notes, on the rubric 50% Live defence with an unseen change of constraint 30% To pass: 70% overall, and at least 60% on the live defence.",
+      "title": "Two parts make the result; the defence has its own floor",
+      "text": "The result Two parts make the result; the defence has its own floor Part Weight Framing card, plan and review notes, on the rubric 60% Live defence with an unseen change of constraint 40% To pass: 70% overall, and at least 60% on the live defence.",
       "href": "../slides/capstone.html#weights"
     },
     {
       "deck": "capstone",
       "id": "format",
-      "n": 9,
+      "n": 8,
       "session": 0,
       "title": "The talk, the changed constraint, the defence",
       "text": "Eight minutes, then ten The talk, the changed constraint, the defence 3 min · the question The framing card: the decision, the estimand, the rule 3 min · the plan Method, the main threat, the result that would change the decision 2 min · the review The top note of your variant and its consequence During the talk the sponsor changes one constraint. The ten-minute defence starts from it: what changes in your recommendation, and what does not?",
@@ -1335,7 +1326,7 @@
     {
       "deck": "capstone",
       "id": "practice-change",
-      "n": 10,
+      "n": 9,
       "session": 0,
       "title": "A practice constraint change: what happens to your plan?",
       "text": "Practise it now A practice constraint change: what happens to your plan? Director of permitsThe council has frozen hiring for this year. Whatever you recommend must work with the reviewers we have. Does the decision still exist? Which options are left? Does the kind of analysis change: from a causal question about staff to a description of where time is lost? What stays the same in your plan, and why?",
@@ -1344,7 +1335,7 @@
     {
       "deck": "capstone",
       "id": "running-order",
-      "n": 11,
+      "n": 10,
       "session": 0,
       "title": "Who presents when",
       "text": "Running order Who presents when # Participant Repository 1 2 3 4 5 6",
@@ -1353,7 +1344,7 @@
     {
       "deck": "capstone",
       "id": "final-prep",
-      "n": 12,
+      "n": 11,
       "session": 0,
       "title": "Fifteen minutes: open your repository as a stranger would",
       "text": "Before the first talk Fifteen minutes: open your repository as a stranger would Open the public link in a private window. Are the three files there, and could a peer plan from your card alone?",
@@ -1362,7 +1353,7 @@
     {
       "deck": "capstone",
       "id": "now-presenting",
-      "n": 13,
+      "n": 12,
       "session": 0,
       "title": "Talk",
       "text": "Now presenting Talk Defence",
@@ -1371,7 +1362,7 @@
     {
       "deck": "capstone",
       "id": "review",
-      "n": 14,
+      "n": 13,
       "session": 0,
       "title": "What the room learned",
       "text": "After the defences What the room learned The best framing Which card could the room plan from without a single question? The flaw most missed Which seeded flaw went unranked or ranked low most often? The best defence Who moved exactly the part of the plan the constraint touched?",
@@ -1380,7 +1371,7 @@
     {
       "deck": "capstone",
       "id": "what-next",
-      "n": 15,
+      "n": 14,
       "session": 0,
       "title": "The follow-up task, and what comes next",
       "text": "After the course The follow-up task, and what comes next Follow-up task. Within four weeks, write one framing card for a real request at work and have a colleague plan from it; keep personal and Restricted data out of anything you share. Keep the repository. It shows a framing, a plan and a review that are your own work. Next Academy courses. Metric definition in depth is DS-307; team review standards are DS-407.",
@@ -1389,7 +1380,7 @@
     {
       "deck": "capstone",
       "id": "thanks",
-      "n": 16,
+      "n": 15,
       "session": 0,
       "title": "Thank you",
       "text": "SDAIA Academy Thank you Problem Framing and Analytical Review",
