@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.2.1"
+version: "2027.3.0"
 deck: "day1"
 day: 1
 language: "en"
@@ -32,25 +32,29 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - **Session 3 · Interviewing a stakeholder**: Find the constraints, the acceptable evidence and the people affected before any analysis
 - **Session 4 · Feasibility and scope**: Test a question against the data, their classification, the time to get them and the deadline
 
-#### [day1#utility-case] The case organisation: a fictional water utility with six districts and many vague requests
+#### [day1#course-map] The course at a glance
+
+*Problem Framing and Analytical Review*
+
+#### [day1#utility-case] The case organisation: a fictional water utility with six districts
 
 *The case for three days*
 
-- **2,400 accounts**, 24 months of bills, district bulk meters, leak repairs and a contact-centre log
-- Managers ask about **water loss**, estimated bills, repeat complaints, loggers and smart meters
-- All data is synthetic, from a fixed seed
+- **2,400 accounts**, 24 months of bills, a bulk meter at each district's inlet, leak repairs, a contact log; all synthetic
+- Water put into the network but never billed is non-revenue water: managers worry about it most
+- They also ask about estimated bills, repeat complaints, and **loggers** that listen for leaks
 
 - **The sponsor.** Director of non-revenue water and customer operations
-- **Two stakeholders.** Customer service manager and metering engineer, role-played in Labs 1.3 and 2.1
+- **Two stakeholders.** Customer service manager and metering engineer
 - **You.** Senior analyst who frames, plans and reviews
 
 #### [day1#setup-check] One notebook proves your setup
 
 *Before the first lab*
 
-- **Colab:** open `00_setup_check` from the course page; it clones the repository
+- **Colab:** open `00_setup_check` from the course page
 - **Laptop:** from `labs/`, run `uv sync`, then `uv run jupyter lab`
-- A free hosted model key is optional: without it, tutor cells use a stand-in and say so
+- A hosted model key is optional: without it, tutor cells use a stand-in
 
 ```text
 # file: 00_setup_check
@@ -72,7 +76,15 @@ setup complete
 
 Course map: Day 1 of 3, session 1 of 4
 
-#### [day1#worry-not-question] A request names a worry; a question names a decision
+#### [day1#course-assumes] Three ideas this course takes as known
+
+*A refresher*
+
+- A gap between two percentages is counted in percentage points, or points.
+- An experiment gives a change to units picked at random, so the groups differ only by the change and by chance.
+- Difference in differences: how much one group changed, minus how much similar groups changed over the same months.
+
+#### [day1#worry-not-question] One request, two ways to begin
 
 *The request*
 
@@ -80,9 +92,11 @@ Course map: Day 1 of 3, session 1 of 4
 
 **Analyst, first reflex (weak example):** I will count the leaks the loggers found and compare districts.
 
-**Analyst, framed (good example):** Should the utility buy loggers for District D1 and District D4 next year? Buy if detection cut non-revenue water by at least 3 points in District D2, relative to the other districts.
+**Analyst, framed (good example):** Should the utility buy loggers for Districts D1 and D4 next year? Buy if detection cut non-revenue water by at least 3 points in District D2, relative to the other districts.
 
-#### [day1#five-requests] Five requests, five missing decisions
+A request names a worry; a question names a decision.
+
+#### [day1#five-requests] Five requests: what is missing from each?
 
 *The given*
 
@@ -100,18 +114,18 @@ Course map: Day 1 of 3, session 1 of 4
 
 - **Decision maker.** A person with the authority and the budget: the director, with the capital committee
 - **The decision.** A question that ends in a choice: "Should ...?", "Which ...?"
-- **Options.** At least two, and "do nothing" among them: every option is judged against it
+- **Options.** At least two, with "do nothing" among them
 
-> **Recap.** DS-308 frames a decision for a briefing; AE-201 frames a prediction as a decision. Here the frame adds an estimand and a rule.
+> These three, the number that answers and the rule for acting on it make a framing card.
 
 #### [day1#estimand-parts] An estimand states exactly which number answers the question
 
-*The estimand*
+*The number that answers*
 
 | Part | Question it answers | R4, framed |
 | --- | --- | --- |
 | **Population** | Which units, which period? | District-months of six districts, months 1 to 24 |
-| **Variable** | What is measured on each unit? | Non-revenue water, % of system input |
+| **Variable** | What is measured on each unit? | Non-revenue water, % of the water put in |
 | **Contrast** | With what, against what? | District D2 with detection against five districts without |
 | **Intercurrent events** | What happens on the way that changes the meaning? | The bulk meter was recalibrated in month 13 |
 | **Summary** | Which one number? | Difference in differences, in points |
@@ -119,6 +133,10 @@ Course map: Day 1 of 3, session 1 of 4
 #### [day1#leaks-found-trap] Leaks found is an activity; water lost is the outcome
 
 *The variable*
+
+- Crews who search **find more leaks by design**: a rise says that they searched
+- The company pays for water lost, so the variable is **non-revenue water**
+- By district, months 13 to 24
 
 | Item | Value |
 | --- | --- |
@@ -129,13 +147,9 @@ Course map: Day 1 of 3, session 1 of 4
 | District D5 | 22.3% |
 | District D3 | 16.5% |
 
-- Non-revenue water, months 13 to 24, from Lab 1.1
-- Active detection **finds more leaks by design**: a rise in leaks found says the crews searched
-- The company pays for water lost, so the variable is **non-revenue water**
-
 #### [day1#decision-rule] A decision rule names the number at which the choice changes
 
-*The rule*
+*When to act*
 
 - **Not a rule.** "Buy loggers if detection works well."
   "Act if many bills are estimated."
@@ -144,11 +158,11 @@ Course map: Day 1 of 3, session 1 of 4
 
 > **Why now.** A threshold set after the result bends to the result.
 
-#### [day1#affected-and-personal-data] Every card says who is affected and whether personal data are needed at all
+#### [day1#affected-and-personal-data] Every card says who is affected and whether personal data are needed
 
 *Responsible framing*
 
-- **Affected:** customers facing interruptions, readers, crews, the budget that funds something else
+- **Affected:** customers facing interruptions, readers, crews, other uses of the budget
 - **Personal data:** a district total answers R4; names, mobiles and national IDs do not help
 
 - **The rule behind it.** The Personal Data Protection Law limits personal data to the minimum the purpose needs.
@@ -161,11 +175,15 @@ Course map: Day 1 of 3, session 1 of 4
 # file: Lab 1.1
 U.card_gaps({"decision": "Look into the estimated bills",
              "decision_rule": "Act if the share is high"})
-# What is the decision maker?  What are the options?
-# Is the decision written as a question that ends in a choice?
-# Estimand: what is the population? ... the summary?
-# Decision rule: at what number does the choice change?
-# What does 'high' mean here, in a number?
+```
+
+```text
+# file: what a peer still asks
+What is the decision maker?  What are the options?
+Is the decision written as a question that ends in a choice?
+Estimand: what is the population? ... the summary?
+Decision rule: at what number does the choice change?
+What does 'high' mean here, in a number?
 ```
 
 #### [day1#check-framing] Which gap matters most in this card?
@@ -210,46 +228,44 @@ Course map: Day 1 of 3, session 2 of 4
 
 *Four labels*
 
-| Label | The request asks | It needs |
+| The request asks | Label | It needs |
 | --- | --- | --- |
-| **Descriptive** | What happened, how much, where | A description |
-| **Predictive** | What will happen to each unit | A predictive model |
-| **Causal** | What a change did, or would do | An experiment if one can still run; otherwise a causal analysis of existing data |
-| **Unanswerable** | Something the data cannot reach, or no decision | No analysis yet: reframe or collect |
+| What happened, how much, where | **Descriptive** | A description |
+| What will happen to each unit | **Predictive** | A predictive model: a score per unit |
+| What a change did, or would do | **Causal** | An experiment if one can still run; otherwise a causal analysis of existing data |
+| Something the data cannot reach, or no decision | **Unanswerable** | No analysis yet: reframe or collect |
 
 #### [day1#mistaken-type] Most analysis errors start by mistaking the type of question
 
 *The commonest error*
 
-- Leek and Peng list six types: descriptive, exploratory, inferential, predictive, causal, mechanistic
-- They call mistaking the type the most common error in data analysis
+A finer list adds two types: **exploratory**, a search for patterns, and **inferential**, from a sample to everyone.
 
-| Real type | Taken for | The error has a name |
+| Real type | Taken for | The error |
 | --- | --- | --- |
 | Inferential | Causal | Correlation read as causation |
-| Exploratory | Inferential | Data dredging |
-| Exploratory | Predictive | Overfitting |
-| Descriptive | Inferential | An "n of 1" analysis |
+| Exploratory | Inferential | Data dredging: a pattern found by searching, claimed for everyone |
+| Exploratory | Predictive | Overfitting: a rule that fits only the data it came from |
 
-#### [day1#which-misleads] "Which" can open a description or a prediction
+#### [day1#which-misleads] Three requests: which label does each one get?
 
 *Words mislead*
 
-- **C1 · descriptive.** "How many leak repairs did each district have last quarter?" A count of the past.
-- **C2 · predictive.** "Which accounts are likely to get an estimated bill next month?" A forecast per account.
-- **C5 · predictive.** "Which mains are most likely to burst next summer?" A forecast per main.
+- **C1.** "How many leak repairs did each district have last quarter?" **Descriptive:** a count of the past
+- **C2.** "Which accounts are likely to get an estimated bill next month?" **Predictive:** a forecast per account
+- **C5.** "Which mains are most likely to burst next summer?" **Predictive:** a forecast per main
 
-> **Ask two things.** Past or future? The whole group, or each unit?
+> **Ask two things.** Past or future? The whole group, or each unit? The word "which" does not tell you.
 
-#### [day1#experiment-or-not] An experiment only when the change can still be assigned at random
+#### [day1#experiment-or-not] Can this change still be tested by an experiment?
 
 *Causal questions*
 
-1. **C4 · text before the reader's visit** Not done yet: randomise accounts, an experiment
-2. **C8 · smart meters in one district** Done, one district: causal analysis against similar districts
-3. **C3 · target in every team at once** Done, everywhere: causal analysis of existing data, weakest
+- **C4.** A text message before the reader's visit: an idea so far **Yes.** Pick accounts at random
+- **C8.** Smart meters, in one district since month 13 **No.** A causal analysis against similar districts
+- **C3.** A target to settle calls at once, everywhere since month 13 **No.** A causal analysis, and the weakest: nobody left to compare with
 
-> **Recap.** Designing and sizing the experiment is DS-205; here you decide whether one is possible.
+> **The rule.** An experiment needs a change that can still be assigned at random.
 
 #### [day1#unanswerable] "Unanswerable" is an answer, if it comes with a better question
 
@@ -268,17 +284,17 @@ Course map: Day 1 of 3, session 2 of 4
 
 **Analyst (good example):** Then C4 gets no analysis now: decide the reading schedule on cost and practicality, and run the reminder experiment when the budget returns.
 
-> **In the capstone.** The sponsor changes one constraint during your talk. You revise out loud.
+> **In the capstone.** The sponsor changes one constraint during your talk.
 
-#### [day1#process-models] CRISP-DM starts with the business; it does not frame the question for you
+#### [day1#process-models] A project cycle starts with the business, but frames no question
 
 *Process models*
 
 1. **Business understanding** the only phase about the decision
 2. **Data understanding, preparation, modeling, evaluation, deployment** five phases about the data and the model
 
-- The model is a cycle of **six phases**: useful as a checklist of stages
-- It assumes a model will be built: no place for "description is enough" or "no analysis"
+- These six phases are CRISP-DM, the cross-industry standard process for data mining
+- It assumes a model will be built: no place for "no analysis"
 
 #### [day1#check-question-type] What does this request need?
 
@@ -320,30 +336,32 @@ Course map: Day 1 of 3, session 3 of 4
 
 #### [day1#three-groups] Map who decides, who uses the answer and who is affected
 
-*Who to talk to*
+*Request R3, repeat complaints*
 
 - **Decide.** The service manager, with the director for the call-centre contract
 - **Use.** Team leaders; the outsourced call-centre supplier
 - **Affected.** Customers who call again; agents whose bonus rides on a target; older customers with estimated bills
 
-#### [day1#open-questions] Open questions find constraints; closed and leading ones find agreement
+#### [day1#open-questions] Two questions to the same manager
 
 *How you ask*
 
-**Leading:** Don't you think it's the agents?
+**Question 1:** Don't you think it's the agents?
 
 **Service manager (weak example):** Yes, I suppose so.
 
-**Open:** How do you count a repeat contact today: how do you know it is the same customer?
+**Question 2:** How do you know that a repeat contact is the same customer?
 
 **Service manager (good example):** The system links contacts by mobile number. When a customer calls from another phone, it is a new customer to us.
 
-#### [day1#six-topics] Six topics cover most of what a stakeholder knows and you do not
+A leading question finds agreement; a closed one gets yes or no. An open question finds constraints.
 
-*What to ask*
+#### [day1#six-topics] Six topics cover most of what a stakeholder knows
+
+*What to cover*
 
 1. **The decision and its date**: what changes, and by when?
-2. **How the number is counted**: how do you know it is a repeat, a leak, an estimate?
+2. **How the number is counted**: how do you know it is a repeat?
 3. **Acceptable evidence**: what would convince you?
 4. **Incentives**: which targets do people work under?
 5. **What changed**: what moved in the last year?
@@ -355,9 +373,9 @@ Course map: Day 1 of 3, session 3 of 4
 
 | Heard in the interview | What it changes |
 | --- | --- |
-| Contract renewal in four weeks | The deadline, and the decision |
-| First-contact target in bonuses since month 13 | "Resolved" is no longer a clean measure |
 | Contacts linked by mobile number | Repeats from another phone are missed |
+| Contract renewal in four weeks | The deadline, and the decision |
+| First-contact resolution (calls settled at once) carries a bonus since month 13 | "Resolved" is no longer a clean measure |
 | Recordings need the data protection officer | No call audio in a two-week plan |
 | Trusts repeats within seven days, not the survey | Which measure the answer uses |
 
@@ -375,16 +393,16 @@ Course map: Day 1 of 3, session 3 of 4
 *Before the analysis*
 
 - The service manager trusts **repeat contacts within seven days**
-- The manager does not trust the **satisfaction survey**: few people answer it
+- Not the **satisfaction survey**: few people answer it
 
-- **On the framing card.** The variable of the estimand is the evidence the decision maker accepts; if it is not, say why in the card.
+- **On the framing card.** The variable is the evidence the decision maker accepts. If it is not, or has a known flaw, the card says so.
 
-#### [day1#role-play-rules] The interview is a role-play; the stand-in is for practice
+#### [day1#role-play-rules] The interview is a role-play
 
-*The lab*
+*The role-play*
 
-- **In the room.** The trainer or a neighbour holds the service manager's role card and answers only what is asked. Eight minutes, then swap.
-- **Alone.** `U.interview("service_manager", q)` answers by topic, gives agreement to a leading question, and counts the constraints you reached.
+- **In the room.** The trainer or a neighbour holds the role card and answers only what is asked. Eight minutes, then swap.
+- **Alone.** `U.interview("service_manager", q)` answers by topic and counts the constraints you reached.
 
 #### [day1#check-interview] Which question finds out how a repeat is counted?
 
@@ -428,13 +446,13 @@ Course map: Day 1 of 3, session 4 of 4
 
 *Feasibility*
 
-1. **Data ready** access, approval or a sharing request
+1. **Decision** the board meets in 10 business days
 2. **Analysis** 4 business days for this team
-3. **Decision** the board meets in 10 business days
+3. **Data ready** by business day 6, approvals and sharing requests done
 
 > **What goes wrong:** the data request goes out after the plan.
 
-#### [day1#inventory-days] The burst question wants five datasets; two arrive in time
+#### [day1#inventory-days] Do road works explain the bursts in District D1? Five datasets would help
 
 *The given*
 
@@ -446,19 +464,21 @@ Course map: Day 1 of 3, session 4 of 4
 | Pipe network | The utility | Secret | 8 |
 | Road-works permits | Regional roads office | Restricted | 15 |
 
-#### [day1#sharing-timeframe] A sharing request can take three weeks, by policy
+> **Recap.** A dataset's classification (Top Secret, Secret, Restricted or Public) sets who may use it, and how.
 
-*Data held by another entity*
+#### [day1#sharing-timeframe] Where do the 15 business days come from?
 
-**10 + 5** business days: assess the request, then share once approved
+*Road-works permits*
 
-- The NDMO Data Sharing Policy gives the sharing entity up to 10 business days to assess and 5 to share after approval
+**10 + 5** business days at most: assess, then share once approved
+
+- Another entity holds the data: the Data Sharing Policy of the National Data Management Office (NDMO) sets the limits
 
 #### [day1#classification-levels] The classification of a dataset sets where and how fast you can use it
 
-*Classification · recall FN-106*
+*Four levels*
 
-- **Top Secret.** Not in an analysis plan with a two-week deadline
+- **Top Secret.** Not in a two-week plan
 - **Secret.** Pipe network: a security approval, 8 days
 - **Restricted.** Billing, repairs, contacts: inside the utility's environment
 - **Public.** Open temperature data: no request
@@ -467,12 +487,12 @@ Course map: Day 1 of 3, session 4 of 4
 
 #### [day1#minimise-request] Ask for what the purpose needs, not what happens to be ready
 
-*Minimisation*
+*Billing reads, ready in time*
 
 - **Tempting.** "Billing reads are ready in two days: take them, we might link bursts to customers later."
-- **Minimised.** "The burst question needs repairs and temperature. Billing brings names, mobiles and national IDs it does not need."
+- **Better.** "The burst question needs repairs and temperature. Billing brings names, mobiles and national IDs it does not need."
 
-> **On the card:** a reason for every dataset kept.
+> This is data minimisation: on the card, a reason for every dataset kept.
 
 #### [day1#cut-scope] Cut the question until it fits, and say what the cut leaves out
 
@@ -486,8 +506,8 @@ Course map: Day 1 of 3, session 4 of 4
 *The cost of the cut*
 
 - **Left unanswered:** whether road works or pipe age cause the bursts
-- **Requested today:** road-works permits through a data-sharing request; the pipe network through the security approval
-- **Told to the sponsor:** the board gets a description now and a causal answer in about a month
+- **Requested today:** the road-works permits (a sharing request) and the pipe network (a security approval)
+- **Told to the sponsor:** a description now, a causal answer in about a month
 
 > **What goes wrong.** The scoped answer is presented as the answer to the original question.
 
@@ -498,7 +518,7 @@ Course map: Day 1 of 3, session 4 of 4
 **Question:** Planning the burst analysis, a colleague asks for the billing extract with national IDs "in case we want to link bursts to customers later". The question is about bursts by month.
 
 - A. Take it: it is ready in two days
-- B. Take it, but hash the national IDs
+- B. Take it, but scramble (hash) the national IDs
 - C. Refuse it: Restricted data cannot be analysed
 - D. Leave it out: the burst question needs no personal data; a later purpose gets its own request
 
@@ -521,12 +541,12 @@ Check one question against the data inventory and the deadline and cut its scope
 
 *Day 1 · wrap-up*
 
-- **Decision first.** A card names a choice, a five-part estimand and the number that changes it.
-- **Type before method.** Descriptive, predictive, causal or unanswerable; and "no analysis" is a valid recommendation.
+- **Decision first.** A card names a choice, an estimand and a rule.
+- **Type before method.** Four labels; "no analysis" is a valid recommendation.
 - **Feasible by the date.** Count back from the decision; minimise personal data; say what the cut leaves out.
 
 #### [day1#next] Day 2: Know the domain, plan the work
 
 *Next*
 
-Read the three short files in `labs/data/briefing/` (metering, billing cycles, leak repair). Tomorrow you learn how the numbers are made before you plan with them.
+Read the three short files in `labs/data/briefing/` (metering, billing cycles, leak repair).

@@ -2,9 +2,9 @@
   "v": 1,
   "engine": "1.1.1",
   "build": {
-    "at": "2026-12-15T11:42:07Z",
-    "version": "2027.2.1",
-    "commit": "8dfe69e"
+    "at": "2026-12-20T01:36:54Z",
+    "version": "2027.3.0",
+    "commit": "ced9b14"
   },
   "lang": "en",
   "dir": "ltr",
@@ -15,7 +15,7 @@
   "course": {
     "id": "ds-310",
     "code": "DS-310",
-    "version": "2027.2.1",
+    "version": "2027.3.0",
     "title": "Problem Framing and Analytical Review",
     "tagline": "Turn vague requests into answerable decision questions, plan the analysis, and review received analyses by consequence",
     "description": "Participants practise the work before and after an analysis, using requests from a fictional water utility (the case organisation). They turn vague requests into decision questions with an estimand, a metric and a decision rule, interview a role-played manager, use domain knowledge of metering, billing and repair to see where the data mislead, and test whether data and deadline make the question answerable. They then review analyses received from colleagues, including one whose data have lost the units that failed, and write review notes ranked by consequence. Metric definition and metric trees are DS-307; team review standards are DS-407.",

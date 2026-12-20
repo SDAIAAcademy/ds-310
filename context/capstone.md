@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.2.1"
+version: "2027.3.0"
 deck: "capstone"
 day: 4
 language: "en"
@@ -64,7 +64,7 @@ Data Science Track · 3 teaching days + capstone day · 8 min talk and demo · 1
 
 #### [capstone#own-variant] Each participant reviews a variant of the backlog analysis of their own
 
-*Authenticity*
+*Your own copy*
 
 - The repository holds one version, for practice
 - The trainer gives you your own variant this morning, with its seeded flaws
@@ -154,8 +154,8 @@ Open the public link in a private window. Are the three files there, and could a
 *After the course*
 
 - **Follow-up task.** Within four weeks, write one framing card for a real request at work and have a colleague plan from it; keep personal and Restricted data out of anything you share.
-- **Keep the repository.** It is evidence for the DS Associate badge.
-- **Next.** Metric definition in depth is DS-307; team review standards are DS-407.
+- **Keep the repository.** It shows a framing, a plan and a review that are your own work.
+- **Next Academy courses.** Metric definition in depth is DS-307; team review standards are DS-407.
 
 #### [capstone#thanks] Thank you
 

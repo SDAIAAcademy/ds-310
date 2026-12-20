@@ -6,7 +6,7 @@
     "code": "DS-310",
     "title": "Problem Framing and Analytical Review",
     "lang": "en",
-    "version": "2027.2.1"
+    "version": "2027.3.0"
   },
   "questions": [
     {
@@ -22,7 +22,7 @@
       "correct": [
         1
       ],
-      "explanation": "Without a decision and a rule, any result is \"interesting\" and none is acted on; the other gaps can wait until the decision is known.",
+      "explanation": "Without a decision and a rule, any result is \"interesting\" and none is acted on.",
       "misconceptions": [
         "Treats more data as more answer: the card's problem is that no answer would change anything",
         "",
@@ -52,7 +52,7 @@
       "correct": [
         2
       ],
-      "explanation": "It asks what a change did, the change is already made everywhere, and a decision depends on it: a causal analysis of existing data, with no untreated group named as its main weakness.",
+      "explanation": "It asks what a change did, and the change is already made everywhere: a causal analysis, with no untreated group as its main weakness.",
       "misconceptions": [
         "Answers how many, not what the contractor did: a before-after count mixes the contractor with everything else that changed",
         "Assumes the change can still be assigned at random: every district already moved, so no trial is possible",
@@ -82,7 +82,7 @@
       "correct": [
         0
       ],
-      "explanation": "An open question about the process makes her describe the mechanism (linking by mobile number), and the mechanism tells you the direction of the error.",
+      "explanation": "An open question about the process makes her describe the mechanism, and the mechanism tells you the direction of the error.",
       "misconceptions": [
         "",
         "A closed question: it gets yes or no and never reveals the mobile-number matching",
@@ -105,17 +105,17 @@
       "prompt": "Planning the burst analysis, a colleague asks for the billing extract with national IDs \"in case we want to link bursts to customers later\". The question is about bursts by month.",
       "options": [
         "Take it: it is ready in two days",
-        "Take it, but hash the national IDs",
+        "Take it, but scramble (hash) the national IDs",
         "Refuse it: Restricted data cannot be analysed",
         "Leave it out: the burst question needs no personal data; a later purpose gets its own request"
       ],
       "correct": [
         3
       ],
-      "explanation": "Minimisation ties the data to the purpose. No part of the burst question needs customers, so no personal field enters the plan.",
+      "explanation": "Minimisation ties the data to the purpose, and no part of the burst question needs customers.",
       "misconceptions": [
         "Treats readiness as a reason: a dataset being quick to get does not make it necessary",
-        "Masks the symptom: hashed IDs are still personal data collected without a purpose",
+        "Masks the symptom: scrambled IDs are still personal data collected without a purpose",
         "Confuses classification with need: an internal Restricted dataset can be used, but only for a purpose that needs it",
         ""
       ],
@@ -161,7 +161,7 @@
     {
       "id": "check-data-made-q1",
       "type": "single",
-      "prompt": "From month 13, District D2's crews search for leaks with acoustic loggers. Recorded leaks in District D2 triple. A manager says \"the network there is getting worse\".",
+      "prompt": "From month 13, District D2's crews search for leaks with acoustic loggers. Recorded leaks there more than triple. A manager says \"the network there is getting worse\".",
       "options": [
         "The network in District D2 is deteriorating",
         "The loggers have already cut water loss threefold",
@@ -432,7 +432,7 @@
       "type": "single",
       "prompt": "The customer service manager writes: \"We need to know if the new call script is working.\" Her decision is whether to keep the script after the quarter. Which framing gives her a decision rule?",
       "options": [
-        "Report first-contact resolution every month for the next quarter, by district",
+        "Report calls settled at once every month for the next quarter, by district",
         "Keep it if 7-day repeat contacts fall 2 points against the old script",
         "Survey a sample of callers on whether they prefer the new script to the old",
         "Keep the script if agents mark more calls resolved than they did last year"

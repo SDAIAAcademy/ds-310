@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.2.1"
+version: "2027.3.0"
 deck: "day3"
 day: 3
 language: "en"
@@ -72,16 +72,16 @@ Course map: Day 3 of 3, session 1 of 4
 | Area | 2 | 1 | 0 |
 | --- | --- | --- | --- |
 | **Question fit** | Answers the decision asked | A nearby question | Another question |
-| **Data handling** | Right rows and denominators, checked | One unchecked step | A step that changes the answer |
+| **Data handling** | Right rows, divided by the right total, checked | One unchecked step | A step that changes the answer |
 | **Method** | Fits the question type, with a comparison | Fits, but weak | Does not fit |
 | **Inference** | Claims match evidence, uncertainty stated | Some overreach | Claims what the data cannot show |
 | **Communication** | The reader acts correctly | Misleading in part | Misleads |
 
-> **Evidence for each score.** Score each area against its anchors, and write one sentence of evidence for it. A score without evidence is an opinion.
+> These written levels are the anchors. Score each area against them, with one sentence of evidence: a score without evidence is an opinion.
 
-#### [day3#short-notebook] The sentence was not written from the output
+#### [day3#short-notebook] Read the output, then the sentence. Would you sign it?
 
-*The rerun catches it*
+*Two cells of a short notebook*
 
 ```text
 # file: cell 2 output
@@ -95,11 +95,11 @@ D2    635
 ```
 
 - **Cell 3 prints.** "District D4 has the most contacts, so it is where service is worst. Move two agents to the District D4 queue."
-- **The output says.** District D5 has the most contacts, 707 against 705: and a count of contacts is not a measure of service anyway.
+- **The output says.** District D5 has the most contacts, 707 against 705. And a count of contacts is not a measure of service anyway.
 
-#### [day3#service-measure] A measure of service ranks the districts differently
+#### [day3#service-measure] Is service really worst in District D4?
 
-*Method*
+*One check by the reviewer*
 
 | Item | Value |
 | --- | --- |
@@ -110,11 +110,11 @@ D2    635
 | District D2 | 26.0% |
 | District D3 | 25.3% |
 
-- Contacts followed by another within 7 days, months 13 to 24
-- The districts sit within three points of each other: no district stands out
+- A measure of service: contacts followed by another within 7 days, months 13 to 24
+- All districts sit within three points: **none stands out**
 - A reviewer may run one check of their own; they do not redo the analysis
 
-#### [day3#score-sheet] Two points out of ten, each with its sentence
+#### [day3#score-sheet] How would you score the short notebook?
 
 *The score*
 
@@ -126,17 +126,15 @@ D2    635
 | Inference | 0 | Volume read as quality; staff moved on it |
 | Communication | 0 | Names District D4; the output shows District D5 first |
 
-> **Read the low scores together.** The analysis answered another question, so its method and its claim fail with it.
+> **Two points out of ten.** The analysis answered another question, so its method and its claim fail with it.
 
 #### [day3#reviewer-agreement] A checklist is useful when two reviewers land within a point
 
-*Calibration*
+*Two reviewers*
 
 - **Anchors.** What a 2, a 1 and a 0 look like, written down before scoring
 - **Evidence.** One sentence per score that points at a cell or a number
 - **Compare.** Two reviewers score alone, then discuss only the gaps of two points
-
-> **Pointer.** Team review standards (who reviews what, sign-off rules) are DS-407.
 
 #### [day3#check-checklist] Which area does this flaw belong to?
 
@@ -176,14 +174,14 @@ Apply the checklist to a short notebook and score it in five areas, then compare
 
 Course map: Day 3 of 3, session 2 of 4
 
-#### [day3#seven-kinds] Seven kinds of flaw, four in each variant
+#### [day3#seven-kinds] Seven kinds of seeded flaw, planted for practice: four in each copy (variant)
 
-*The pool*
+*The junior analyst's notebook*
 
 |  | Kind of flaw | Area |
 | --- | --- | --- |
 | F1 | Success measured by an activity, not the outcome | Question fit |
-| F2 | A join on a text key silently drops rows | Data handling |
+| F2 | Two tables joined on a name: rows spelt differently vanish | Data handling |
 | F3 | Before-after in one unit, no comparison, months that mix changes | Method |
 | F4 | Significance or certainty claimed with no interval | Inference |
 | F5 | Volumes not adjusted for the billing period | Data handling |
@@ -192,9 +190,19 @@ Course map: Day 3 of 3, session 2 of 4
 
 > **Quiet flaws.** Three of the seven are in data handling. They are hard to see: the code runs and the numbers look normal.
 
+#### [day3#clean-answer] With no flaw in it, what does the analysis say: buy, or not?
+
+*The clean analysis*
+
+**2.3** points less non-revenue water, 95% interval 1.4 to 3.3, against the other districts without District D3
+
+- The junior analyst's notebook said buy, on leaks found rising 3.4 times
+- The plan of Lab 2.3 fixed the rule before: buy at 3 points or more
+- **Do not buy.** The fall is real but small: worth knowing, not worth the loggers at this price
+
 #### [day3#consequence-defined] The consequence of a flaw is what it does to the answer, measured
 
-*Consequence*
+*One flaw alone*
 
 1. **The analysis with no flaw** the reference answer
 2. **The analysis with only this flaw** the flawed answer
@@ -206,34 +214,24 @@ U.consequence(MY_NUMBER, "F3")
 # clean 2.34 → flawed 4.12 points; decision: do not buy → buy
 ```
 
-> **One flaw at a time.** With several flaws present, one flaw can hide what another does to the answer.
+> **One flaw at a time.** With several flaws present, one can hide what another does to the answer.
 
-#### [day3#variant-zero] Two of four flaws reverse the recommendation; two change nothing
+#### [day3#variant-zero] Which of these four flaws change the decision?
 
-*Variant 0*
+*Variant 0, the shared example*
 
 | Flaw alone | Effect, points | Decision |
 | --- | --- | --- |
-| F1 · success measured as leaks found (rose 3.4 times) | none | buy |
 | F3 · months 10 to 12 against 13 to 15, District D2 only | 4.12 | buy |
+| F1 · success measured as leaks found (the notebook prints 3.4 times) | none | buy |
 | F2 · join drops rows spelt "District-D2" | 2.34 | do not buy |
 | F6 · chart axis from 20% | 2.34 | do not buy |
 
-> **The order.** Rank flaws by what each does to the decision, not by the order you found them or the work to fix them.
-
-#### [day3#clean-answer] Without the flaws, detection cut non-revenue water by 2.3 points: do not buy
-
-*The answer*
-
-**2.3** points, 95% interval 1.4 to 3.3, against the other districts without District D3
-
-- The plan of Lab 2.3 fixed the rule before: below 3 points, do not buy
-- The junior analyst's notebook said buy, on leaks found rising 3.4 times
-- The fall is real but small: worth knowing, not worth the loggers at this price
+> **Two reverse the recommendation, two change nothing.** Rank them by that, not by the work to fix them.
 
 #### [day3#rank-rule] Rank by consequence, not by the order you found the flaws
 
-*Ranking*
+*The ranking*
 
 1. **Flips the decision**: F1 and F3 in variant 0; F7 too where it appears (+1.8 points, past the rule)
 2. **Moves the number**, by how many points: none here; F5 moves it by 0.02 in other variants
@@ -242,10 +240,10 @@ U.consequence(MY_NUMBER, "F3")
 
 #### [day3#own-variant] Each participant reviews a variant of their own, checked without a visible key
 
-*Authenticity*
+*Your own copy*
 
 - Your participant number picks four flaws from the pool
-- `U.flags_correct` compares a hash of your flags with the variant's
+- `U.flags_correct` compares a hash (a scrambled copy) of your flags with the variant's
 - Right or wrong, without revealing which flaws you missed
 
 - **In the capstone.** The assessed review uses unseen variants made for each participant; review notes are matched against your own seeded flaws.
@@ -298,21 +296,25 @@ Course map: Day 3 of 3, session 3 of 4
 | Ductile iron, laid 1990 to 2004 | 7.8 |
 | PVC, laid 2005 to 2016 | 10.4 |
 
-> **It reruns exactly.** The question is which rows went in.
+> **It reruns exactly.** But the register lists only the mains in service today.
 
-#### [day3#who-is-missing] The register lists survivors: mains replaced after two bursts left it
+#### [day3#who-is-missing] Which mains left the register, and why?
 
-*Who left*
+*600 mains*
 
 1. **600 mains** in the ground, start of 2022
 2. **165 replaced** after a second burst, moved to a log
 3. **435 in the register** what the analysis read
 
-The rule that removed mains is the outcome being measured, so the mains that burst most are the ones missing.
+The register's rate comes out too low: the mains that burst most are missing, removed by the outcome being measured.
 
-#### [day3#rebuild-cohort] Rebuild the cohort, and count each main only while it was in service
+> **Survivorship bias:** units leave because of the outcome, before anyone draws the data, so those left look better than the whole group.
+
+#### [day3#rebuild-cohort] Rebuild the cohort: every main in service at the start of 2022
 
 *The fix*
+
+The register and the replacement log together hold all 600, each main once.
 
 ```python
 # file: labs/D3_3_selection_traps.ipynb
@@ -324,9 +326,9 @@ g = full.groupby("material")
 rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()
 ```
 
-> **The cohort.** Every main in service at the start of 2022 counts once. A replaced main counts only for its years in service.
+> **Km-years.** A replaced main counts only for its years in service: length times years, not length times five.
 
-#### [day3#ranking-reverses] Counted with the mains that left, cast iron bursts most
+#### [day3#ranking-reverses] What happens to the order when all 600 mains count?
 
 *The result*
 
@@ -404,12 +406,14 @@ Rerun a mains analysis that reads only the pipes still in service, rebuild the c
 
 Course map: Day 3 of 3, session 4 of 4
 
-#### [day3#weak-strong-note] A note gets acted on when it names the problem, the consequence and the fix
+#### [day3#weak-strong-note] You wrote the analysis, and this note arrives. What do you do?
 
 *One note, twice*
 
-- **Weak.** "The join looks off."
-- **Acted on.** **Problem:** cell c2 joins repairs on the district name; rows spelt "District-D2" are dropped. **Consequence:** about a third of District D2's repairs vanish from the count. **Fix:** join on a district code and assert the row count.
+- **First version.** "The join looks off."
+- **Second version.** **Problem:** cell c2 joins repairs on the district name; rows spelt "District-D2" are dropped. **Consequence:** about a third of District D2's repairs vanish from the count. **Fix:** join on a district code and assert the row count.
+
+A note gets acted on when it names the problem, the consequence and the fix.
 
 #### [day3#note-parts] Three parts, each a full sentence
 
