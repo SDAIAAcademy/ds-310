@@ -7,7 +7,7 @@
 The case: a fictional water utility with six districts (the case organisation). Standard library only,
 seed 310: the same bytes on every run. Run from labs/:  uv run prepare_data.py
 
-Planted problems (the trainer's key is solutions/answer_key.md):
+Planted problems (the key of Lab 3.2's practice variants is solutions/flaw_variants.json):
   P1  Estimated reads: accounts without meter access are billed on an average; District D4 worst  -> Lab 2.1
   P2  Billing cycles of 27 to 35 days make monthly billed volume swing                              -> Lab 2.1
   P3  Smart meters in District D3 from month 13 register what old meters missed: billed use rises -> Lab 2.1
@@ -265,7 +265,7 @@ ROLES = {
         "topics": [
             {"id": "estimate", "keys": ["estimate", "estimated", "access", "cannot read", "reach", "locked", "no read"],
              "answer": "If the reader cannot reach the meter, the bill is an estimate: the average of the last three actual reads. "
-                       "The next actual read corrects it.", "constraint": True},
+                       "The next actual read corrects it, but the files you received leave that correction out.", "constraint": True},
             {"id": "cycle", "keys": ["cycle", "days", "route", "monthly", "period", "when read"],
              "answer": "Readers follow routes. A billing period runs from 27 to 35 days, so a 'monthly' bill is not a month of use.",
              "constraint": True},
@@ -419,7 +419,8 @@ BRIEFING = {
 - Readers follow routes. The period between two reads runs from 27 to 35 days, depending on the route and staffing.
 - The bill of a month is the consumption of the period that ended in that month, not of the calendar month.
 - When the reader cannot reach a meter twice, the bill is an estimate: the average of the account's last three actual
-  reads. The next actual read corrects the difference. Estimates do not follow the summer rise in use.
+  reads. Estimates do not follow the summer rise in use. The next actual read corrects the difference; the case data
+  leave that correction out, so the read after an estimate bills its own period only.
 - Bills are issued to the account holder. The billing system holds the name, mobile number, national ID and address.
 """,
     "leak_repair.md": """# Briefing: leak repair
@@ -445,7 +446,7 @@ print("Recommendation: move two agents to the District D4 queue.")
 '''
 SHORT_REFERENCE = {"question_fit": 1, "data_handling": 1, "method": 0, "inference": 0, "communication": 0,
                    "notes": {"question_fit": "Answers 'most contacts', not 'worst service'.",
-                             "data_handling": "Counts contacts, but districts have different numbers of accounts and access issues.",
+                             "data_handling": "Counts contacts, but districts differ in how many accounts have meter-access problems.",
                              "method": "No rate per account and no measure of service such as repeat contacts.",
                              "inference": "Volume of contacts read as quality of service.",
                              "communication": "The text names District D4 as highest; the rerun shows District D5 (707) above District D4 (705)."}}
@@ -710,7 +711,7 @@ REF_NOTES = [
      "consequence": "The bulk-meter drift and regression to the mean add about 1.8 points, enough to cross the 3-point rule and reverse the decision",
      "fix": "Use months 1 to 9 against 15 to 24, bills rescaled to 30 days, against the other districts without District D3"},
     {"id": "N7", "problem": "Cell m2 of the mains analysis reads the register only, so the mains replaced after two bursts are missing",
-     "consequence": "Cast iron looks the soundest material; with the replaced mains counted it bursts most, and the renewal order reverses",
+     "consequence": "Cast iron looks the soundest material; with the replaced mains counted it bursts most, so it moves from last to first in the renewal decision",
      "fix": "Rebuild the cohort from the register and the replacement log, and divide bursts by km-years in service"},
     {"id": "N6", "problem": "The mains analysis calls 15 bursts per 100 km a year the usual norm, with no source",
      "consequence": "A number nobody can verify is used to call cast iron sound, and the renewal decision would rest on it",
@@ -835,7 +836,7 @@ def main():
     write_text(CAP / "review" / "backlog_analysis.py", CAP_ANALYSIS)
     write_text(CAP / "practice_constraint_change.md", CAP_PRACTICE_CHANGE)
 
-    # the trainer's variant table for Lab 3.2 (never published in a trainee build)
+    # the key of Lab 3.2's practice variants (public; the capstone variants are kept outside the repository)
     sol = ROOT / "solutions"
     sol.mkdir(exist_ok=True)
     write_json(sol / "flaw_variants.json", {"flaws": FLAWS, "variants": {str(v): variant_flaws(v) for v in range(0, 41)}})

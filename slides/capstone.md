@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.3.0"
+version: "2027.3.1"
 deck: "capstone"
 day: 4
 language: "en"
@@ -40,7 +40,7 @@ Data Science Track · 3 teaching days + capstone day · 8 min talk and demo · 1
 - One framing card each: decision, estimand (population, variable, comparison, summary), metric, decision rule, what would change it
 - Marked on whether a peer could plan from it without further questions
 
-#### [capstone#the-brief] A municipality's permits backlog doubled after applications moved online
+#### [capstone#the-brief] A municipality says its permits backlog doubled after applications moved online
 
 *The case*
 

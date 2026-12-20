@@ -14,7 +14,7 @@
  {
   "id": "N7",
   "problem": "Cell m2 of the mains analysis reads the register only, so the mains replaced after two bursts are missing",
-  "consequence": "Cast iron looks the soundest material; with the replaced mains counted it bursts most, and the renewal order reverses",
+  "consequence": "Cast iron looks the soundest material; with the replaced mains counted it bursts most, so it moves from last to first in the renewal decision",
   "fix": "Rebuild the cohort from the register and the replacement log, and divide bursts by km-years in service"
  },
  {

@@ -1,10 +1,10 @@
 {
   "v": 1,
-  "engine": "1.1.1",
+  "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T01:36:54Z",
-    "version": "2027.3.0",
-    "commit": "ced9b14"
+    "at": "2026-12-20T07:47:12Z",
+    "version": "2027.3.1",
+    "commit": "5b1b83a"
   },
   "lang": "en",
   "dir": "ltr",
@@ -510,7 +510,7 @@
       "n": 7,
       "session": 1,
       "title": "An estimated bill is the average of the last three actual reads",
-      "text": "Estimated bills An estimated bill is the average of the last three actual reads It does not follow the summer rise, so summer bills come in low Non-revenue water rises, then falls when an actual read catches up: the error moves between months District D4 estimates one bill in six District D4 16.4% District D1 4.3% District D5 3.2% District D6 2.9% District D2 2.4% District D3 2.3%",
+      "text": "Estimated bills An estimated bill is the average of the last three actual reads It does not follow the summer rise, so summer bills come in low Non-revenue water looks too high; a real bill catches up later, but not in these data District D4 estimates one bill in six District D4 16.4% District D1 4.3% District D5 3.2% District D6 2.9% District D2 2.4% District D3 2.3%",
       "href": "../slides/day2.html#estimated-bills"
     },
     {
@@ -969,7 +969,7 @@
       "n": 11,
       "session": 1,
       "title": "Which area does this flaw belong to?",
-      "text": "Checkpoint Which area does this flaw belong to? An analysis of estimated bills prints \"estimated share: 16.4%\" for District D4. The summary below says \"about one bill in four is estimated in District D4\". Data handling Communication: the words misstate the output Method Inference",
+      "text": "Checkpoint Which area does this flaw belong to? An analysis of estimated bills prints \"estimated share: 16.4%\" for District D4. The summary below says \"about one bill in four is estimated in District D4\". Data handling Communication: the words misstate the output Method Inference: the claim is too certain for the evidence",
       "href": "../slides/day3.html#check-checklist"
     },
     {
@@ -1032,7 +1032,7 @@
       "n": 18,
       "session": 2,
       "title": "Rank by consequence, not by the order you found the flaws",
-      "text": "The ranking Rank by consequence, not by the order you found the flaws Flips the decision : F1 and F3 in variant 0; F7 too where it appears (+1.8 points, past the rule) Moves the number , by how many points: none here; F5 moves it by 0.02 in other variants Misleads without moving a number : an axis, an unstated uncertainty No effect on this answer : still worth a note if it can bite elsewhere (the join)",
+      "text": "The ranking Rank by consequence, not by the order you found the flaws Flips the decision : F1 and F3 in variant 0; F7 too where it appears (+1.8 points, past the rule) Moves the number , by how many points: none here; F5 moves it by 0.02 in other variants Leaves another figure wrong or unverifiable : the join (the count of leaks), an unstated uncertainty Misleads the eye only : an axis, when the number printed beside it is right",
       "href": "../slides/day3.html#rank-rule"
     },
     {
@@ -1104,7 +1104,7 @@
       "n": 26,
       "session": 3,
       "title": "What happens to the order when all 600 mains count?",
-      "text": "The result What happens to the order when all 600 mains count? Bursts per 100 km a year Register only Whole cohort Share replaced Cast iron 6.7 24.8 32.0% Ductile iron 7.8 16.0 19.4% PVC 10.4 21.8 29.2% The reversal. Cast iron moves from the lowest burst rate to the highest. The register alone would have sent the renewal budget to PVC first.",
+      "text": "The result What happens to the order when all 600 mains count? Bursts per 100 km a year Register only Whole cohort Share replaced Cast iron 6.7 24.8 32.0% Ductile iron 7.8 16.0 19.4% PVC 10.4 21.8 29.2% The new order. Cast iron moves from the lowest burst rate to the highest. The register alone would have sent the renewal budget to PVC first.",
       "href": "../slides/day3.html#ranking-reverses"
     },
     {
@@ -1130,8 +1130,8 @@
       "id": "selection-note",
       "n": 29,
       "session": 3,
-      "title": "The review note names the missing units, the reversal and the fix",
-      "text": "The note The review note names the missing units, the reversal and the fix Note M1 · critical Cell m2 reads the register only, so the mains replaced after two bursts are missing. Cast iron looks soundest at 6.7 bursts per 100 km a year; with the replaced mains it is 24.8, the highest, and the renewal order reverses. Fix: rebuild the cohort from the register and the replacement log, divide bursts by km-years, and rank the materials again with an interval for each.",
+      "title": "The review note names the missing units, the new order and the fix",
+      "text": "The note The review note names the missing units, the new order and the fix Note M1 · critical Cell m2 reads the register only, so the mains replaced after two bursts are missing. Cast iron looks soundest at 6.7 bursts per 100 km a year; with the replaced mains it is 24.8, the highest: it moves from last to first in the renewal order. Fix: rebuild the cohort from the register and the replacement log, divide bursts by km-years, and rank the materials again with an interval for each.",
       "href": "../slides/day3.html#selection-note"
     },
     {
@@ -1149,7 +1149,7 @@
       "n": 31,
       "session": 3,
       "title": "The mains that left the register",
-      "text": "Lab 3.3 · 25 min The mains that left the register Rerun a mains analysis that reads only the pipes still in service, rebuild the cohort with the replacement log, show the renewal order reverse, and write the review note. Open in Colab Read the received analysis and its claim 3 min Rerun it on the register 4 min Rebuild the cohort with the replacement log 8 min Recompute the rates and compare the order 4 min Name the selection in four received claims 3 min Write the review note 3 min ✱ Stretch: An interval for each rate: does the new order survive the noise?",
+      "text": "Lab 3.3 · 25 min The mains that left the register Rerun a mains analysis that reads only the pipes still in service, rebuild the cohort with the replacement log, show cast iron move from last to first in the renewal order, and write the review note. Open in Colab Read the received analysis and its claim 3 min Rerun it on the register 4 min Rebuild the cohort with the replacement log 8 min Recompute the rates and compare the order 4 min Name the selection in four received claims 3 min Write the review note 3 min ✱ Stretch: An interval for each rate: does the new order survive the noise?",
       "href": "../slides/day3.html#lab-3-3"
     },
     {
@@ -1185,7 +1185,7 @@
       "n": 35,
       "session": 4,
       "title": "Eight notes, ranked by what they do to the decision",
-      "text": "The order Eight notes, ranked by what they do to the decision Rank Note Consequence 1 Success measured as leaks found Reverses the decision 2 Before-after with no comparison Adds about 1.8 points, past the rule 3 Mains register read without the replaced mains Reverses the renewal order 4 to 6 The unsourced norm of 15; the join; no interval A wrong or unverifiable number 7, 8 Chart axis; the spelling in the export Cosmetic, or a cause handled elsewhere Critical first. Each of the first three notes changes what the director should decide. The cosmetic notes still go in, last.",
+      "text": "The order Eight notes, ranked by what they do to the decision Rank Note Consequence 1 Success measured as leaks found Reverses the decision 2 Before-after with no comparison Adds about 1.8 points, past the rule 3 Mains register read without the replaced mains Moves cast iron from last to first for renewal 4 to 6 The unsourced norm of 15; the join; no interval A wrong or unverifiable number 7, 8 Chart axis; the spelling in the export Cosmetic, or a cause handled elsewhere Critical first. Each of the first three notes changes what the director should decide. The cosmetic notes still go in, last.",
       "href": "../slides/day3.html#ranked-notes"
     },
     {
@@ -1211,8 +1211,8 @@
       "id": "capstone-brief",
       "n": 38,
       "session": 4,
-      "title": "A municipality's permits backlog doubled: frame it, plan it, review an analysis of it",
-      "text": "Capstone kickoff A municipality's permits backlog doubled: frame it, plan it, review an analysis of it Sponsor: the director of permits: \"Should we hire six more plan reviewers?\" Data: 3,600 synthetic applications, an inventory, and a colleague's analysis to review Hand in: a framing card, a two-page plan, ranked review notes, in a public repository 8 + 10 minutes: the talk, during which the sponsor changes a constraint, then the defence",
+      "title": "A municipality says its permits backlog doubled: frame it, plan it, review an analysis of it",
+      "text": "Capstone kickoff A municipality says its permits backlog doubled: frame it, plan it, review an analysis of it Sponsor: the director of permits: \"Should we hire six more plan reviewers?\" Data: 3,600 synthetic applications, an inventory, and a colleague's analysis to review Hand in: a framing card, a two-page plan, ranked review notes, in a public repository 8 + 10 minutes: the talk, during which the sponsor changes a constraint, then the defence",
       "href": "../slides/day3.html#capstone-brief"
     },
     {
@@ -1221,7 +1221,7 @@
       "n": 39,
       "session": 4,
       "title": "Which note will the author act on?",
-      "text": "Checkpoint Which note will the author act on? Four notes on the same flaw in the mains analysis, which reads only the mains still in service. \"What about the mains that were replaced?\" \"Add the replacement log.\" \"You have made cast iron look too good.\" \"Cell m2 reads the register only, so replaced mains are missing and the renewal order reverses; rebuild the cohort with the replacement log.\"",
+      "text": "Checkpoint Which note will the author act on? Four notes on the same flaw in the mains analysis, which reads only the mains still in service. \"What about the mains that were replaced?\" \"Add the replacement log.\" \"You have made cast iron look too good.\" \"Cell m2 reads the register only, so replaced mains are missing and cast iron comes last for renewal, not first; rebuild the cohort with the replacement log.\"",
       "href": "../slides/day3.html#check-notes"
     },
     {
@@ -1283,8 +1283,8 @@
       "id": "the-brief",
       "n": 4,
       "session": 0,
-      "title": "A municipality's permits backlog doubled after applications moved online",
-      "text": "The case A municipality's permits backlog doubled after applications moved online Director of permitsShould we hire six more plan reviewers? Tell me what to do. Head of plan reviewMany online applications arrive without the documents we need, and files go back to applicants, sometimes twice. permits.csv: 3,600 synthetic applications of one year inventory.json: what data exist, who holds them, how long they take review/backlog_analysis.py: a colleague's analysis, to review",
+      "title": "A municipality says its permits backlog doubled after applications moved online",
+      "text": "The case A municipality says its permits backlog doubled after applications moved online Director of permitsShould we hire six more plan reviewers? Tell me what to do. Head of plan reviewMany online applications arrive without the documents we need, and files go back to applicants, sometimes twice. permits.csv: 3,600 synthetic applications of one year inventory.json: what data exist, who holds them, how long they take review/backlog_analysis.py: a colleague's analysis, to review",
       "href": "../slides/capstone.html#the-brief"
     },
     {

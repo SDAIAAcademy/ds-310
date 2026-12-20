@@ -1,10 +1,10 @@
 {
   "v": 1,
-  "engine": "1.1.1",
+  "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T01:36:54Z",
-    "version": "2027.3.0",
-    "commit": "ced9b14"
+    "at": "2026-12-20T07:47:12Z",
+    "version": "2027.3.1",
+    "commit": "5b1b83a"
   },
   "lang": "en",
   "dir": "ltr",
@@ -15,7 +15,7 @@
   "course": {
     "id": "ds-310",
     "code": "DS-310",
-    "version": "2027.3.0",
+    "version": "2027.3.1",
     "title": "Problem Framing and Analytical Review",
     "tagline": "Turn vague requests into answerable decision questions, plan the analysis, and review received analyses by consequence",
     "description": "Participants practise the work before and after an analysis, using requests from a fictional water utility (the case organisation). They turn vague requests into decision questions with an estimand, a metric and a decision rule, interview a role-played manager, use domain knowledge of metering, billing and repair to see where the data mislead, and test whether data and deadline make the question answerable. They then review analyses received from colleagues, including one whose data have lost the units that failed, and write review notes ranked by consequence. Metric definition and metric trees are DS-307; team review standards are DS-407.",
@@ -607,7 +607,7 @@
             "lab": {
               "id": "3.3",
               "title": "The mains that left the register",
-              "summary": "Rerun a mains analysis that reads only the pipes still in service, rebuild the cohort with the replacement log, show the renewal order reverse, and write the review note.",
+              "summary": "Rerun a mains analysis that reads only the pipes still in service, rebuild the cohort with the replacement log, show cast iron move from last to first in the renewal order, and write the review note.",
               "minutes": 25,
               "href": "../labs/D3_3_selection_traps.ipynb",
               "steps": [

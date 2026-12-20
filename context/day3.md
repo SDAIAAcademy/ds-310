@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.3.0"
+version: "2027.3.1"
 deck: "day3"
 day: 3
 language: "en"
@@ -145,7 +145,7 @@ D2    635
 - A. Data handling
 - B. Communication: the words misstate the output
 - C. Method
-- D. Inference
+- D. Inference: the claim is too certain for the evidence
 
 #### [day3#lab-3-1] Score a short notebook
 
@@ -235,8 +235,8 @@ U.consequence(MY_NUMBER, "F3")
 
 1. **Flips the decision**: F1 and F3 in variant 0; F7 too where it appears (+1.8 points, past the rule)
 2. **Moves the number**, by how many points: none here; F5 moves it by 0.02 in other variants
-3. **Misleads without moving a number**: an axis, an unstated uncertainty
-4. **No effect on this answer**: still worth a note if it can bite elsewhere (the join)
+3. **Leaves another figure wrong or unverifiable**: the join (the count of leaks), an unstated uncertainty
+4. **Misleads the eye only**: an axis, when the number printed beside it is right
 
 #### [day3#own-variant] Each participant reviews a variant of their own, checked without a visible key
 
@@ -338,7 +338,7 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()
 | Ductile iron | 7.8 | 16.0 | 19.4% |
 | PVC | 10.4 | 21.8 | 29.2% |
 
-> **The reversal.** Cast iron moves from the lowest burst rate to the highest. The register alone would have sent the renewal budget to PVC first.
+> **The new order.** Cast iron moves from the lowest burst rate to the highest. The register alone would have sent the renewal budget to PVC first.
 
 #### [day3#selection-family] Three ways the outcome chooses the rows you receive
 
@@ -361,11 +361,11 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()
 
 > **No records?** Say so in the note, bound the result, or withdraw the claim.
 
-#### [day3#selection-note] The review note names the missing units, the reversal and the fix
+#### [day3#selection-note] The review note names the missing units, the new order and the fix
 
 *The note*
 
-- **Note M1 · critical.** Cell m2 reads the register only, so the mains replaced after two bursts are missing. Cast iron looks soundest at 6.7 bursts per 100 km a year; with the replaced mains it is 24.8, the highest, and the renewal order reverses. *Fix:* rebuild the cohort from the register and the replacement log, divide bursts by km-years, and rank the materials again with an interval for each.
+- **Note M1 · critical.** Cell m2 reads the register only, so the mains replaced after two bursts are missing. Cast iron looks soundest at 6.7 bursts per 100 km a year; with the replaced mains it is 24.8, the highest: it moves from last to first in the renewal order. *Fix:* rebuild the cohort from the register and the replacement log, divide bursts by km-years, and rank the materials again with an interval for each.
 
 #### [day3#check-selection] What do you ask first?
 
@@ -382,7 +382,7 @@ rate = 100 * g.bursts_2022_2026.sum() / g.km_years.sum()
 
 Lab 3.3 · 25 min
 
-Rerun a mains analysis that reads only the pipes still in service, rebuild the cohort with the replacement log, show the renewal order reverse, and write the review note.
+Rerun a mains analysis that reads only the pipes still in service, rebuild the cohort with the replacement log, show cast iron move from last to first in the renewal order, and write the review note.
 
 [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-310/blob/main/labs/D3_3_selection_traps.ipynb)
 
@@ -433,7 +433,7 @@ A note gets acted on when it names the problem, the consequence and the fix.
 | --- | --- | --- |
 | 1 | Success measured as leaks found | Reverses the decision |
 | 2 | Before-after with no comparison | Adds about 1.8 points, past the rule |
-| 3 | Mains register read without the replaced mains | Reverses the renewal order |
+| 3 | Mains register read without the replaced mains | Moves cast iron from last to first for renewal |
 | 4 to 6 | The unsourced norm of 15; the join; no interval | A wrong or unverifiable number |
 | 7, 8 | Chart axis; the spelling in the export | Cosmetic, or a cause handled elsewhere |
 
@@ -455,7 +455,7 @@ A note gets acted on when it names the problem, the consequence and the fix.
 
 - **In the capstone defence.** You recommend the kind of analysis, and defend it when the sponsor changes a constraint.
 
-#### [day3#capstone-brief] A municipality's permits backlog doubled: frame it, plan it, review an analysis of it
+#### [day3#capstone-brief] A municipality says its permits backlog doubled: frame it, plan it, review an analysis of it
 
 *Capstone kickoff*
 
@@ -474,7 +474,7 @@ A note gets acted on when it names the problem, the consequence and the fix.
 - A. "What about the mains that were replaced?"
 - B. "Add the replacement log."
 - C. "You have made cast iron look too good."
-- D. "Cell m2 reads the register only, so replaced mains are missing and the renewal order reverses; rebuild the cohort with the replacement log."
+- D. "Cell m2 reads the register only, so replaced mains are missing and cast iron comes last for renewal, not first; rebuild the cohort with the replacement log."
 
 #### [day3#lab-3-4] Notes that get acted on
 

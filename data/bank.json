@@ -6,7 +6,7 @@
     "code": "DS-310",
     "title": "Problem Framing and Analytical Review",
     "lang": "en",
-    "version": "2027.3.0"
+    "version": "2027.3.1"
   },
   "questions": [
     {
@@ -315,7 +315,7 @@
         "Data handling",
         "Communication: the words misstate the output",
         "Method",
-        "Inference"
+        "Inference: the claim is too certain for the evidence"
       ],
       "correct": [
         1
@@ -405,7 +405,7 @@
         "\"What about the mains that were replaced?\"",
         "\"Add the replacement log.\"",
         "\"You have made cast iron look too good.\"",
-        "\"Cell m2 reads the register only, so replaced mains are missing and the renewal order reverses; rebuild the cohort with the replacement log.\""
+        "\"Cell m2 reads the register only, so replaced mains are missing and cast iron comes last for renewal, not first; rebuild the cohort with the replacement log.\""
       ],
       "correct": [
         3
@@ -1330,7 +1330,7 @@
     {
       "id": "q-plan-02",
       "type": "single",
-      "prompt": "Which line of an analysis plan states the result that would change the decision to buy leak loggers?",
+      "prompt": "Which line of an analysis plan fixes the size of effect that would change the decision to buy leak loggers?",
       "options": [
         "Buy if the effect is 3 points or more, with the interval above 1",
         "Buy if the fall in non-revenue water is statistically significant at 5%",
@@ -1485,7 +1485,7 @@
     {
       "id": "q-threats-03",
       "type": "single",
-      "prompt": "You review a peer's plan with three threats: seasonality (both periods are full years), small sample (16 months), and smart meters installed in one comparison district during the study, which moved its non-revenue water by 8 points. Which threat goes first in your review?",
+      "prompt": "You review a peer's plan with three threats: seasonality (both periods are full years), small sample (24 months), and smart meters installed in one comparison district during the study, which moved its non-revenue water by 8 points. Which threat goes first in your review?",
       "options": [
         "Seasonality",
         "The smart meters in the comparison district",
@@ -1552,7 +1552,7 @@
         "A rerun shows what the code does, a summary what the author thinks",
         "Reading the summary before the rerun would be unfair to the author",
         "Notebooks always hold errors that only a rerun of every cell shows",
-        "The checklist asks for a rerun before any score is given for an area"
+        "The checklist scores only the code, so the summary is never reviewed"
       ],
       "correct": [
         0
@@ -1562,7 +1562,7 @@
         "",
         "Makes it a matter of courtesy, not evidence",
         "Overstates: the point is checking, not assuming errors",
-        "Gives the rule without the reason for it"
+        "Forgets that communication is one of the five areas scored"
       ],
       "lo": [
         "LO5"

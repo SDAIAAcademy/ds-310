@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.3.0"
+version: "2027.3.1"
 language: "en"
 view: "trainee"
 source: "https://sdaiaacademy.github.io/ds-310/index.html"
@@ -185,4 +185,4 @@ A framing card, analysis plan and peer review for a second synthetic case (a mun
 
 SDAIA Academy · Data Science Track · Problem Framing and Analytical Review
 
-Course version 2027.3.0 · engine 1.1.1 · built 2026-12-20 · commit ced9b14
+Course version 2027.3.1 · engine 1.1.2 · built 2026-12-20 · commit 5b1b83a

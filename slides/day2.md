@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.3.0"
+version: "2027.3.1"
 deck: "day2"
 day: 2
 language: "en"
@@ -85,7 +85,7 @@ Course map: Day 2 of 3, session 1 of 4
 *Estimated bills*
 
 - It does not follow the summer rise, so summer bills come in **low**
-- Non-revenue water rises, then falls when an actual read catches up: the error **moves between months**
+- Non-revenue water looks **too high**; a real bill catches up later, but not in these data
 - District D4 estimates one bill in six
 
 | Item | Value |

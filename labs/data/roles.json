@@ -115,7 +115,7 @@
      "locked",
      "no read"
     ],
-    "answer": "If the reader cannot reach the meter, the bill is an estimate: the average of the last three actual reads. The next actual read corrects it.",
+    "answer": "If the reader cannot reach the meter, the bill is an estimate: the average of the last three actual reads. The next actual read corrects it, but the files you received leave that correction out.",
     "constraint": true
    },
    {
