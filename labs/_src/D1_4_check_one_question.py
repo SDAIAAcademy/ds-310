@@ -59,8 +59,9 @@ pd.DataFrame(inv["datasets"]).drop(columns=["file"]).set_index("id")
 #
 # ✏️ **Exercise** · For a dataset the water utility (the case organisation) holds, the wait is `access_business_days`. For one held by another government
 # entity, the National Data Management Office's Data Sharing Policy gives the sharing entity up to 10 business days to
-# assess a request and, once approved, 5 more to share the data (`sharing_assess_business_days`,
-# `sharing_deliver_business_days`). Public open data needs no request. Return a dict: dataset id → business days.
+# decide on a request (`sharing_assess_business_days`), 5 more after approval to complete the sharing agreement or the
+# controls (`sharing_agree_business_days`), and 10 more to share the data (`sharing_deliver_business_days`).
+# Public open data needs no request. Return a dict: dataset id → business days.
 
 # %%
 wanted = [d for d in inv["datasets"] if d["id"] in card["datasets_wanted"]]
@@ -71,7 +72,8 @@ def days_ready(datasets: list[dict]) -> dict:
     out = {}
     for d in datasets:
         if d.get("external") and d["classification"] != "Public":
-            out[d["id"]] = d["sharing_assess_business_days"] + d["sharing_deliver_business_days"]
+            out[d["id"]] = (d["sharing_assess_business_days"] + d["sharing_agree_business_days"]
+                            + d["sharing_deliver_business_days"])
         else:
             out[d["id"]] = d.get("access_business_days", 0)
     return out
@@ -103,7 +105,7 @@ def decide() -> dict:
         "repair_orders": ("keep", "Ready in 1 day; it records every burst and repair; no personal data"),
         "weather": ("keep", "Public open data, ready now; tests the summer pattern"),
         "pipe_network": ("drop", "Secret, 8 business days: ready after the analysis must start; request it for phase two"),
-        "roadworks": ("drop", "Held by the regional roads office: up to 15 business days under the sharing timeframe; request it now for phase two"),
+        "roadworks": ("drop", "Held by the regional roads office: up to 25 business days under the sharing timeframe; request it now for phase two"),
         "billing_reads": ("drop", "Holds names, mobiles and national IDs that a burst question does not need"),
     }
     # END SOLUTION
@@ -198,7 +200,7 @@ except NotImplementedError:
 #
 # 1. Why can a perfectly framed question still be the wrong question for this board meeting?
 #    <details><summary>Answer</summary>Its data cannot arrive in time: the road-works data need a sharing request that can
-#    take 15 business days. A question that cannot be answered by the decision date does not inform the decision.</details>
+#    take 25 business days. A question that cannot be answered by the decision date does not inform the decision.</details>
 # 2. Why drop the billing reads, although they are ready in two days?
 #    <details><summary>Answer</summary>The question is about bursts. The billing extract brings names, mobiles and
 #    national IDs the purpose does not need; minimisation says leave them.</details>

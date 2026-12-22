@@ -1,5 +1,5 @@
 <section class="slide title" id="title" data-auto="title">
-  <aside class="notes"><p>Capstone day. Check two things before the room fills: one unseen constraint change per defence, and each participant's own review variant of the backlog analysis. Both are prepared outside the repository and never published.</p></aside>
+  <aside class="notes"><p>Capstone day. Check one thing before the room fills: one unseen constraint change per defence, prepared outside the repository and never published.</p></aside>
 </section>
 
 <section class="slide" id="agenda" data-label="Agenda">
@@ -36,24 +36,24 @@
   <div class="cols cols-3">
     <div class="card c-teal frag" data-frag="a"><h4>framing_card.md</h4><p class="small mb0">The decision, the estimand, the metric, the rule, and the guardrail you watch</p></div>
     <div class="card c-cyan frag" data-frag="b"><h4>analysis_plan.md</h4><p class="small mb0">At most two pages: data, method, threats, the result that would change the decision, feasibility by the date</p></div>
-    <div class="card c-coral frag" data-frag="c"><h4>review_notes.md</h4><p class="small mb0">Notes on your variant of the backlog analysis: problem, consequence, fix, ranked by consequence</p></div>
+    <div class="card c-coral frag" data-frag="c"><h4>review_notes.md</h4><p class="small mb0">Notes on the supplied backlog analysis: problem, evidence, consequence, fix, ranked by consequence</p></div>
   </div>
   <div class="callout note mt frag" data-frag="d"><b>Start from</b> <code>labs/capstone/README.md</code>: copy it to your repository and fill it in. No personal data, and the synthetic data only.</div>
   <aside class="notes"><p>One press a file, then the README. It records which parts an assistant drafted or checked and how they were verified: AI-full is allowed in the capstone, and the label is part of the review criterion. A plan longer than two pages loses marks on the plan criterion: the limit is part of the skill.</p></aside>
 </section>
 
-<section class="slide" id="own-variant" data-label="Your variant" data-lo="LO5">
-  <div class="kicker">Your own copy</div>
-  <h2>Each participant reviews a variant of the backlog analysis of their own</h2>
+<section class="slide" id="own-variant" data-label="The analysis to review" data-lo="LO5">
+  <div class="kicker">The review</div>
+  <h2>Everyone reviews the same backlog analysis, and it is public</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li class="frag" data-frag="a">The repository holds one version, for practice</li>
-      <li class="frag" data-frag="b">The trainer gives you your own variant this morning, with its seeded flaws</li>
-      <li class="frag" data-frag="b">Your review notes are matched against your variant's flaws</li>
+      <li class="frag" data-frag="a">The analysis is <code>review/backlog_analysis.py</code>, in the course repository</li>
+      <li class="frag" data-frag="b">A bare list of its flaws earns little: anyone can read the file</li>
+      <li class="frag" data-frag="b">The marks go to the evidence for each flaw, the ranking and your defence of it</li>
     </ul>
-    <div class="card tint c-navy frag" data-frag="c"><h4>As in Lab 3.2</h4><p class="small mb0">The same pool of kinds of flaw, the same ranking rule: what the flaw does to the decision comes first.</p></div>
+    <div class="card tint c-navy frag" data-frag="c"><h4>As in Lab 3.2</h4><p class="small mb0">The same ranking rule: what the flaw does to the decision comes first.</p></div>
   </div>
-  <aside class="notes"><p>Press 1: the practice version. Press 2: your own variant; hand the files out now, one per participant, and record who had which. Press 3: the ranking rule. The variants and their key are prepared by the trainer outside the repository. The variant machinery of Lab 3.2 is public and is practice only: do not reuse its key for assessment.</p></aside>
+  <aside class="notes"><p>Press 1: where the analysis is. Press 2: what earns the marks: a number from a rerun, the consequence for the decision, the order. Press 3: the ranking rule. The analysis is public, so in the defence ask for the evidence behind the top note and why it comes before the second.</p></aside>
 </section>
 
 <section class="slide" id="rubric" data-label="The rubric" data-lo="LO1 LO4 LO5 LO6">
@@ -87,7 +87,7 @@
   <div class="cols cols-3">
     <div class="card c-teal frag" data-frag="a"><h4>3 min · the question</h4><p class="small mb0">The framing card: the decision, the estimand, the rule</p></div>
     <div class="card c-cyan frag" data-frag="b"><h4>3 min · the plan</h4><p class="small mb0">Method, the main threat, the result that would change the decision</p></div>
-    <div class="card c-coral frag" data-frag="c"><h4>2 min · the review</h4><p class="small mb0">The top note of your variant and its consequence</p></div>
+    <div class="card c-coral frag" data-frag="c"><h4>2 min · the review</h4><p class="small mb0">Your top note, its evidence and its consequence</p></div>
   </div>
   <div class="callout warn mt frag" data-frag="d"><b>During the talk</b> the sponsor changes one constraint. The ten-minute defence starts from it: what changes in your recommendation, and what does not?</div>
   <aside class="notes"><p>One press a part, then the change. The assessor plays the director. Deliver the change at about minute five, in the director's voice, in one sentence. Kinds of change that work: a frozen budget, a deadline brought forward, a dataset that becomes unavailable, a council member's new question. Use a different one for each participant.</p></aside>

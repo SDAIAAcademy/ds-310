@@ -25,6 +25,9 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 
+# Lab run outputs
+labs/out/
+
 # Secrets
 .env
 .env.*

@@ -84,13 +84,14 @@ Every lab is a notebook in `labs/`. Open it in Google Colab from the course page
 A framing card, analysis plan and peer review for a second synthetic case (a municipal permits backlog), submitted as a repository and presented while the role-played sponsor changes a constraint, with ten minutes of defence
 
 **Submission:** a link to a public GitHub repository holding the framing card, the analysis plan (two pages at
-most) and the review notes on the participant's own variant of the supplied analysis, ranked by consequence, with the
+most) and the review notes on the supplied analysis, ranked by consequence, with the
 capstone README (`labs/capstone/README.md`) filled in. The capstone is individual. The brief and its synthetic data are in `labs/capstone/`. The talk lasts eight minutes; during
 it the sponsor changes one constraint, and ten minutes of defence follow.
 
 **Assessment.** The capstone framing card, plan and review notes on the rubric (60%) and the live defence with an
-unseen change of constraint (40%). Passing: 70% overall and at least 60% on the live defence. Seeded flaws differ between participants
-and review notes are matched against them.
+unseen change of constraint (40%). Passing: 70% overall and at least 60% on the live defence. Everyone
+reviews the same supplied analysis, and it is public: the marks go to the evidence, the ranking and the defence, not to
+the bare list of flaws.
 
 ## Prerequisites
 

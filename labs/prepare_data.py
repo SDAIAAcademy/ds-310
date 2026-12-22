@@ -7,7 +7,7 @@
 The case: a fictional water utility with six districts (the case organisation). Standard library only,
 seed 310: the same bytes on every run. Run from labs/:  uv run prepare_data.py
 
-Planted problems (the key of Lab 3.2's practice variants is solutions/flaw_variants.json):
+Planted problems:
   P1  Estimated reads: accounts without meter access are billed on an average; District D4 worst  -> Lab 2.1
   P2  Billing cycles of 27 to 35 days make monthly billed volume swing                              -> Lab 2.1
   P3  Smart meters in District D3 from month 13 register what old meters missed: billed use rises -> Lab 2.1
@@ -314,7 +314,8 @@ INVENTORY = {
          "personal_data": ["household consumption pattern"], "file": None},
         {"id": "roadworks", "name": "Road-works permits", "holder": "Regional roads office (another government entity)",
          "owner": "Regional roads office", "classification": "Restricted", "history_months": 36, "external": True,
-         "sharing_assess_business_days": 10, "sharing_deliver_business_days": 5, "personal_data": [], "file": None},
+         "sharing_assess_business_days": 10, "sharing_agree_business_days": 5,
+         "sharing_deliver_business_days": 10, "personal_data": [], "file": None},
         {"id": "weather", "name": "Daily temperature, open data", "holder": "Open data portal", "owner": "Open data publisher",
          "classification": "Public", "history_months": 60, "access_business_days": 0, "personal_data": [], "file": None},
     ],
@@ -661,7 +662,8 @@ CAP_INVENTORY = {
         {"id": "reviewer_rota", "name": "Plan reviewers' rota and leave", "holder": "The municipality", "classification": "Restricted",
          "access_business_days": 3, "personal_data": ["employee names"], "file": None},
         {"id": "civil_defence", "name": "Civil-defence approvals", "holder": "another government entity", "classification": "Restricted",
-         "external": True, "sharing_assess_business_days": 10, "sharing_deliver_business_days": 5, "personal_data": [], "file": None},
+         "external": True, "sharing_assess_business_days": 10, "sharing_agree_business_days": 5,
+         "sharing_deliver_business_days": 10, "personal_data": [], "file": None},
     ],
 }
 CAP_ANALYSIS = '''# Backlog analysis by a colleague (as handed over)
@@ -836,10 +838,6 @@ def main():
     write_text(CAP / "review" / "backlog_analysis.py", CAP_ANALYSIS)
     write_text(CAP / "practice_constraint_change.md", CAP_PRACTICE_CHANGE)
 
-    # the key of Lab 3.2's practice variants (public; the capstone variants are kept outside the repository)
-    sol = ROOT / "solutions"
-    sol.mkdir(exist_ok=True)
-    write_json(sol / "flaw_variants.json", {"flaws": FLAWS, "variants": {str(v): variant_flaws(v) for v in range(0, 41)}})
     print("wrote", sum(1 for _ in DATA.rglob("*") if _.is_file()), "files in data/ and the capstone data")
     print("NRW last 12 months by district:", ref["nrw_last12"])
     print("estimated share:", ref["estimated_share"])

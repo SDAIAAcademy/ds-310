@@ -10,7 +10,7 @@ here is synthetic.
 | `BRIEF.md` | The request of the director of permits, and what you hand in |
 | `data/permits.csv` | 3,600 applications of one year: week, kind, channel (counter or online), whether complete on submission, returns for missing documents, submitted and decided day, status |
 | `data/inventory.json` | The data that exist, who holds them, their classification and how long they take to obtain |
-| `data/review/backlog_analysis.py` | An analysis by a colleague: the practice version to review |
+| `data/review/backlog_analysis.py` | An analysis by a colleague, to review: the same for everyone, and public |
 | `data/practice_constraint_change.md` | A practice change of constraint (the defence uses another, unseen) |
 
 ## What you do
@@ -20,8 +20,8 @@ here is synthetic.
 2. Check feasibility against `inventory.json`: what can you have, by when, and under which classification?
 3. Write the analysis plan, at most two pages: data, method, threats to validity, the result that would change the
    decision, and what you leave out.
-4. Rerun and review your variant of the backlog analysis (the trainer gives it to you on the capstone day): notes with
-   problem, consequence and fix, ranked by consequence.
+4. Rerun and review the supplied backlog analysis: notes with problem, evidence, consequence and fix, ranked by
+   consequence. The marks go to the evidence, the ranking and your defence of them, not to the bare list of flaws.
 5. Say which kind of analysis the request needs: description, an experiment, a causal analysis, a predictive model or no
    analysis yet.
 6. Rehearse the eight-minute talk, and one answer to the practice constraint change.

@@ -125,7 +125,8 @@ U.check(ranking[:len(flips)] == flips, "every decision-flipping flaw is above ev
 # ## 5 · Check your flags (2')
 #
 # The check compares a hash of your four flags with the hash of your variant: it says right or wrong without revealing
-# the key. In the capstone, review notes are matched against your own seeded flaws in the same way.
+# the key. In the capstone everyone reviews the same public analysis: the marks go to the evidence, the ranking and the
+# defence.
 
 # %%
 ok = U.flags_correct(MY_NUMBER, list(flags))
@@ -159,7 +160,7 @@ for fix in ([ranking[0]], list(flags)):
 #    <details><summary>Answer</summary>The effect is computed from the water balance, not from repairs; the join only
 #    feeds the leaks-found count, which matters through the question-fit flaw.</details>
 # 3. Why check flags by hash rather than against a visible key?
-#    <details><summary>Answer</summary>Each participant's flaws differ and the key stays unseen: the same design makes the
-#    capstone review notes authentic.</details>
+#    <details><summary>Answer</summary>The check tells you to look again without telling you where: you still have to
+#    find the flaw and its consequence yourself.</details>
 #
 # **Carry forward.** `out/review_variant_<n>.md`. Lab 3.3 starts from `data/review/mains_analysis.md`.
