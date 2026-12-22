@@ -5,6 +5,7 @@
 The time limits for data sharing are corrected, and the capstone review promises only what the course holds.
 
 - Data sharing: the national policy allows up to 10 working days to decide, 5 after approval to complete the agreement or the controls, and 10 more to share the data: 25 in all, not 15. Changed in Lab 1.4 and its data, the slides `inventory-days` and `sharing-timeframe` (day 1) and the plan table (day 2), the capstone inventory, and practice questions `q-feasible-01` and `q-feasible-04`. The causal answer promised on `phase-two` (day 1) moves from about a month to about six weeks. No decision changes: the road-works data still arrive too late, and the correct options are the same.
+- The notes of `sharing-timeframe` follow the policy on longer periods: the office may set them when a request needs unusual effort, and it tells the requester and gives the reason. They also say that a refusal has a written reason and that a completed request is decided again within five days.
 - Capstone review: everyone reviews the same supplied analysis, and it is public. No version of one's own is promised. The marks go to the evidence, the ranking and the defence, not to the bare list of flaws. The points are unchanged. Changed in the README, the capstone README, `own-variant` (day 3 and capstone day) and Lab 3.2.
 - Repository: the published lab outputs in `labs/out/` and one file in `labs/solutions/` that no lab reads are removed. `labs/out/` is now ignored, and the data script writes only the data.
 - No slide id, checkpoint key or outcome changed.
