@@ -209,7 +209,8 @@ def reset_interview(role: str):
 def ready_in_business_days(ds: dict) -> int:
     """Business days until a dataset can be used: internal access, or the sharing timeframe for another entity."""
     if ds.get("external") and ds.get("classification") != "Public":
-        return ds["sharing_assess_business_days"] + ds["sharing_deliver_business_days"]
+        return (ds["sharing_assess_business_days"] + ds["sharing_agree_business_days"]
+                + ds["sharing_deliver_business_days"])
     return ds.get("access_business_days", 0)
 
 

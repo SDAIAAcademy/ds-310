@@ -32,7 +32,8 @@
    "classification": "Restricted",
    "external": true,
    "sharing_assess_business_days": 10,
-   "sharing_deliver_business_days": 5,
+   "sharing_agree_business_days": 5,
+   "sharing_deliver_business_days": 10,
    "personal_data": [],
    "file": null
   }

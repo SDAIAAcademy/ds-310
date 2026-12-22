@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.4.0"
+version: "2027.5.0"
 deck: "day3"
 day: 3
 language: "en"
@@ -246,7 +246,7 @@ U.consequence(MY_NUMBER, "F3")
 - `U.flags_correct` compares a hash (a scrambled copy) of your flags with the variant's
 - Right or wrong, without revealing which flaws you missed
 
-- **In the capstone.** The assessed review uses unseen variants made for each participant; review notes are matched against your own seeded flaws.
+- **In the capstone.** Everyone reviews the same public analysis; the marks go to the evidence, the ranking and the defence.
 
 #### [day3#check-consequence] Which flaw goes first in the review?
 

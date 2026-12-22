@@ -2,9 +2,9 @@
   "v": 1,
   "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T13:35:44Z",
-    "version": "2027.4.0",
-    "commit": "35a4a70"
+    "at": "2026-12-22T13:01:28Z",
+    "version": "2027.5.0",
+    "commit": "29c6fde"
   },
   "lang": "en",
   "dir": "ltr",
@@ -366,7 +366,7 @@
       "n": 40,
       "session": 4,
       "title": "Do road works explain the bursts in District D1? Five datasets would help",
-      "text": "The given Do road works explain the bursts in District D1? Five datasets would help Dataset Held by Class Ready (business days) Leak-repair work orders The utility Restricted 1 Daily temperature Open data Public 0 Billing reads The utility Restricted 2 Pipe network The utility Secret 8 Road-works permits Regional roads office Restricted 15 Recap. A dataset's classification (Top Secret, Secret, Restricted or Public) sets who may use it, and how.",
+      "text": "The given Do road works explain the bursts in District D1? Five datasets would help Dataset Held by Class Ready (business days) Leak-repair work orders The utility Restricted 1 Daily temperature Open data Public 0 Billing reads The utility Restricted 2 Pipe network The utility Secret 8 Road-works permits Regional roads office Restricted 25 Recap. A dataset's classification (Top Secret, Secret, Restricted or Public) sets who may use it, and how.",
       "href": "../slides/day1.html#inventory-days"
     },
     {
@@ -374,8 +374,8 @@
       "id": "sharing-timeframe",
       "n": 41,
       "session": 4,
-      "title": "Where do the 15 business days come from?",
-      "text": "Road-works permits Where do the 15 business days come from? 10 + 5 business days at most: assess, then share once approved Another entity holds the data: the Data Sharing Policy of the National Data Management Office (NDMO) sets the limits",
+      "title": "Where do the 25 business days come from?",
+      "text": "Road-works permits Where do the 25 business days come from? 10 + 5 + 10 business days at most: decide, complete the agreement, share Another entity holds the data: the Data Sharing Policy of the National Data Management Office (NDMO) sets the limits",
       "href": "../slides/day1.html#sharing-timeframe"
     },
     {
@@ -411,7 +411,7 @@
       "n": 45,
       "session": 4,
       "title": "A scoped card says what is left unanswered and requests it now",
-      "text": "The cost of the cut A scoped card says what is left unanswered and requests it now Left unanswered: whether road works or pipe age cause the bursts Requested today: the road-works permits (a sharing request) and the pipe network (a security approval) Told to the sponsor: a description now, a causal answer in about a month What goes wrong. The scoped answer is presented as the answer to the original question.",
+      "text": "The cost of the cut A scoped card says what is left unanswered and requests it now Left unanswered: whether road works or pipe age cause the bursts Requested today: the road-works permits (a sharing request) and the pipe network (a security approval) Told to the sponsor: a description now, a causal answer in about six weeks What goes wrong. The scoped answer is presented as the answer to the original question.",
       "href": "../slides/day1.html#phase-two"
     },
     {
@@ -708,7 +708,7 @@
       "n": 29,
       "session": 3,
       "title": "Ask for the grain the method needs, not the rows the system holds",
-      "text": "Data Ask for the grain the method needs, not the rows the system holds Dataset What the plan asks for Ready Billing reads Billed m3 and billing days as district-month totals: no names, mobiles or IDs 2 days Bulk supply Input by district and month 1 day Pipe network, road works Not needed for this question 8 and 15 days",
+      "text": "Data Ask for the grain the method needs, not the rows the system holds Dataset What the plan asks for Ready Billing reads Billed m3 and billing days as district-month totals: no names, mobiles or IDs 2 days Bulk supply Input by district and month 1 day Pipe network, road works Not needed for this question 8 and 25 days",
       "href": "../slides/day2.html#plan-data-grain"
     },
     {
@@ -1041,7 +1041,7 @@
       "n": 19,
       "session": 2,
       "title": "Each participant reviews a variant of their own, checked without a visible key",
-      "text": "Your own copy Each participant reviews a variant of their own, checked without a visible key Your participant number picks four flaws from the pool U.flags_correct compares a hash (a scrambled copy) of your flags with the variant's Right or wrong, without revealing which flaws you missed In the capstone The assessed review uses unseen variants made for each participant; review notes are matched against your own seeded flaws.",
+      "text": "Your own copy Each participant reviews a variant of their own, checked without a visible key Your participant number picks four flaws from the pool U.flags_correct compares a hash (a scrambled copy) of your flags with the variant's Right or wrong, without revealing which flaws you missed In the capstone Everyone reviews the same public analysis; the marks go to the evidence, the ranking and the defence.",
       "href": "../slides/day3.html#own-variant"
     },
     {
@@ -1284,7 +1284,7 @@
       "n": 4,
       "session": 0,
       "title": "Three files and a README, in a public repository",
-      "text": "The repository Three files and a README, in a public repository framing_card.md The decision, the estimand, the metric, the rule, and the guardrail you watch analysis_plan.md At most two pages: data, method, threats, the result that would change the decision, feasibility by the date review_notes.md Notes on your variant of the backlog analysis: problem, consequence, fix, ranked by consequence Start from labs/capstone/README.md: copy it to your repository and fill it in. No personal data, and the synthetic data only.",
+      "text": "The repository Three files and a README, in a public repository framing_card.md The decision, the estimand, the metric, the rule, and the guardrail you watch analysis_plan.md At most two pages: data, method, threats, the result that would change the decision, feasibility by the date review_notes.md Notes on the supplied backlog analysis: problem, evidence, consequence, fix, ranked by consequence Start from labs/capstone/README.md: copy it to your repository and fill it in. No personal data, and the synthetic data only.",
       "href": "../slides/capstone.html#hand-in"
     },
     {
@@ -1292,8 +1292,8 @@
       "id": "own-variant",
       "n": 5,
       "session": 0,
-      "title": "Each participant reviews a variant of the backlog analysis of their own",
-      "text": "Your own copy Each participant reviews a variant of the backlog analysis of their own The repository holds one version, for practice The trainer gives you your own variant this morning, with its seeded flaws Your review notes are matched against your variant's flaws As in Lab 3.2 The same pool of kinds of flaw, the same ranking rule: what the flaw does to the decision comes first.",
+      "title": "Everyone reviews the same backlog analysis, and it is public",
+      "text": "The review Everyone reviews the same backlog analysis, and it is public The analysis is review/backlog_analysis.py, in the course repository A bare list of its flaws earns little: anyone can read the file The marks go to the evidence for each flaw, the ranking and your defence of it As in Lab 3.2 The same ranking rule: what the flaw does to the decision comes first.",
       "href": "../slides/capstone.html#own-variant"
     },
     {
@@ -1320,7 +1320,7 @@
       "n": 8,
       "session": 0,
       "title": "The talk, the changed constraint, the defence",
-      "text": "Eight minutes, then ten The talk, the changed constraint, the defence 3 min · the question The framing card: the decision, the estimand, the rule 3 min · the plan Method, the main threat, the result that would change the decision 2 min · the review The top note of your variant and its consequence During the talk the sponsor changes one constraint. The ten-minute defence starts from it: what changes in your recommendation, and what does not?",
+      "text": "Eight minutes, then ten The talk, the changed constraint, the defence 3 min · the question The framing card: the decision, the estimand, the rule 3 min · the plan Method, the main threat, the result that would change the decision 2 min · the review Your top note, its evidence and its consequence During the talk the sponsor changes one constraint. The ten-minute defence starts from it: what changes in your recommendation, and what does not?",
       "href": "../slides/capstone.html#format"
     },
     {

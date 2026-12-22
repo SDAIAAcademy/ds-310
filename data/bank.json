@@ -6,7 +6,7 @@
     "code": "DS-310",
     "title": "Problem Framing and Analytical Review",
     "lang": "en",
-    "version": "2027.4.0"
+    "version": "2027.5.0"
   },
   "questions": [
     {
@@ -834,19 +834,19 @@
     {
       "id": "q-feasible-01",
       "type": "single",
-      "prompt": "A plan needs road-works records held by another government entity. Under the national data-sharing timeframe the request is assessed within 10 business days and shared within 5 of approval. The decision is in 12 business days. What follows?",
+      "prompt": "A plan needs road-works records held by another government entity. Under the national data-sharing timeframe the request is decided within 10 business days, the agreement is completed within 5 of approval, and the data are shared within 10 more. The decision is in 12 business days. What follows?",
       "options": [
-        "The records arrive within 5 business days, so request them today",
+        "The records arrive within 10 business days, so request them today",
         "The records cannot be shared between government entities at all",
-        "They may take up to 15 business days, so phase one goes without them",
+        "They may take up to 25 business days, so phase one goes without them",
         "Start the analysis now and add the records to it when they arrive later"
       ],
       "correct": [
         2
       ],
-      "explanation": "Assessment and delivery together can take 15 business days, more than the 12 available, so the plan cannot depend on them.",
+      "explanation": "Decision, agreement and delivery together can take 25 business days, more than the 12 available, so the plan cannot depend on them.",
       "misconceptions": [
-        "Counts the delivery time and forgets the assessment",
+        "Counts one step and forgets the other two",
         "Thinks the policy forbids sharing rather than setting a timeframe",
         "",
         "Ignores that they may arrive after the decision"
@@ -927,7 +927,7 @@
     {
       "id": "q-feasible-04",
       "type": "single",
-      "prompt": "The director of network operations must decide in 13 business days whether to fund a mains-renewal study. The director also wants to know whether road works cause bursts. Your analysis of bursts by month needs 4 business days after the data arrive. Repair records are classified Restricted and are ready tomorrow inside the company. The pipe-network map is classified Secret and needs a security approval of 8 business days. Road-works permits are held by another government entity: a sharing request may take 10 business days to assess and 5 more to share. Daily temperatures are public and free to download. What should you plan?",
+      "prompt": "The director of network operations must decide in 13 business days whether to fund a mains-renewal study. The director also wants to know whether road works cause bursts. Your analysis of bursts by month needs 4 business days after the data arrive. Repair records are classified Restricted and are ready tomorrow inside the company. The pipe-network map is classified Secret and needs a security approval of 8 business days. Road-works permits are held by another government entity: a sharing request may take 10 business days to decide, 5 more to complete the agreement and 10 more to share. Daily temperatures are public and free to download. What should you plan?",
       "options": [
         "Wait for the road-works permits, since the director wants to know whether road works cause bursts",
         "Use repairs and temperatures only, because the Secret network map cannot be approved in time",
@@ -937,9 +937,9 @@
       "correct": [
         2
       ],
-      "explanation": "Count back from the decision: 13 - 4 = 9 business days for data. The network map arrives in 8, so it fits; road works may take 10 + 5 = 15, so they do not. Ask for them now so the causal question can be answered in a second phase.",
+      "explanation": "Count back from the decision: 13 - 4 = 9 business days for data. The network map arrives in 8, so it fits; road works may take 10 + 5 + 10 = 25, so they do not. Ask for them now so the causal question can be answered in a second phase.",
       "misconceptions": [
-        "Lets a wish override the date: 15 days of sharing exceed the 9 available",
+        "Lets a wish override the date: 25 days of sharing exceed the 9 available",
         "Treats Secret as unusable, though the 8-day approval fits in the 9 days",
         "",
         "Asks for data the purpose does not need, and waits on the slowest source"

@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.4.0"
+version: "2027.5.0"
 deck: "day2"
 day: 2
 language: "en"
@@ -353,7 +353,7 @@ The logger pilot is **observational**: the change has happened, and nobody assig
 | --- | --- | --- |
 | Billing reads | Billed m3 and billing days as district-month totals: no names, mobiles or IDs | 2 days |
 | Bulk supply | Input by district and month | 1 day |
-| Pipe network, road works | Not needed for this question | 8 and 15 days |
+| Pipe network, road works | Not needed for this question | 8 and 25 days |
 
 #### [day2#plan-method] Compare District D2 with the other districts, and skip the months that mix effects
 

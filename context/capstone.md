@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.4.0"
+version: "2027.5.0"
 deck: "capstone"
 day: 4
 language: "en"
@@ -49,19 +49,19 @@ Data Science Track · 3 teaching days + capstone day · 8 min talk and demo · 1
 
 - **framing_card.md.** The decision, the estimand, the metric, the rule, and the guardrail you watch
 - **analysis_plan.md.** At most two pages: data, method, threats, the result that would change the decision, feasibility by the date
-- **review_notes.md.** Notes on your variant of the backlog analysis: problem, consequence, fix, ranked by consequence
+- **review_notes.md.** Notes on the supplied backlog analysis: problem, evidence, consequence, fix, ranked by consequence
 
 > **Start from** `labs/capstone/README.md`: copy it to your repository and fill it in. No personal data, and the synthetic data only.
 
-#### [capstone#own-variant] Each participant reviews a variant of the backlog analysis of their own
+#### [capstone#own-variant] Everyone reviews the same backlog analysis, and it is public
 
-*Your own copy*
+*The review*
 
-- The repository holds one version, for practice
-- The trainer gives you your own variant this morning, with its seeded flaws
-- Your review notes are matched against your variant's flaws
+- The analysis is `review/backlog_analysis.py`, in the course repository
+- A bare list of its flaws earns little: anyone can read the file
+- The marks go to the evidence for each flaw, the ranking and your defence of it
 
-- **As in Lab 3.2.** The same pool of kinds of flaw, the same ranking rule: what the flaw does to the decision comes first.
+- **As in Lab 3.2.** The same ranking rule: what the flaw does to the decision comes first.
 
 #### [capstone#rubric] Five criteria, 100 points
 
@@ -92,7 +92,7 @@ Data Science Track · 3 teaching days + capstone day · 8 min talk and demo · 1
 
 - **3 min · the question.** The framing card: the decision, the estimand, the rule
 - **3 min · the plan.** Method, the main threat, the result that would change the decision
-- **2 min · the review.** The top note of your variant and its consequence
+- **2 min · the review.** Your top note, its evidence and its consequence
 
 > **During the talk** the sponsor changes one constraint. The ten-minute defence starts from it: what changes in your recommendation, and what does not?
 

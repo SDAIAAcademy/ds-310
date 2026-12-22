@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.4.0"
+version: "2027.5.0"
 scope: "course"
 language: "en"
 view: "trainee"
@@ -478,15 +478,15 @@ Course map: Day 1 of 3, session 4 of 4
 | Daily temperature | Open data | Public | 0 |
 | Billing reads | The utility | Restricted | 2 |
 | Pipe network | The utility | Secret | 8 |
-| Road-works permits | Regional roads office | Restricted | 15 |
+| Road-works permits | Regional roads office | Restricted | 25 |
 
 > **Recap.** A dataset's classification (Top Secret, Secret, Restricted or Public) sets who may use it, and how.
 
-#### [day1#sharing-timeframe] Where do the 15 business days come from?
+#### [day1#sharing-timeframe] Where do the 25 business days come from?
 
 *Road-works permits*
 
-**10 + 5** business days at most: assess, then share once approved
+**10 + 5 + 10** business days at most: decide, complete the agreement, share
 
 - Another entity holds the data: the Data Sharing Policy of the National Data Management Office (NDMO) sets the limits
 
@@ -523,7 +523,7 @@ Course map: Day 1 of 3, session 4 of 4
 
 - **Left unanswered:** whether road works or pipe age cause the bursts
 - **Requested today:** the road-works permits (a sharing request) and the pipe network (a security approval)
-- **Told to the sponsor:** a description now, a causal answer in about a month
+- **Told to the sponsor:** a description now, a causal answer in about six weeks
 
 > **What goes wrong.** The scoped answer is presented as the answer to the original question.
 
@@ -909,7 +909,7 @@ The logger pilot is **observational**: the change has happened, and nobody assig
 | --- | --- | --- |
 | Billing reads | Billed m3 and billing days as district-month totals: no names, mobiles or IDs | 2 days |
 | Bulk supply | Input by district and month | 1 day |
-| Pipe network, road works | Not needed for this question | 8 and 15 days |
+| Pipe network, road works | Not needed for this question | 8 and 25 days |
 
 #### [day2#plan-method] Compare District D2 with the other districts, and skip the months that mix effects
 
@@ -1340,7 +1340,7 @@ U.consequence(MY_NUMBER, "F3")
 - `U.flags_correct` compares a hash (a scrambled copy) of your flags with the variant's
 - Right or wrong, without revealing which flaws you missed
 
-- **In the capstone.** The assessed review uses unseen variants made for each participant; review notes are matched against your own seeded flaws.
+- **In the capstone.** Everyone reviews the same public analysis; the marks go to the evidence, the ranking and the defence.
 
 #### [day3#check-consequence] Which flaw goes first in the review?
 
@@ -1637,19 +1637,19 @@ Data Science Track · 3 teaching days + capstone day · 8 min talk and demo · 1
 
 - **framing_card.md.** The decision, the estimand, the metric, the rule, and the guardrail you watch
 - **analysis_plan.md.** At most two pages: data, method, threats, the result that would change the decision, feasibility by the date
-- **review_notes.md.** Notes on your variant of the backlog analysis: problem, consequence, fix, ranked by consequence
+- **review_notes.md.** Notes on the supplied backlog analysis: problem, evidence, consequence, fix, ranked by consequence
 
 > **Start from** `labs/capstone/README.md`: copy it to your repository and fill it in. No personal data, and the synthetic data only.
 
-#### [capstone#own-variant] Each participant reviews a variant of the backlog analysis of their own
+#### [capstone#own-variant] Everyone reviews the same backlog analysis, and it is public
 
-*Your own copy*
+*The review*
 
-- The repository holds one version, for practice
-- The trainer gives you your own variant this morning, with its seeded flaws
-- Your review notes are matched against your variant's flaws
+- The analysis is `review/backlog_analysis.py`, in the course repository
+- A bare list of its flaws earns little: anyone can read the file
+- The marks go to the evidence for each flaw, the ranking and your defence of it
 
-- **As in Lab 3.2.** The same pool of kinds of flaw, the same ranking rule: what the flaw does to the decision comes first.
+- **As in Lab 3.2.** The same ranking rule: what the flaw does to the decision comes first.
 
 #### [capstone#rubric] Five criteria, 100 points
 
@@ -1680,7 +1680,7 @@ Data Science Track · 3 teaching days + capstone day · 8 min talk and demo · 1
 
 - **3 min · the question.** The framing card: the decision, the estimand, the rule
 - **3 min · the plan.** Method, the main threat, the result that would change the decision
-- **2 min · the review.** The top note of your variant and its consequence
+- **2 min · the review.** Your top note, its evidence and its consequence
 
 > **During the talk** the sponsor changes one constraint. The ten-minute defence starts from it: what changes in your recommendation, and what does not?
 

@@ -1,7 +1,7 @@
 ---
 course: "Problem Framing and Analytical Review"
 code: "DS-310"
-version: "2027.4.0"
+version: "2027.5.0"
 deck: "day1"
 day: 1
 language: "en"
@@ -462,15 +462,15 @@ Course map: Day 1 of 3, session 4 of 4
 | Daily temperature | Open data | Public | 0 |
 | Billing reads | The utility | Restricted | 2 |
 | Pipe network | The utility | Secret | 8 |
-| Road-works permits | Regional roads office | Restricted | 15 |
+| Road-works permits | Regional roads office | Restricted | 25 |
 
 > **Recap.** A dataset's classification (Top Secret, Secret, Restricted or Public) sets who may use it, and how.
 
-#### [day1#sharing-timeframe] Where do the 15 business days come from?
+#### [day1#sharing-timeframe] Where do the 25 business days come from?
 
 *Road-works permits*
 
-**10 + 5** business days at most: assess, then share once approved
+**10 + 5 + 10** business days at most: decide, complete the agreement, share
 
 - Another entity holds the data: the Data Sharing Policy of the National Data Management Office (NDMO) sets the limits
 
@@ -507,7 +507,7 @@ Course map: Day 1 of 3, session 4 of 4
 
 - **Left unanswered:** whether road works or pipe age cause the bursts
 - **Requested today:** the road-works permits (a sharing request) and the pipe network (a security approval)
-- **Told to the sponsor:** a description now, a causal answer in about a month
+- **Told to the sponsor:** a description now, a causal answer in about six weeks
 
 > **What goes wrong.** The scoped answer is presented as the answer to the original question.
 
